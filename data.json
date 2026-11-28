@@ -1,13 +1,243 @@
 {
- "generatedAt": 1795883292468,
- "lastSweepAt": 1795881540000,
+ "generatedAt": 1795898474649,
+ "lastSweepAt": 1795898160000,
  "verdict": {
-  "lineUp": true,
-  "text": "LINE UP NOW Sat Nov 28 \u2014 best bet is Costco El Camino Real: AH tins confirmed today, only 11 in line at 5:24 AM, spots still available at 6:20 AM, NO ghost chairs, tickets handed out at 8 AM, opens 9 AM. Costco Airport also confirmed at 7:40 AM. For Target's 30th drop (open now): shortest lines were Pleasant Hill 5 (bundles for first 30), Silver Creek ~10 (stock may be low), McKee 20-24 with lots of 30th bundles in stock limit 2. Most other Targets are 20-45 deep: Plant 35+, Santa Clara 45, Antioch/Bayfair 40+, Dublin 44+. Avoid: Metreon and Geary/Masonic had NO Pokemon at opening, Costco Mountain View called no Pokemon, Foster City/Concord are in-transit 77 only with calls saying not today.",
-  "where": "Costco El Camino Real (tickets 8 AM, opens 9 AM) / Costco Airport SF / Target Pleasant Hill, Silver Creek, McKee",
-  "checkAt": 1795882020000
+  "lineUp": false,
+  "text": "Nothing worth lining up for right now. Morning Target 30th drops sold out almost everywhere by 8:15-11:05 AM (Santa Clara, Cottle, Richmond, Pac Commons, Plant, Oakridge, Geary), Costco ECR/Airport tickets done, Brentwood AH tins sold out 11:38 AM, B&N Hillsdale UPCs sold out 9:40 AM. Go-now leftovers only, no line needed: Walmart Story Rd 30th Mini Tins still in stock 11:17 AM, Best Buy Pinole blisters left with no line at 9:39 AM, NeeDoh at Target Story Rd/Oakridge/Silver Creek and Walmart Rohnert Park. Next big thing is Costco 30th UPCs on order \u2014 Bay Area est. 12/15, not a line-up yet.",
+  "where": "",
+  "checkAt": 1795896420000
  },
  "alerts": [
+  {
+   "id": 285,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon TCG Ascended Heroes 2-Pack Mini Tins \u2014 on-hand cleared, on order 77 most warehouses",
+   "location": "NorCal warehouses (South Bay: El Camino IT 154 / OO 77, Mountain View OO 154, others OO 77)",
+   "status": "upcoming",
+   "notes": "Pinned 8:09 AM tables edited in window: on hand '-' everywhere by 12:36 PM check, 77 on order most stores. Brentwood IT 154, SSF IT 77, El Camino IT 154. Item 2007495, $76.49, limit 2. No link.",
+   "link": "",
+   "createdAt": 1795898160000
+  },
+  {
+   "id": 289,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 OOS",
+   "location": "Geary / Masonic, San Francisco",
+   "status": "gone",
+   "notes": "11:43 AM CaptBAMF: Geary Target OOS, only battle arena/kpop/sports left. No link.",
+   "link": "",
+   "createdAt": 1795894980000
+  },
+  {
+   "id": 282,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon TCG Ascended Heroes 2-Pack Mini Tins \u2014 dropped, then sold out",
+   "location": "Brentwood",
+   "status": "gone",
+   "notes": "Line 30-40 at 8:14 AM, no tickets yet. Drop ~9:30-10:30 AM, 77 units, ticket #47 at 10:29 AM. OOS 11:38 AM (hdawk, bobagabe). No link in post.",
+   "link": "",
+   "createdAt": 1795894680000
+  },
+  {
+   "id": 293,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon TCG 30th Celebration Mini Tins $13.62 \u2014 still in stock at 11:17 AM",
+   "location": "Story Rd, San Jose",
+   "status": "confirmed",
+   "notes": "8:36 AM LiquidSake: $13.62, limit 2, at customer service, line 4-5. 9:41 AM 'alot more'. 11:17 AM Jason_K still at least a couple left. No link.",
+   "link": "",
+   "createdAt": 1795893420000
+  },
+  {
+   "id": 303,
+   "retailer": "Target",
+   "product": "NeeDoh Gumdrop \u2014 ~14 left in electronics",
+   "location": "Oakridge, San Jose",
+   "status": "confirmed",
+   "notes": "10:21 AM LiquidSake photo: ~14 Gumdrop NeeDohs left. Pokemon/OP OOS at same store. No link.",
+   "link": "",
+   "createdAt": 1795890060000
+  },
+  {
+   "id": 297,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon TCG Destined Rivals Elite Trainer Box $100 \u2014 Walmart.com",
+   "location": "Walmart.com",
+   "status": "confirmed",
+   "notes": "LinkReaper bot 10:20 AM: DR ETB $100 \u2014 above $59.99 MSRP, likely marketplace seller. Link copied exactly from post.",
+   "link": "https://www.walmart.com/ip/Pokemon-Trading-Card-Game-Scarlet-Violet-10-Destined-Rivals-Elite-Trainer-Box/15718673510",
+   "createdAt": 1795890000000
+  },
+  {
+   "id": 288,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG & One Piece \u2014 OOS",
+   "location": "Oakridge, San Jose",
+   "status": "gone",
+   "notes": "10:20 AM LiquidSake: OOS Pokemon and OP; worker said 100+ in line, stock for only 30-40 people. No link.",
+   "link": "",
+   "createdAt": 1795890000000
+  },
+  {
+   "id": 291,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG 30th Celebration drop \u2014 sold out / OOS",
+   "location": "Cottle, San Jose / Richmond / Pacific Commons, Fremont / The Plant, San Jose / Manteca / Whipple, Union City",
+   "status": "gone",
+   "notes": "Cottle OOS 8:12 AM (didn't have a lot). Richmond OOS 8:19 AM except a few battle decks. Pac Commons OOS 8:18 AM, re-confirmed 11:05 AM (Pokemon + OP gone). Plant OOS 10:18 AM. Manteca no Pokemon 8:43 AM. Whipple no Pokemon by 10:31 AM.",
+   "link": "",
+   "createdAt": 1795889880000
+  },
+  {
+   "id": 302,
+   "retailer": "Walmart",
+   "product": "NeeDoh Nice Cube \u2014 a ton in stock, limit 1 per customer",
+   "location": "Rohnert Park",
+   "status": "confirmed",
+   "notes": "10:03 AM eleven11.707: a ton of Nice Cubes behind lane 13, limit 1 per customer. No link.",
+   "link": "",
+   "createdAt": 1795888980000
+  },
+  {
+   "id": 304,
+   "retailer": "Target",
+   "product": "NeeDoh Nice Cube \u2014 a few left",
+   "location": "Silver Creek, San Jose",
+   "status": "confirmed",
+   "notes": "10:01 AM mobster_s9 photo of NeeDoh Nice Cube, a few left. Same store only 2 battle decks left. No link.",
+   "link": "",
+   "createdAt": 1795888860000
+  },
+  {
+   "id": 299,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG & One Piece \u2014 none / sold out",
+   "location": "San Carlos / Almaden, San Jose / Colma",
+   "status": "gone",
+   "notes": "San Carlos no Pokemon 9:55 AM. Almaden nothing at opening, no Pokemon or OP 9:29 AM. Colma line 14 at 8:57 AM, nothing 9:01 AM \u2014 stock sold Wed. No link.",
+   "link": "",
+   "createdAt": 1795888500000
+  },
+  {
+   "id": 287,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 only battle decks left (2 at Silver Creek)",
+   "location": "Silver Creek, San Jose / Serramonte, Daly City",
+   "status": "spotted",
+   "notes": "Silver Creek 9:49 AM: only 2 battle decks. Serramonte 9:46 AM: only battle decks left. No link.",
+   "link": "",
+   "createdAt": 1795888140000
+  },
+  {
+   "id": 286,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon TCG 30th Celebration UPC \u2014 on order nationwide, Bay Area 41,040 units est. arrival 12/15",
+   "location": "Nationwide / Bay Area warehouses",
+   "status": "upcoming",
+   "notes": "NEW PIN 9:43 AM AYoung1K, pinned 9:44 AM: 378,840 units on order nationwide. BA 41,040 | 12/15; LA 12/09; SD 12/04-12/17. 10:00 AM: 30th UPC 2-pack is online only. No link in post.",
+   "link": "",
+   "createdAt": 1795887780000
+  },
+  {
+   "id": 301,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon TCG 30th Celebration UPC $249.99 \u2014 spotted, sold out by 9:40 AM",
+   "location": "Hillsdale, San Mateo",
+   "status": "gone",
+   "notes": "9:32 AM no line, ~6 UPCs left (Day UPCs). Sold out 9:40 AM PokeMAN. Receipt $249.99 (~$275 after tax). No link.",
+   "link": "",
+   "createdAt": 1795887600000
+  },
+  {
+   "id": 295,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG blisters \u2014 still left, no line at 9:39 AM",
+   "location": "Pinole",
+   "status": "confirmed",
+   "notes": "Cutoff ~31 at 8:26 AM. 9:39 AM tdawk: should have blisters left, no line anymore. Not sold out as of 9:39 AM. No link.",
+   "link": "",
+   "createdAt": 1795887540000
+  },
+  {
+   "id": 292,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon TCG Iono's Bellibolt ex \u2014 in stock",
+   "location": "San Leandro / Davis Street, San Leandro",
+   "status": "confirmed",
+   "notes": "San Leandro 8:23 AM bunch of Iono Bellibolts, still available ~10:16 AM. Davis St 9:35 AM still has Iono boxes. No link.",
+   "link": "",
+   "createdAt": 1795887300000
+  },
+  {
+   "id": 298,
+   "retailer": "Target",
+   "product": "NeeDoh \u2014 stocked display in stock",
+   "location": "Story Rd, San Jose",
+   "status": "confirmed",
+   "notes": "9:31 AM jlvndin photo of stocked NeeDoh display at Target Story Rd. No link.",
+   "link": "",
+   "createdAt": 1795887060000
+  },
+  {
+   "id": 294,
+   "retailer": "Target",
+   "product": "One Piece sleeves + Pok\u00e9mon Delta Reign \u2014 few left",
+   "location": "Livermore",
+   "status": "spotted",
+   "notes": "9:28 AM MrtnNK: Few delta reign and one piece sleeves at Livermore Target. No price given. No link.",
+   "link": "",
+   "createdAt": 1795886880000
+  },
+  {
+   "id": 296,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon TCG \u2014 OOS / only mystery boxes left",
+   "location": "Milpitas / Almaden, San Jose / Hesperian, San Lorenzo",
+   "status": "gone",
+   "notes": "Milpitas OOS 8:31 AM. Almaden OOS 8:51 AM. Hesperian 9:18 AM only mystery boxes left. No link.",
+   "link": "",
+   "createdAt": 1795886280000
+  },
+  {
+   "id": 300,
+   "retailer": "Best Buy",
+   "product": "One Piece (OP-18 implied) \u2014 spotted, Pok\u00e9mon gone",
+   "location": "Union City",
+   "status": "spotted",
+   "notes": "Thread '6 UC BB': line 15 at 8:46 AM. 8:58 AM Ghost: No Pokemon / But one piece. OP-18 implied by 8:31 AM 'Maybe some OP18'. No price given. No link.",
+   "link": "",
+   "createdAt": 1795885080000
+  },
+  {
+   "id": 283,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon TCG Ascended Heroes 2-Pack Mini Tins \u2014 tickets all passed out / done",
+   "location": "Airport, South San Francisco / El Camino Real (ECR)",
+   "status": "gone",
+   "notes": "Airport: 50 executive spots left 8:08 AM, done 8:38 AM. ECR: tickets all passed out 8:26 AM (Naksu). No link in posts.",
+   "link": "",
+   "createdAt": 1795883880000
+  },
+  {
+   "id": 284,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG 30th Celebration drop \u2014 sold out",
+   "location": "Santa Clara (El Camino)",
+   "status": "gone",
+   "notes": "45 in line, limit 2 Pokemon per person, medium stock. Pokemon sold out 8:15 AM. NeeDoh Gumdrop/Swirls were confirmed there (already filed). No link.",
+   "link": "",
+   "createdAt": 1795882500000
+  },
+  {
+   "id": 290,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG 30th Celebration UPC \u2014 only ~5, low stock",
+   "location": "Dublin Amador",
+   "status": "spotted",
+   "notes": "44+ in line pre-window. 8:11 AM: only 5 UPC (corrected to 2 UPC: 1 Day, 1 Night). Line cooked. No link.",
+   "link": "",
+   "createdAt": 1795882260000
+  },
   {
    "id": 264,
    "retailer": "Target",
@@ -2801,6 +3031,116 @@
  ],
  "southBay": [
   {
+   "id": 285,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon TCG Ascended Heroes 2-Pack Mini Tins \u2014 on-hand cleared, on order 77 most warehouses",
+   "location": "NorCal warehouses (South Bay: El Camino IT 154 / OO 77, Mountain View OO 154, others OO 77)",
+   "status": "upcoming",
+   "notes": "Pinned 8:09 AM tables edited in window: on hand '-' everywhere by 12:36 PM check, 77 on order most stores. Brentwood IT 154, SSF IT 77, El Camino IT 154. Item 2007495, $76.49, limit 2. No link.",
+   "link": "",
+   "createdAt": 1795898160000
+  },
+  {
+   "id": 293,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon TCG 30th Celebration Mini Tins $13.62 \u2014 still in stock at 11:17 AM",
+   "location": "Story Rd, San Jose",
+   "status": "confirmed",
+   "notes": "8:36 AM LiquidSake: $13.62, limit 2, at customer service, line 4-5. 9:41 AM 'alot more'. 11:17 AM Jason_K still at least a couple left. No link.",
+   "link": "",
+   "createdAt": 1795893420000
+  },
+  {
+   "id": 303,
+   "retailer": "Target",
+   "product": "NeeDoh Gumdrop \u2014 ~14 left in electronics",
+   "location": "Oakridge, San Jose",
+   "status": "confirmed",
+   "notes": "10:21 AM LiquidSake photo: ~14 Gumdrop NeeDohs left. Pokemon/OP OOS at same store. No link.",
+   "link": "",
+   "createdAt": 1795890060000
+  },
+  {
+   "id": 288,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG & One Piece \u2014 OOS",
+   "location": "Oakridge, San Jose",
+   "status": "gone",
+   "notes": "10:20 AM LiquidSake: OOS Pokemon and OP; worker said 100+ in line, stock for only 30-40 people. No link.",
+   "link": "",
+   "createdAt": 1795890000000
+  },
+  {
+   "id": 291,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG 30th Celebration drop \u2014 sold out / OOS",
+   "location": "Cottle, San Jose / Richmond / Pacific Commons, Fremont / The Plant, San Jose / Manteca / Whipple, Union City",
+   "status": "gone",
+   "notes": "Cottle OOS 8:12 AM (didn't have a lot). Richmond OOS 8:19 AM except a few battle decks. Pac Commons OOS 8:18 AM, re-confirmed 11:05 AM (Pokemon + OP gone). Plant OOS 10:18 AM. Manteca no Pokemon 8:43 AM. Whipple no Pokemon by 10:31 AM.",
+   "link": "",
+   "createdAt": 1795889880000
+  },
+  {
+   "id": 304,
+   "retailer": "Target",
+   "product": "NeeDoh Nice Cube \u2014 a few left",
+   "location": "Silver Creek, San Jose",
+   "status": "confirmed",
+   "notes": "10:01 AM mobster_s9 photo of NeeDoh Nice Cube, a few left. Same store only 2 battle decks left. No link.",
+   "link": "",
+   "createdAt": 1795888860000
+  },
+  {
+   "id": 299,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG & One Piece \u2014 none / sold out",
+   "location": "San Carlos / Almaden, San Jose / Colma",
+   "status": "gone",
+   "notes": "San Carlos no Pokemon 9:55 AM. Almaden nothing at opening, no Pokemon or OP 9:29 AM. Colma line 14 at 8:57 AM, nothing 9:01 AM \u2014 stock sold Wed. No link.",
+   "link": "",
+   "createdAt": 1795888500000
+  },
+  {
+   "id": 287,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 only battle decks left (2 at Silver Creek)",
+   "location": "Silver Creek, San Jose / Serramonte, Daly City",
+   "status": "spotted",
+   "notes": "Silver Creek 9:49 AM: only 2 battle decks. Serramonte 9:46 AM: only battle decks left. No link.",
+   "link": "",
+   "createdAt": 1795888140000
+  },
+  {
+   "id": 298,
+   "retailer": "Target",
+   "product": "NeeDoh \u2014 stocked display in stock",
+   "location": "Story Rd, San Jose",
+   "status": "confirmed",
+   "notes": "9:31 AM jlvndin photo of stocked NeeDoh display at Target Story Rd. No link.",
+   "link": "",
+   "createdAt": 1795887060000
+  },
+  {
+   "id": 296,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon TCG \u2014 OOS / only mystery boxes left",
+   "location": "Milpitas / Almaden, San Jose / Hesperian, San Lorenzo",
+   "status": "gone",
+   "notes": "Milpitas OOS 8:31 AM. Almaden OOS 8:51 AM. Hesperian 9:18 AM only mystery boxes left. No link.",
+   "link": "",
+   "createdAt": 1795886280000
+  },
+  {
+   "id": 284,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG 30th Celebration drop \u2014 sold out",
+   "location": "Santa Clara (El Camino)",
+   "status": "gone",
+   "notes": "45 in line, limit 2 Pokemon per person, medium stock. Pokemon sold out 8:15 AM. NeeDoh Gumdrop/Swirls were confirmed there (already filed). No link.",
+   "link": "",
+   "createdAt": 1795882500000
+  },
+  {
    "id": 263,
    "retailer": "Target",
    "product": "Pok\u00e9mon TCG \u2014 Black Bolt / White Flare, Mew/Mewtwo/Ditto boxes, Bundles, Battle Decks \u2014 low stock counts",
@@ -2839,119 +3179,9 @@
    "notes": "KaliWubz 6:54 AM: 20 in line; 7:13 AM: employee said 2 per person, everything listed in stock, lots of 30th bundles, 24 in line. No link in post.",
    "link": "",
    "createdAt": 1795877640000
-  },
-  {
-   "id": 272,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG 30th Celebration drop \u2014 line forming",
-   "location": "Oakridge, San Jose",
-   "status": "spotted",
-   "notes": "Leonard Shelby 6:54 AM: 20 in line. Coleman also 20 in line 7:12 AM. No link in post.",
-   "link": "",
-   "createdAt": 1795877640000
-  },
-  {
-   "id": 274,
-   "retailer": "Costco",
-   "product": "Pok\u00e9mon TCG \u2014 no stock today (called)",
-   "location": "Mountain View",
-   "status": "gone",
-   "notes": "bbguitar 6:12 AM: called MTV, they said no Pokemon. Context: MTV dropped yesterday. No link in post.",
-   "link": "",
-   "createdAt": 1795875120000
-  },
-  {
-   "id": 268,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG 30th Celebration drop \u2014 line forming",
-   "location": "The Plant, San Jose",
-   "status": "spotted",
-   "notes": "mobster_s9 6:07 AM: 20+ in line; ~7:44 AM update 35+. No link in post.",
-   "link": "",
-   "createdAt": 1795874820000
-  },
-  {
-   "id": 260,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG 30th Celebration drop \u2014 line forming",
-   "location": "Mountain View",
-   "status": "spotted",
-   "notes": "Rz 5:58 AM: 10+ in line; ~8:04 AM thread: poster ~20th in line. No link in post.",
-   "link": "",
-   "createdAt": 1795874280000
-  },
-  {
-   "id": 267,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG 30th Celebration drop \u2014 line forming, stock may be low",
-   "location": "Silver Creek, San Jose",
-   "status": "spotted",
-   "notes": "HenryTheKoala 4:57 AM: about 10 in line. ~7:42 AM thread: stock might be low. No link in post.",
-   "link": "",
-   "createdAt": 1795870620000
-  },
-  {
-   "id": 249,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG 30th Celebration drop \u2014 line forming",
-   "location": "Cottle Road, San Jose",
-   "status": "spotted",
-   "notes": "Eclectic 3:51 AM Nov 28: 16+ people in line at Cottle Target, one tent. Longest South Bay line reported overnight. No link in post.",
-   "link": "",
-   "createdAt": 1795866660000
-  },
-  {
-   "id": 250,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG 30th Celebration drop \u2014 line forming",
-   "location": "Sunnyvale",
-   "status": "spotted",
-   "notes": "Lex 3:43 AM Nov 28: 8 chairs/people lined up as of 3:40 AM, half sleeping in cars. Was 2 at 10:43 PM, 6 at 11:15 PM Nov 27. Shortest counted South Bay line overnight. No link in post.",
-   "link": "",
-   "createdAt": 1795866180000
-  },
-  {
-   "id": 248,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG 30th Celebration drop \u2014 line forming",
-   "location": "Cupertino",
-   "status": "spotted",
-   "notes": "CheNsTa 2:29 AM Nov 28: 11 people in line at Cupertino Target. Was 4 at 11:03 PM Nov 27. No link in post.",
-   "link": "",
-   "createdAt": 1795861740000
-  },
-  {
-   "id": 251,
-   "retailer": "Costco",
-   "product": "Pok\u00e9mon TCG Ascended Heroes 2-Pack Mini Tins \u2014 updated inventory table (pin changed)",
-   "location": "NorCal \u2014 South Bay IT: Mountain View 77 only",
-   "status": "spotted",
-   "notes": "AYoung1K table updated 11/27 11:30 PM, posted 12:51 AM Nov 28; Part 2 pinned 12:53 AM (pins CHANGED). On hand NONE anywhere. IT: El Camino 154, Brentwood 154, Mountain View 77, Concord/Novato/SF/SSF/Foster City/Sand City 77, Riverbank 231. OO 77 most stores (Mountain View 154). Santa Clara/Senter/Sunnyvale/Almaden/NE SJ/Gilroy OO only. No link in post.",
-   "link": "",
-   "createdAt": 1795855860000
-  },
-  {
-   "id": 239,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG 30th Celebration \u2014 Saturday drop",
-   "location": "The Plant, San Jose",
-   "status": "confirmed",
-   "notes": "Line: 8+ chairs but only 4 actual people at 11:41 PM Nov 27. No link.",
-   "link": "",
-   "createdAt": 1795851660000
-  },
-  {
-   "id": 242,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG 30th Celebration \u2014 Saturday drop",
-   "location": "Santa Clara",
-   "status": "confirmed",
-   "notes": "Line forming at 11:17 PM Nov 27, count unknown. No link.",
-   "link": "",
-   "createdAt": 1795850220000
   }
  ],
  "counts": {
-  "total": 279
+  "total": 302
  }
 }
