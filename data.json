@@ -1,13 +1,73 @@
 {
- "generatedAt": 1795912475864,
- "lastSweepAt": 1795908900000,
+ "generatedAt": 1795926437396,
+ "lastSweepAt": 1795924440000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. Afternoon was mostly OOS: Target Sunnyvale/Dublin/North First/Westgate/Pleasant Hill gone, Best Buy Milpitas/Colma/Dublin gone, B&N Walnut Creek/Dublin gone, SF Bandai OOS for One Piece, Costco Brentwood AH tins sold out (77 tickets). Only leftovers: Target A Street battle decks, Walmart Almaden Iono boxes, Walmart Merced Delta Reign singles. No confirmed drop tonight or Sun morning; Costco 30th UPC is not until est. 12/15 in Bay Area, and a secondhand 'NeeDohs tomorrow at Target Hub' note is unconfirmed with no product named.",
+  "text": "Nothing worth lining up for right now. Evening window 4:07-8:07 PM was mostly OOS: Target Stonestown/Dublin/Fremont Hub/Coleman/Santa Clara gone, Walmart Mountain View/Martinez gone, Best Buy Colma gone. Only in-stock: Target Serramonte battle decks, and B&N South Coast Plaza (SoCal) 1 Perfect Order ETB left. No line counts, no people waiting, no ticket/wristband intel in window. Costco pins unchanged \u2014 30th UPC still on order, Bay Area est 12/15, not in transit yet. Next dated event: Walmart.com Cyber Monday 30th items loaded for Mon Nov 30, not live yet.",
   "where": "",
-  "checkAt": 1795910820000
+  "checkAt": 1795925220000
  },
  "alerts": [
+  {
+   "id": 314,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 OOS",
+   "location": "Stonestown, San Francisco / Dublin Amador / Fremont Hub / Coleman, San Jose / Santa Clara",
+   "status": "gone",
+   "notes": "Stonestown OOS 7:15 PM (also cross-posted Bay Area server 7:16 PM), Dublin Amador OOS 6:16 PM, Fremont Hub OOS 7:54 PM, Coleman OOS 5:57 PM and again 7:30 PM, Santa Clara OOS 7:43 PM. No links.",
+   "link": "",
+   "createdAt": 1795924440000
+  },
+  {
+   "id": 316,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon TCG \u2014 OOS, only Naruto left",
+   "location": "Mountain View / Martinez",
+   "status": "gone",
+   "notes": "Mountain View Walmart OOS 6:44 PM, only Naruto left. Martinez Walmart OOS 7:31 PM (Bay Area server). No links.",
+   "link": "",
+   "createdAt": 1795923060000
+  },
+  {
+   "id": 313,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon TCG 30th Anniversary \u2014 Walmart Cyber Monday loaded, expected Mon Nov 30",
+   "location": "Walmart.com",
+   "status": "upcoming",
+   "notes": "6:56 PM LinkReaper: loaded not yet live for Cyber Mon 11/30 \u2014 Day & Night UPC, 5-Pack Tin 2-Pack Bundle https://www.walmart.com/ip/21466008977, Unova Heavy Hitters https://www.walmart.com/ip/Pokemon-TCG-Unova-Heavy-Hitters-Premium-Collection/18962764923, Binder https://www.walmart.com/ip/20693210409. Drawing: https://www.walmart.com/shop/collectibles/draw",
+   "link": "https://www.walmart.com/ip/20887353294",
+   "createdAt": 1795920960000
+  },
+  {
+   "id": 318,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG battle decks \u2014 in stock at electronics",
+   "location": "Serramonte",
+   "status": "confirmed",
+   "notes": "5:15 PM Sure-man: Serramonte Target still got battle decks at electronics. No quantity, no link.",
+   "link": "",
+   "createdAt": 1795914900000
+  },
+  {
+   "id": 315,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG \u2014 OOS",
+   "location": "Colma",
+   "status": "gone",
+   "notes": "5:13 PM totoro: Colma Best Buy no Pokemon, they dropped Wed Nov 25. No link.",
+   "link": "",
+   "createdAt": 1795914780000
+  },
+  {
+   "id": 317,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon TCG Perfect Order ETB \u2014 1 left, plus PB sleeves + Mewtwo promos",
+   "location": "South Coast Plaza, Costa Mesa (SoCal)",
+   "status": "confirmed",
+   "notes": "4:15 PM aznbbq: B&N South Coast Plaza has ton of PB sleeves + Mewtwo promos and one lonely PO ETB. Photo shows 1. No price, no link. Outside Bay Area.",
+   "link": "",
+   "createdAt": 1795911300000
+  },
   {
    "id": 310,
    "retailer": "Best Buy",
@@ -3111,6 +3171,26 @@
  ],
  "southBay": [
   {
+   "id": 314,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 OOS",
+   "location": "Stonestown, San Francisco / Dublin Amador / Fremont Hub / Coleman, San Jose / Santa Clara",
+   "status": "gone",
+   "notes": "Stonestown OOS 7:15 PM (also cross-posted Bay Area server 7:16 PM), Dublin Amador OOS 6:16 PM, Fremont Hub OOS 7:54 PM, Coleman OOS 5:57 PM and again 7:30 PM, Santa Clara OOS 7:43 PM. No links.",
+   "link": "",
+   "createdAt": 1795924440000
+  },
+  {
+   "id": 316,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon TCG \u2014 OOS, only Naruto left",
+   "location": "Mountain View / Martinez",
+   "status": "gone",
+   "notes": "Mountain View Walmart OOS 6:44 PM, only Naruto left. Martinez Walmart OOS 7:31 PM (Bay Area server). No links.",
+   "link": "",
+   "createdAt": 1795923060000
+  },
+  {
    "id": 310,
    "retailer": "Best Buy",
    "product": "Pok\u00e9mon TCG \u2014 OOS / no Pokemon",
@@ -3239,29 +3319,9 @@
    "notes": "Milpitas OOS 8:31 AM. Almaden OOS 8:51 AM. Hesperian 9:18 AM only mystery boxes left. No link.",
    "link": "",
    "createdAt": 1795886280000
-  },
-  {
-   "id": 284,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG 30th Celebration drop \u2014 sold out",
-   "location": "Santa Clara (El Camino)",
-   "status": "gone",
-   "notes": "45 in line, limit 2 Pokemon per person, medium stock. Pokemon sold out 8:15 AM. NeeDoh Gumdrop/Swirls were confirmed there (already filed). No link.",
-   "link": "",
-   "createdAt": 1795882500000
-  },
-  {
-   "id": 263,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 Black Bolt / White Flare, Mew/Mewtwo/Ditto boxes, Bundles, Battle Decks \u2014 low stock counts",
-   "location": "Landess, San Jose",
-   "status": "spotted",
-   "notes": "Line 12ish at 5:23 AM. 7:47 AM report: 4 Black Bolt/White Flare, 4 Mew/Mewtwo/Ditto boxes, 60 bundles, 30 battle decks. No link in post.",
-   "link": "",
-   "createdAt": 1795880820000
   }
  ],
  "counts": {
-  "total": 310
+  "total": 316
  }
 }
