@@ -1,13 +1,33 @@
 {
- "generatedAt": 1795926437396,
- "lastSweepAt": 1795924440000,
+ "generatedAt": 1795941036812,
+ "lastSweepAt": 1795930620000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. Evening window 4:07-8:07 PM was mostly OOS: Target Stonestown/Dublin/Fremont Hub/Coleman/Santa Clara gone, Walmart Mountain View/Martinez gone, Best Buy Colma gone. Only in-stock: Target Serramonte battle decks, and B&N South Coast Plaza (SoCal) 1 Perfect Order ETB left. No line counts, no people waiting, no ticket/wristband intel in window. Costco pins unchanged \u2014 30th UPC still on order, Bay Area est 12/15, not in transit yet. Next dated event: Walmart.com Cyber Monday 30th items loaded for Mon Nov 30, not live yet.",
+  "text": "Nothing worth lining up for right now. No line, chair, wristband or ticket reports in the 8:07 PM-midnight window in either server. Only 2 counted posts: Target Serramonte battle decks still in stock (no line intel) and Walmart Story Road mini tins completely sold out. Costco pins unchanged.",
   "where": "",
-  "checkAt": 1795925220000
+  "checkAt": 1795939620000
  },
  "alerts": [
+  {
+   "id": 319,
+   "retailer": "Target",
+   "product": "Pokemon TCG battle deck",
+   "location": "Target Serramonte, Daly City",
+   "status": "confirmed",
+   "notes": "Still in stock per KC699 9:37 PM Nov 28, photo of decks in locked cage. No link in Discord post.",
+   "link": "",
+   "createdAt": 1795930620000
+  },
+  {
+   "id": 320,
+   "retailer": "Walmart",
+   "product": "Pokemon mini tins",
+   "location": "Walmart Story Road, San Jose",
+   "status": "gone",
+   "notes": "Completely OOS per !alo 8:21 PM Nov 28. No link in Discord post.",
+   "link": "",
+   "createdAt": 1795926060000
+  },
   {
    "id": 314,
    "retailer": "Target",
@@ -3171,6 +3191,16 @@
  ],
  "southBay": [
   {
+   "id": 320,
+   "retailer": "Walmart",
+   "product": "Pokemon mini tins",
+   "location": "Walmart Story Road, San Jose",
+   "status": "gone",
+   "notes": "Completely OOS per !alo 8:21 PM Nov 28. No link in Discord post.",
+   "link": "",
+   "createdAt": 1795926060000
+  },
+  {
    "id": 314,
    "retailer": "Target",
    "product": "Pok\u00e9mon TCG \u2014 OOS",
@@ -3309,19 +3339,9 @@
    "notes": "9:31 AM jlvndin photo of stocked NeeDoh display at Target Story Rd. No link.",
    "link": "",
    "createdAt": 1795887060000
-  },
-  {
-   "id": 296,
-   "retailer": "Walmart",
-   "product": "Pok\u00e9mon TCG \u2014 OOS / only mystery boxes left",
-   "location": "Milpitas / Almaden, San Jose / Hesperian, San Lorenzo",
-   "status": "gone",
-   "notes": "Milpitas OOS 8:31 AM. Almaden OOS 8:51 AM. Hesperian 9:18 AM only mystery boxes left. No link.",
-   "link": "",
-   "createdAt": 1795886280000
   }
  ],
  "counts": {
-  "total": 316
+  "total": 318
  }
 }
