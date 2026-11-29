@@ -1,13 +1,83 @@
 {
- "generatedAt": 1795898474649,
- "lastSweepAt": 1795898160000,
+ "generatedAt": 1795912475864,
+ "lastSweepAt": 1795908900000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. Morning Target 30th drops sold out almost everywhere by 8:15-11:05 AM (Santa Clara, Cottle, Richmond, Pac Commons, Plant, Oakridge, Geary), Costco ECR/Airport tickets done, Brentwood AH tins sold out 11:38 AM, B&N Hillsdale UPCs sold out 9:40 AM. Go-now leftovers only, no line needed: Walmart Story Rd 30th Mini Tins still in stock 11:17 AM, Best Buy Pinole blisters left with no line at 9:39 AM, NeeDoh at Target Story Rd/Oakridge/Silver Creek and Walmart Rohnert Park. Next big thing is Costco 30th UPCs on order \u2014 Bay Area est. 12/15, not a line-up yet.",
+  "text": "Nothing worth lining up for right now. Afternoon was mostly OOS: Target Sunnyvale/Dublin/North First/Westgate/Pleasant Hill gone, Best Buy Milpitas/Colma/Dublin gone, B&N Walnut Creek/Dublin gone, SF Bandai OOS for One Piece, Costco Brentwood AH tins sold out (77 tickets). Only leftovers: Target A Street battle decks, Walmart Almaden Iono boxes, Walmart Merced Delta Reign singles. No confirmed drop tonight or Sun morning; Costco 30th UPC is not until est. 12/15 in Bay Area, and a secondhand 'NeeDohs tomorrow at Target Hub' note is unconfirmed with no product named.",
   "where": "",
-  "checkAt": 1795896420000
+  "checkAt": 1795910820000
  },
  "alerts": [
+  {
+   "id": 310,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG \u2014 OOS / no Pokemon",
+   "location": "Milpitas / Colma / Dublin",
+   "status": "gone",
+   "notes": "Milpitas OOS 12:50 PM, Colma no Pokemon 1:59 PM, Dublin OOS 3:35 PM. No links.",
+   "link": "",
+   "createdAt": 1795908900000
+  },
+  {
+   "id": 312,
+   "retailer": "Online",
+   "product": "One Piece \u2014 SF Bandai OOS",
+   "location": "San Francisco Bandai",
+   "status": "gone",
+   "notes": "3:08 PM JD: SF Bandai OOS. No price, no link. Dublin Target also OOS for OP (see Target alert).",
+   "link": "",
+   "createdAt": 1795907280000
+  },
+  {
+   "id": 307,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG & One Piece \u2014 OOS",
+   "location": "Sunnyvale / Dublin / North First St, San Jose / Westgate, San Jose / Pleasant Hill",
+   "status": "gone",
+   "notes": "Sunnyvale OOS 1:23 PM, Pleasant Hill OOS 12:47 PM (BAPR), Dublin OOS Pokemon+OP 2:28 PM, North First SJ OOS 2:36 PM, Westgate nothing 2:37 PM. Santa Rosa Southside only few deck boxes left 3:12 PM. No links.",
+   "link": "",
+   "createdAt": 1795905420000
+  },
+  {
+   "id": 309,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon TCG Delta Reign singles \u2014 in stock at check lanes",
+   "location": "Merced",
+   "status": "confirmed",
+   "notes": "1:40 PM Treasures408 photo DLR singles at check lanes, Walmart Merced. Union City Walmart OOS 3:16 PM. No link.",
+   "link": "",
+   "createdAt": 1795902000000
+  },
+  {
+   "id": 311,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon TCG \u2014 OOS",
+   "location": "Walnut Creek / Dublin",
+   "status": "gone",
+   "notes": "Walnut Creek B&N OOS 1:14 PM, Dublin B&N OOS 1:39 PM. No links.",
+   "link": "",
+   "createdAt": 1795901940000
+  },
+  {
+   "id": 308,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon TCG Iono's Bellibolt ex boxes \u2014 in stock in deli section",
+   "location": "Almaden, San Jose",
+   "status": "confirmed",
+   "notes": "1:36 PM Sov: Walmart Almaden Iono boxes in deli section. No link.",
+   "link": "",
+   "createdAt": 1795901760000
+  },
+  {
+   "id": 305,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon TCG Ascended Heroes Mini Tins \u2014 dropped 1 pallet, 77 tickets handed out, sold out",
+   "location": "Brentwood",
+   "status": "gone",
+   "notes": "1:01 PM Rafureshia: only 1 pallet sold (77 tickets), 154 in transit claimed. Ticket holders given 1 hr to claim or waitlist. No link.",
+   "link": "",
+   "createdAt": 1795899660000
+  },
   {
    "id": 285,
    "retailer": "Costco",
@@ -17,6 +87,16 @@
    "notes": "Pinned 8:09 AM tables edited in window: on hand '-' everywhere by 12:36 PM check, 77 on order most stores. Brentwood IT 154, SSF IT 77, El Camino IT 154. Item 2007495, $76.49, limit 2. No link.",
    "link": "",
    "createdAt": 1795898160000
+  },
+  {
+   "id": 306,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG battle decks / stocked shelf \u2014 in stock",
+   "location": "A Street, Hayward",
+   "status": "confirmed",
+   "notes": "12:10 PM Risan210 photo well-stocked shelf; 12:28 PM BAPR Oreon confirms A St Target has battle decks. No link.",
+   "link": "",
+   "createdAt": 1795896600000
   },
   {
    "id": 289,
@@ -3031,6 +3111,36 @@
  ],
  "southBay": [
   {
+   "id": 310,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG \u2014 OOS / no Pokemon",
+   "location": "Milpitas / Colma / Dublin",
+   "status": "gone",
+   "notes": "Milpitas OOS 12:50 PM, Colma no Pokemon 1:59 PM, Dublin OOS 3:35 PM. No links.",
+   "link": "",
+   "createdAt": 1795908900000
+  },
+  {
+   "id": 307,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG & One Piece \u2014 OOS",
+   "location": "Sunnyvale / Dublin / North First St, San Jose / Westgate, San Jose / Pleasant Hill",
+   "status": "gone",
+   "notes": "Sunnyvale OOS 1:23 PM, Pleasant Hill OOS 12:47 PM (BAPR), Dublin OOS Pokemon+OP 2:28 PM, North First SJ OOS 2:36 PM, Westgate nothing 2:37 PM. Santa Rosa Southside only few deck boxes left 3:12 PM. No links.",
+   "link": "",
+   "createdAt": 1795905420000
+  },
+  {
+   "id": 308,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon TCG Iono's Bellibolt ex boxes \u2014 in stock in deli section",
+   "location": "Almaden, San Jose",
+   "status": "confirmed",
+   "notes": "1:36 PM Sov: Walmart Almaden Iono boxes in deli section. No link.",
+   "link": "",
+   "createdAt": 1795901760000
+  },
+  {
    "id": 285,
    "retailer": "Costco",
    "product": "Pok\u00e9mon TCG Ascended Heroes 2-Pack Mini Tins \u2014 on-hand cleared, on order 77 most warehouses",
@@ -3149,39 +3259,9 @@
    "notes": "Line 12ish at 5:23 AM. 7:47 AM report: 4 Black Bolt/White Flare, 4 Mew/Mewtwo/Ditto boxes, 60 bundles, 30 battle decks. No link in post.",
    "link": "",
    "createdAt": 1795880820000
-  },
-  {
-   "id": 271,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG 30th Celebration drop \u2014 in stock, medium stock, limit 2",
-   "location": "Santa Clara (El Camino)",
-   "status": "confirmed",
-   "notes": "PBay 7:22 AM mrcupcakebandit: 45 ppl, confirmed 2 Pokemon per person & medium stock. Bay Area: 17 at 6:48 AM, 25 at 7:15 AM same store. Post edited 8:17 AM post-window to add Sold Out. No link in post.",
-   "link": "",
-   "createdAt": 1795879320000
-  },
-  {
-   "id": 270,
-   "retailer": "Target",
-   "product": "NeeDoh Gumdrop & NeeDoh Swirls \u2014 confirmed",
-   "location": "Santa Clara (El Camino)",
-   "status": "confirmed",
-   "notes": "mrcupcakebandit 7:22 AM: Gum drop & Needoh swirls confirmed too, medium stock, 45 in line. No link in post.",
-   "link": "",
-   "createdAt": 1795879320000
-  },
-  {
-   "id": 273,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG 30th Celebration Booster Bundles \u2014 in stock, lots",
-   "location": "McKee, San Jose",
-   "status": "confirmed",
-   "notes": "KaliWubz 6:54 AM: 20 in line; 7:13 AM: employee said 2 per person, everything listed in stock, lots of 30th bundles, 24 in line. No link in post.",
-   "link": "",
-   "createdAt": 1795877640000
   }
  ],
  "counts": {
-  "total": 302
+  "total": 310
  }
 }
