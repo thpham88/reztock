@@ -1,13 +1,23 @@
 {
- "generatedAt": 1795941036812,
- "lastSweepAt": 1795930620000,
+ "generatedAt": 1795954525305,
+ "lastSweepAt": 1795944120000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. No line, chair, wristband or ticket reports in the 8:07 PM-midnight window in either server. Only 2 counted posts: Target Serramonte battle decks still in stock (no line intel) and Walmart Story Road mini tins completely sold out. Costco pins unchanged.",
+  "text": "Nothing worth lining up for right now. Overnight window 12:07-4:07 AM Nov 29 was quiet: zero live in-stock/restock/OOS posts at counted retailers, no line counts, no wristband/ticket intel. Only item was a Target 30th UPC lottery delivery receipt at 1:22 AM (not live stock). Costco pins unchanged (30th UPC on order, Bay Area est 12/15).",
   "where": "",
-  "checkAt": 1795939620000
+  "checkAt": 1795954020000
  },
  "alerts": [
+  {
+   "id": 321,
+   "retailer": "Target",
+   "product": "Pokemon TCG 30th Anniversary UPC - lottery delivery",
+   "location": "",
+   "status": "confirmed",
+   "notes": "Drawing/lottery delivery receipt only, not live in-store stock. SnoreMax 1:22 AM Nov 29 in #target: received two boxes from Target UPC lottery; one was UPC case box with 2 UPCs inside. No link in Discord post.",
+   "link": "",
+   "createdAt": 1795944120000
+  },
   {
    "id": 319,
    "retailer": "Target",
@@ -3342,6 +3352,6 @@
   }
  ],
  "counts": {
-  "total": 318
+  "total": 319
  }
 }
