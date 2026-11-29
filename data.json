@@ -1,13 +1,233 @@
 {
- "generatedAt": 1795954525305,
- "lastSweepAt": 1795944120000,
+ "generatedAt": 1795970459561,
+ "lastSweepAt": 1795968240000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. Overnight window 12:07-4:07 AM Nov 29 was quiet: zero live in-stock/restock/OOS posts at counted retailers, no line counts, no wristband/ticket intel. Only item was a Target 30th UPC lottery delivery receipt at 1:22 AM (not live stock). Costco pins unchanged (30th UPC on order, Bay Area est 12/15).",
+  "text": "Nothing worth lining up for right now. This morning's Target stock is already burned through: Pacific Commons Delta Reign had a line (~10) and was likely gone by 7:15 AM; Bridgepoint had ETBs with 'some left' at 7:44\u20137:55 AM but moving fast with conflicting 'cooked' reports \u2014 go-now only, not a line-up. Everywhere else checked was OOS (Cupertino, Sunnyvale, MTV, Fremont Hub, RWC, Tanforan, Colma, Metreon Targets; MTV Walmart + Best Buy). No wristband/ticket intel. Next real event is online: Walmart.com Cyber Monday queue drop Mon Nov 30. Costco 30th UPCs/Figure Collection are on-order pipeline only (BA UPC est 12/15) \u2014 not line-up stock yet.",
   "where": "",
-  "checkAt": 1795954020000
+  "checkAt": 1795968420000
  },
  "alerts": [
+  {
+   "id": 330,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Metreon, San Francisco",
+   "status": "gone",
+   "notes": "Yeuthichpokemon 8:04 AM: Metreon Target OOS. No link in post.",
+   "link": "",
+   "createdAt": 1795968240000
+  },
+  {
+   "id": 342,
+   "retailer": "Target",
+   "product": "NeeDoh Color Changing",
+   "location": "Fremont Hub",
+   "status": "confirmed",
+   "notes": "JB_Splash 7:57 AM confirmed color-changing NeeDoh in stock; Pok\u00e9mon OOS at this store. Corroborated secondhand 7:51 AM. No link in post.",
+   "link": "",
+   "createdAt": 1795967820000
+  },
+  {
+   "id": 338,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon TCG (Ascended Heroes tins implied, product not named in post)",
+   "location": "Brentwood",
+   "status": "spotted",
+   "notes": "Secondhand only: '4' 7:56 AM 'Someone mentioned Brentwood is confirmed' \u2014 poster not there, no product/qty in post. Treat as unconfirmed. No link in post.",
+   "link": "",
+   "createdAt": 1795967760000
+  },
+  {
+   "id": 335,
+   "retailer": "Online",
+   "product": "Walmart.com Collectibles Drawing (Limited Time Drawing page)",
+   "location": "Walmart.com",
+   "status": "confirmed",
+   "notes": "StickyBot 7:52 AM stickied message: Walmart Collectibles Limited Time Drawing page; generic assortment, no specific products named.",
+   "link": "https://www.walmart.com/shop/collectibles/draw",
+   "createdAt": 1795967520000
+  },
+  {
+   "id": 325,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Fremont Hub",
+   "status": "gone",
+   "notes": "JB_Splash 7:52 AM: Fremont Hub OOS (Pok\u00e9mon). NeeDoh color-changing was in stock there \u2014 see NeeDoh alert. No link in post.",
+   "link": "",
+   "createdAt": 1795967520000
+  },
+  {
+   "id": 329,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Colma",
+   "status": "gone",
+   "notes": "Flyingriceball 7:50 AM: Colma Target OOS, no Pokemon (photo). No link in post.",
+   "link": "",
+   "createdAt": 1795967400000
+  },
+  {
+   "id": 337,
+   "retailer": "Target",
+   "product": "NeeDoh Color Glow (color-changing)",
+   "location": "Mountain View",
+   "status": "confirmed",
+   "notes": "Mikey 7:48 AM photo (NEE DOH COLOR GLOW boxes); 8:02 AM 'Mtv has a lot of those in stock'. Pok\u00e9mon OOS at this store. No link in post.",
+   "link": "",
+   "createdAt": 1795967280000
+  },
+  {
+   "id": 334,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Mountain View",
+   "status": "gone",
+   "notes": "Aaron 7:46 AM: Walmart MTV OOS (photo of empty shelf; only Naruto). No link in post.",
+   "link": "",
+   "createdAt": 1795967160000
+  },
+  {
+   "id": 339,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon TCG 30th Celebration UPC \u2014 on order, 240/warehouse",
+   "location": "Texas warehouses (San Antonio area)",
+   "status": "upcoming",
+   "notes": "AYoung1K 7:42 AM: Costco UPCs showing on order at Texas warehouses, 240 per warehouse in San Antonio area. Pipeline/on-order, not in-store. No link in post.",
+   "link": "",
+   "createdAt": 1795966920000
+  },
+  {
+   "id": 332,
+   "retailer": "Online",
+   "product": "Walmart.com Cyber Monday Pok\u00e9mon drop \u2014 queue system (30th UPC $179.99, Unova $79.99, 30th ex tin 2-pack $69.99, Binder $31.99)",
+   "location": "Walmart.com",
+   "status": "upcoming",
+   "notes": "AYoung1K 7:33/7:52 AM Nov 29: Cyber Monday drop (Mon Nov 30) will be a queue system, not a raffle; prices as posted. No link in the Discord post (in-window post carried no URL).",
+   "link": "",
+   "createdAt": 1795966380000
+  },
+  {
+   "id": 322,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG sleeved boosters + Pok\u00e9 Balls (Journey Together + Delta Reign)",
+   "location": "Pacific Commons, Fremont",
+   "status": "confirmed",
+   "notes": "Shelf photo 7:31 AM (LittleOppa); zalis 7:42 AM: Journey Together and Delta Reign still there. No link in post.",
+   "link": "",
+   "createdAt": 1795966260000
+  },
+  {
+   "id": 341,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon TCG upcoming: Ascended Heroes tins, 30th Bundles, 30th UPCs + 30th Figure Collection (PokeNotify pin)",
+   "location": "Nationwide / upcoming weeks",
+   "status": "upcoming",
+   "notes": "NEW Costco pin (pinned 8:05 AM by Julia): _Psy_ 7:28 AM repost of Dr.Apex/PokeNotify \u2014 busy in-store days ahead; 30th Figure Collection starts landing over next couple weeks; UPCs/Figure show in stock checker only once ON ORDER locally. Graphic says 149,000 units on order (differs from AYoung tracker 378,840 \u2014 different sources). AYoung 9:43 AM Nov 28 UPC pin edited 7:45 AM Nov 29: BA 41,040 est 12/15. No link in post.",
+   "link": "",
+   "createdAt": 1795966080000
+  },
+  {
+   "id": 324,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Redwood City",
+   "status": "gone",
+   "notes": "Jafs 7:27 AM: Target RWC OOS. No link in post.",
+   "link": "",
+   "createdAt": 1795966020000
+  },
+  {
+   "id": 343,
+   "retailer": "Target",
+   "product": "NeeDoh Gumdrop + assorted NeeDoh",
+   "location": "Santa Clara",
+   "status": "confirmed",
+   "notes": "AC 7:26 AM photo: full NeeDoh shelf at Santa Clara Target, NEE DOH GUMDROP boxes visible among assorted NeeDoh. No link in post.",
+   "link": "",
+   "createdAt": 1795965960000
+  },
+  {
+   "id": 328,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Mountain View",
+   "status": "gone",
+   "notes": "Mikey 7:24 AM: Mtv target OOS (photo of empty shelf). NeeDoh Color Glow in stock there \u2014 see NeeDoh alert. No link in post.",
+   "link": "",
+   "createdAt": 1795965840000
+  },
+  {
+   "id": 331,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Tanforan, San Bruno",
+   "status": "gone",
+   "notes": "Hard_Cor3 7:22 AM: Tanforan OOS (photo). Store opened 7 AM holiday hours. No link in post.",
+   "link": "",
+   "createdAt": 1795965720000
+  },
+  {
+   "id": 336,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Mountain View",
+   "status": "gone",
+   "notes": "Aaron 7:14 AM: Best Buy MTV OOS, manager said nothing today. No link in post.",
+   "link": "",
+   "createdAt": 1795965240000
+  },
+  {
+   "id": 326,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG ETBs + Mew/Mewtwo Figure Collection $39.99 (30th UPC gone)",
+   "location": "Bridgepoint, San Mateo",
+   "status": "confirmed",
+   "notes": "No line 7:03 AM but moving fast; 30th UPC bought by security (gone); ETB still in stock 7:30 AM; 'some left' 7:44 AM; aisle still stocked in 7:55 AM photo; poster also said 'cooked' 7:26 AM \u2014 signals conflict, stock thin. No link in post.",
+   "link": "",
+   "createdAt": 1795964580000
+  },
+  {
+   "id": 340,
+   "retailer": "Target",
+   "product": "NeeDoh Cloud",
+   "location": "Sunnyvale",
+   "status": "confirmed",
+   "notes": "CheNsTa 6:53 AM: manager said no Pokemon, only NeeDoh; 7:06 AM thread photo 'Cloud needoh'. Forwarded to #needoh by Julia 8:04 AM. No link in post.",
+   "link": "",
+   "createdAt": 1795963980000
+  },
+  {
+   "id": 333,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Sunnyvale",
+   "status": "gone",
+   "notes": "CheNsTa 6:53 AM: Sunnyvale Target manager said no Pokemon, only NeeDoh. No link in post.",
+   "link": "",
+   "createdAt": 1795963980000
+  },
+  {
+   "id": 327,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Cupertino",
+   "status": "gone",
+   "notes": "CheNsTa 6:52 AM: Cupertino Target manager came out and said no Pokemon. No link in post.",
+   "link": "",
+   "createdAt": 1795963920000
+  },
+  {
+   "id": 323,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG Delta Reign ETB + Booster Bundle (Unova Poster Collection present, not sellable until Dec 4)",
+   "location": "Pacific Commons, Fremont",
+   "status": "confirmed",
+   "notes": "Line ~10 before 7 AM holiday opening (jlodream 6:03 AM); Delta ETB + bundles in stock 7:10 AM; Unova Poster on shelf but could not sell, street date Dec 4, limit 2. Line formed \u2014 likely all gone by ~7:15 AM. No link in post.",
+   "link": "",
+   "createdAt": 1795960980000
+  },
   {
    "id": 321,
    "retailer": "Target",
@@ -3201,6 +3421,86 @@
  ],
  "southBay": [
   {
+   "id": 337,
+   "retailer": "Target",
+   "product": "NeeDoh Color Glow (color-changing)",
+   "location": "Mountain View",
+   "status": "confirmed",
+   "notes": "Mikey 7:48 AM photo (NEE DOH COLOR GLOW boxes); 8:02 AM 'Mtv has a lot of those in stock'. Pok\u00e9mon OOS at this store. No link in post.",
+   "link": "",
+   "createdAt": 1795967280000
+  },
+  {
+   "id": 334,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Mountain View",
+   "status": "gone",
+   "notes": "Aaron 7:46 AM: Walmart MTV OOS (photo of empty shelf; only Naruto). No link in post.",
+   "link": "",
+   "createdAt": 1795967160000
+  },
+  {
+   "id": 343,
+   "retailer": "Target",
+   "product": "NeeDoh Gumdrop + assorted NeeDoh",
+   "location": "Santa Clara",
+   "status": "confirmed",
+   "notes": "AC 7:26 AM photo: full NeeDoh shelf at Santa Clara Target, NEE DOH GUMDROP boxes visible among assorted NeeDoh. No link in post.",
+   "link": "",
+   "createdAt": 1795965960000
+  },
+  {
+   "id": 328,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Mountain View",
+   "status": "gone",
+   "notes": "Mikey 7:24 AM: Mtv target OOS (photo of empty shelf). NeeDoh Color Glow in stock there \u2014 see NeeDoh alert. No link in post.",
+   "link": "",
+   "createdAt": 1795965840000
+  },
+  {
+   "id": 336,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Mountain View",
+   "status": "gone",
+   "notes": "Aaron 7:14 AM: Best Buy MTV OOS, manager said nothing today. No link in post.",
+   "link": "",
+   "createdAt": 1795965240000
+  },
+  {
+   "id": 340,
+   "retailer": "Target",
+   "product": "NeeDoh Cloud",
+   "location": "Sunnyvale",
+   "status": "confirmed",
+   "notes": "CheNsTa 6:53 AM: manager said no Pokemon, only NeeDoh; 7:06 AM thread photo 'Cloud needoh'. Forwarded to #needoh by Julia 8:04 AM. No link in post.",
+   "link": "",
+   "createdAt": 1795963980000
+  },
+  {
+   "id": 333,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Sunnyvale",
+   "status": "gone",
+   "notes": "CheNsTa 6:53 AM: Sunnyvale Target manager said no Pokemon, only NeeDoh. No link in post.",
+   "link": "",
+   "createdAt": 1795963980000
+  },
+  {
+   "id": 327,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Cupertino",
+   "status": "gone",
+   "notes": "CheNsTa 6:52 AM: Cupertino Target manager came out and said no Pokemon. No link in post.",
+   "link": "",
+   "createdAt": 1795963920000
+  },
+  {
    "id": 320,
    "retailer": "Walmart",
    "product": "Pokemon mini tins",
@@ -3269,89 +3569,9 @@
    "notes": "Pinned 8:09 AM tables edited in window: on hand '-' everywhere by 12:36 PM check, 77 on order most stores. Brentwood IT 154, SSF IT 77, El Camino IT 154. Item 2007495, $76.49, limit 2. No link.",
    "link": "",
    "createdAt": 1795898160000
-  },
-  {
-   "id": 293,
-   "retailer": "Walmart",
-   "product": "Pok\u00e9mon TCG 30th Celebration Mini Tins $13.62 \u2014 still in stock at 11:17 AM",
-   "location": "Story Rd, San Jose",
-   "status": "confirmed",
-   "notes": "8:36 AM LiquidSake: $13.62, limit 2, at customer service, line 4-5. 9:41 AM 'alot more'. 11:17 AM Jason_K still at least a couple left. No link.",
-   "link": "",
-   "createdAt": 1795893420000
-  },
-  {
-   "id": 303,
-   "retailer": "Target",
-   "product": "NeeDoh Gumdrop \u2014 ~14 left in electronics",
-   "location": "Oakridge, San Jose",
-   "status": "confirmed",
-   "notes": "10:21 AM LiquidSake photo: ~14 Gumdrop NeeDohs left. Pokemon/OP OOS at same store. No link.",
-   "link": "",
-   "createdAt": 1795890060000
-  },
-  {
-   "id": 288,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG & One Piece \u2014 OOS",
-   "location": "Oakridge, San Jose",
-   "status": "gone",
-   "notes": "10:20 AM LiquidSake: OOS Pokemon and OP; worker said 100+ in line, stock for only 30-40 people. No link.",
-   "link": "",
-   "createdAt": 1795890000000
-  },
-  {
-   "id": 291,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG 30th Celebration drop \u2014 sold out / OOS",
-   "location": "Cottle, San Jose / Richmond / Pacific Commons, Fremont / The Plant, San Jose / Manteca / Whipple, Union City",
-   "status": "gone",
-   "notes": "Cottle OOS 8:12 AM (didn't have a lot). Richmond OOS 8:19 AM except a few battle decks. Pac Commons OOS 8:18 AM, re-confirmed 11:05 AM (Pokemon + OP gone). Plant OOS 10:18 AM. Manteca no Pokemon 8:43 AM. Whipple no Pokemon by 10:31 AM.",
-   "link": "",
-   "createdAt": 1795889880000
-  },
-  {
-   "id": 304,
-   "retailer": "Target",
-   "product": "NeeDoh Nice Cube \u2014 a few left",
-   "location": "Silver Creek, San Jose",
-   "status": "confirmed",
-   "notes": "10:01 AM mobster_s9 photo of NeeDoh Nice Cube, a few left. Same store only 2 battle decks left. No link.",
-   "link": "",
-   "createdAt": 1795888860000
-  },
-  {
-   "id": 299,
-   "retailer": "Best Buy",
-   "product": "Pok\u00e9mon TCG & One Piece \u2014 none / sold out",
-   "location": "San Carlos / Almaden, San Jose / Colma",
-   "status": "gone",
-   "notes": "San Carlos no Pokemon 9:55 AM. Almaden nothing at opening, no Pokemon or OP 9:29 AM. Colma line 14 at 8:57 AM, nothing 9:01 AM \u2014 stock sold Wed. No link.",
-   "link": "",
-   "createdAt": 1795888500000
-  },
-  {
-   "id": 287,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 only battle decks left (2 at Silver Creek)",
-   "location": "Silver Creek, San Jose / Serramonte, Daly City",
-   "status": "spotted",
-   "notes": "Silver Creek 9:49 AM: only 2 battle decks. Serramonte 9:46 AM: only battle decks left. No link.",
-   "link": "",
-   "createdAt": 1795888140000
-  },
-  {
-   "id": 298,
-   "retailer": "Target",
-   "product": "NeeDoh \u2014 stocked display in stock",
-   "location": "Story Rd, San Jose",
-   "status": "confirmed",
-   "notes": "9:31 AM jlvndin photo of stocked NeeDoh display at Target Story Rd. No link.",
-   "link": "",
-   "createdAt": 1795887060000
   }
  ],
  "counts": {
-  "total": 319
+  "total": 341
  }
 }
