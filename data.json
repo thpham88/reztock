@@ -1,13 +1,83 @@
 {
- "generatedAt": 1795998530138,
- "lastSweepAt": 1795996320000,
+ "generatedAt": 1796013049581,
+ "lastSweepAt": 1796009220000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. No line, ticket, wristband, drawing or raffle intel in the 12:07-4:07 PM window in either server. Only confirmed leftovers: Walmart Fairfield Iono's Bellibolt in stock 3:52 PM, Target BP Delta Reign blisters (a lot, 12:14 PM), and Serramonte decks almost gone at 12:31 PM. 19 Target OOS reports otherwise. Walmart.com Cyber Monday queue is tonight 9 PM online, not a line-up.",
+  "text": "Nothing worth lining up for right now. No line, ticket, wristband, drawing or raffle intel in the 4:07-8:07 PM window in either server, and no confirmed in-stock/restock/in-transit at any counted store. Only 6 OOS reports: Albany Target, Mountain View Walmart, B&N Webberstown Mall, Petaluma Target, Walnut Creek Target, SC Best Buy. South Bay Costcos still 'on order' for AH tins per chat speculation only \u2014 nothing moved to in transit. Walmart.com Cyber Monday queue is tonight 9 PM online, not a line-up.",
   "where": "",
-  "checkAt": 1795997220000
+  "checkAt": 1796011620000
  },
  "alerts": [
+  {
+   "id": 381,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG \u2014 OOS",
+   "location": "SC",
+   "status": "gone",
+   "notes": "sylar 7:27 PM: SC Best Buy OOS, photo. Location as written 'SC'. No link in post.",
+   "link": "",
+   "createdAt": 1796009220000
+  },
+  {
+   "id": 380,
+   "retailer": "Online",
+   "product": "NeeDoh Nice Lump of Coal \u2014 Walmart.com Cyber Monday queue tonight 9 PM (announced, NOT confirmed live)",
+   "location": "Walmart.com",
+   "status": "upcoming",
+   "notes": "LinkReaper 5:35 PM posted coal link for tonight 9 PM queue. orz 5:50 PM added Reindoh link https://www.walmart.com/ip/19663650689 (noted may not be part of drop). Not confirmed in stock.",
+   "link": "https://www.walmart.com/ip/21243204225",
+   "createdAt": 1796002500000
+  },
+  {
+   "id": 375,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 OOS",
+   "location": "Walnut Creek",
+   "status": "gone",
+   "notes": "chaoszcauser 5:27 PM: WC target OOS, photo. No link in post.",
+   "link": "",
+   "createdAt": 1796002020000
+  },
+  {
+   "id": 379,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 OOS",
+   "location": "Petaluma",
+   "status": "gone",
+   "notes": "rayrayy 5:06 PM: Pokemon OOS Petaluma target, photo of card aisle. No link in post.",
+   "link": "",
+   "createdAt": 1796000760000
+  },
+  {
+   "id": 377,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon TCG \u2014 No Pok\u00e9mon",
+   "location": "Webberstown Mall",
+   "status": "gone",
+   "notes": "mdizzle415 4:28 PM: B&N Webberstown Mall. No Pok\u00e9mon. No link in post.",
+   "link": "",
+   "createdAt": 1795998480000
+  },
+  {
+   "id": 376,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon TCG \u2014 OOS",
+   "location": "Mountain View",
+   "status": "gone",
+   "notes": "D_Y 4:16 PM: MTV Walmart oos, photo of empty shelf. No link in post.",
+   "link": "",
+   "createdAt": 1795997760000
+  },
+  {
+   "id": 378,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 OOS",
+   "location": "Albany",
+   "status": "gone",
+   "notes": "JohnnyDee 4:07 PM: Albany Target oos. No link in post.",
+   "link": "",
+   "createdAt": 1795997220000
+  },
   {
    "id": 368,
    "retailer": "Walmart",
@@ -3731,6 +3801,16 @@
  ],
  "southBay": [
   {
+   "id": 376,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon TCG \u2014 OOS",
+   "location": "Mountain View",
+   "status": "gone",
+   "notes": "D_Y 4:16 PM: MTV Walmart oos, photo of empty shelf. No link in post.",
+   "link": "",
+   "createdAt": 1795997760000
+  },
+  {
    "id": 371,
    "retailer": "Target",
    "product": "Pok\u00e9mon TCG \u2014 OOS",
@@ -3869,19 +3949,9 @@
    "notes": "CheNsTa 6:53 AM: manager said no Pokemon, only NeeDoh; 7:06 AM thread photo 'Cloud needoh'. Forwarded to #needoh by Julia 8:04 AM. No link in post.",
    "link": "",
    "createdAt": 1795963980000
-  },
-  {
-   "id": 333,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG",
-   "location": "Sunnyvale",
-   "status": "gone",
-   "notes": "CheNsTa 6:53 AM: Sunnyvale Target manager said no Pokemon, only NeeDoh. No link in post.",
-   "link": "",
-   "createdAt": 1795963980000
   }
  ],
  "counts": {
-  "total": 372
+  "total": 379
  }
 }
