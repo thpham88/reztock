@@ -1,13 +1,73 @@
 {
- "generatedAt": 1796013049581,
- "lastSweepAt": 1796009220000,
+ "generatedAt": 1796027294483,
+ "lastSweepAt": 1796023860000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. No line, ticket, wristband, drawing or raffle intel in the 4:07-8:07 PM window in either server, and no confirmed in-stock/restock/in-transit at any counted store. Only 6 OOS reports: Albany Target, Mountain View Walmart, B&N Webberstown Mall, Petaluma Target, Walnut Creek Target, SC Best Buy. South Bay Costcos still 'on order' for AH tins per chat speculation only \u2014 nothing moved to in transit. Walmart.com Cyber Monday queue is tonight 9 PM online, not a line-up.",
+  "text": "Nothing worth lining up for right now. No lines, chairs, wristbands or tickets reported in either server in the 8:07 PM-12:07 AM window. Only signals were online: Walmart Collectibles Drawing 9-10 PM Nov 29 (now closed, results up to 72h), Costco Ascended Heroes on order/in transit expected Nov 30-Dec 1 with no store or drop time confirmed, and a new Costco 30th Figure Collection Bundle loaded on backend with no drop date.",
   "where": "",
-  "checkAt": 1796011620000
+  "checkAt": 1796026020000
  },
  "alerts": [
+  {
+   "id": 384,
+   "retailer": "Costco",
+   "product": "Pokemon TCG Ascended Heroes",
+   "location": "",
+   "status": "spotted",
+   "notes": "Manny 11:31 PM: most Costcos on order again, probably tomorrow or Tuesday (Nov 30 / Dec 1). In transit / on order counts for Pokemon. No specific location named. No link in post.",
+   "link": "",
+   "createdAt": 1796023860000
+  },
+  {
+   "id": 382,
+   "retailer": "Costco",
+   "product": "Pokemon TCG 30th Celebration Figure Collection Bundle (Mew + Mewtwo)",
+   "location": "",
+   "status": "upcoming",
+   "notes": "NEW Costco pin (Manny 10:55 PM, pinned by Julia 11:41 PM): loaded on backend, Online SKU 2007498, In-Store SKU 2007497, $50.99 for both (MSRP $59.98), limit 1. Expected online + in-store, NO confirmed drop date. No link in Discord post.",
+   "link": "",
+   "createdAt": 1796021700000
+  },
+  {
+   "id": 383,
+   "retailer": "Target",
+   "product": "Pokemon (unspecified)",
+   "location": "A Street, Hayward",
+   "status": "gone",
+   "notes": "Risan210 9:45 PM: A street target pokemon OOS, photo of empty shelves.",
+   "link": "",
+   "createdAt": 1796017500000
+  },
+  {
+   "id": 387,
+   "retailer": "Online",
+   "product": "NeeDoh Nice Cube / NeeDoh Niceberg Stackables Sensory Sampler (with Nice Ice Baby + Chip)",
+   "location": "Walmart.com (online drawing)",
+   "status": "confirmed",
+   "notes": "NeeDoh in Walmart Collectibles Drawing 9-10 PM Nov 29, $15 combined per #needoh posts. No individual product link; drawing link attached. No in-store NeeDoh finding in window.",
+   "link": "https://www.walmart.com/shop/collectibles/draw",
+   "createdAt": 1796015100000
+  },
+  {
+   "id": 385,
+   "retailer": "Online",
+   "product": "Walmart Collectibles Drawing \u2014 30th Celebration UPC, Poster Collection, Binder, 2-pack tins, Delta Reign blister, Unova Heavy Hitters",
+   "location": "Walmart.com (online drawing)",
+   "status": "confirmed",
+   "notes": "Drawing live 9-10 PM Nov 29, both servers reported. UPC $225 in drawing. Results up to 72h, auto-charge if selected. Winner reported 3x Mewtwo Figure Collections 11:27 PM.",
+   "link": "https://www.walmart.com/shop/collectibles/draw",
+   "createdAt": 1796014800000
+  },
+  {
+   "id": 386,
+   "retailer": "Barnes & Noble",
+   "product": "Pokemon (unspecified)",
+   "location": "Emeryville",
+   "status": "gone",
+   "notes": "Alley 8:57 PM in Emeryville barnes OOS thread: no restock (confirming 10:58 AM OOS post).",
+   "link": "",
+   "createdAt": 1796014620000
+  },
   {
    "id": 381,
    "retailer": "Best Buy",
@@ -3952,6 +4012,6 @@
   }
  ],
  "counts": {
-  "total": 379
+  "total": 385
  }
 }
