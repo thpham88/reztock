@@ -1,13 +1,123 @@
 {
- "generatedAt": 1796040938094,
- "lastSweepAt": 1796023860000,
+ "generatedAt": 1796056143730,
+ "lastSweepAt": 1796054460000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. 4h keyword sweep 12:07-4:07 AM Nov 30: zero restock, line, wristband, ticket, or drawing posts in either server; key channels silent since Nov 29 evening, Costco pins unchanged.",
+  "text": "Nothing worth lining up for right now. Every Target checked this morning (Santa Clara, Cupertino, Sunnyvale, Story, Coleman, Fremont Hub, Dublin, Pac Commons, Westlake, Metreon, Serramonte, Stonestown, RWC, Albany, Emeryville) was Pokemon OOS; the only line reported was 3 people at Cupertino at 6:51 AM and that store had nothing. One Piece OP-18 sleeved boosters ($6.99) are in stock now at Bayfair Target \u2014 walk in, no line intel. Costco Ascended Heroes Mini Tins still on order/in transit, no drop yet. No wristband/ticket intel.",
   "where": "",
-  "checkAt": 1796040420000
+  "checkAt": 1796054820000
  },
  "alerts": [
+  {
+   "id": 398,
+   "retailer": "Target",
+   "product": "NeeDoh",
+   "location": "Coleman, San Jose + Pacific Commons, Fremont (Squeezy only)",
+   "status": "confirmed",
+   "notes": "Coleman 8:01 AM: employee said no more Pokemon boxes, only NeeDohs left. Pac Commons 7:39 AM: only NeeDoh Squeezy left. No links in posts.",
+   "link": "",
+   "createdAt": 1796054460000
+  },
+  {
+   "id": 394,
+   "retailer": "Target",
+   "product": "NeeDoh",
+   "location": "Redwood City",
+   "status": "confirmed",
+   "notes": "stully 7:59 AM: 'Oos RWC Target but they do have Needoh' + image. Pokemon OOS there. No link in post.",
+   "link": "",
+   "createdAt": 1796054340000
+  },
+  {
+   "id": 393,
+   "retailer": "Target",
+   "product": "Pokemon TCG \u2014 OOS",
+   "location": "Westlake + Metreon SF + Serramonte + Stonestown SF + Redwood City + BP (Peninsula)",
+   "status": "gone",
+   "notes": "All OOS at open/morning: BP no Pokemon at open 7:02 AM; Westlake OOS 7:03 AM; Metreon OOS 7:43 AM (Target opens 7 AM holiday season); Serramonte OOS 7:53 AM; Stonestown OOS 7:58 AM; RWC OOS (NeeDoh in stock there). No links in posts.",
+   "link": "",
+   "createdAt": 1796054280000
+  },
+  {
+   "id": 389,
+   "retailer": "Target",
+   "product": "One Piece OP-18 'The Dominance of God' sleeved booster packs \u2014 $6.99",
+   "location": "Bayfair, San Leandro",
+   "status": "confirmed",
+   "notes": "Lendurzz 7:57 AM: 'Bayfair got ops' + photo showing OP-18 sleeved boosters at $6.99 at Bayfair Target \u2014 MSRP range, in stock. No link in post (in-store). Pokemon OOS at same store reported just after window.",
+   "link": "",
+   "createdAt": 1796054220000
+  },
+  {
+   "id": 396,
+   "retailer": "Target",
+   "product": "NeeDoh (incl. Squeezy types)",
+   "location": "Silver Creek, San Jose + The Plant, San Jose",
+   "status": "confirmed",
+   "notes": "pnayctwmn23 7:16 AM Silver Creek Target San Jose + photos; 7:44 AM NeeDohs at The Plant San Jose (store not named in post; Squeezy types described 7:29 AM). No link in posts.",
+   "link": "",
+   "createdAt": 1796053440000
+  },
+  {
+   "id": 388,
+   "retailer": "Target",
+   "product": "Pokemon TCG \u2014 OOS",
+   "location": "Santa Clara (Camino Real) + Cupertino + Sunnyvale + Story Road + Coleman, San Jose",
+   "status": "gone",
+   "notes": "Morning checks all OOS: Santa Clara manager said no Pokemon 6:48 AM; Cupertino 3 in line 6:51 AM, nothing 7:05 AM; Sunnyvale OOS 7:04 AM; Story Road OOS 7:06 AM; Coleman OOS 7:23 AM (only NeeDoh left). No links in posts.",
+   "link": "",
+   "createdAt": 1796052180000
+  },
+  {
+   "id": 395,
+   "retailer": "Target",
+   "product": "NeeDoh",
+   "location": "BP Target (Peninsula)",
+   "status": "gone",
+   "notes": "hbbkinko thread from 6:46 AM: 2 at BP, then 4, box put out 7:06 AM, still some 7:10 AM, all gone by 7:19 AM (dbk.). Pokemon OOS at open. Store shorthand 'BP' not spelled out in thread. No link in post.",
+   "link": "",
+   "createdAt": 1796051940000
+  },
+  {
+   "id": 390,
+   "retailer": "Target",
+   "product": "Pokemon TCG \u2014 OOS (One Piece also OOS at Fremont Hub)",
+   "location": "Fremont Hub + Amador Dublin + Pacific Commons Fremont + Albany + Emeryville",
+   "status": "gone",
+   "notes": "Fremont Hub: no Pokemon, no OP 7:06 AM (NeeDoh only). Amador Dublin OOS at opening 7:04 AM. Pac Commons OOS 7:23 AM (NeeDoh Squeezy only). Albany & Emeryville both OOS 7:17 AM (server 2, Tones). No links in posts.",
+   "link": "",
+   "createdAt": 1796051820000
+  },
+  {
+   "id": 392,
+   "retailer": "Online",
+   "product": "Walmart Collectibles Drawing \u2014 winners out: 30th Celebration UPCs, Unova Heavy Hitters, tins, Poster & Binder Collections",
+   "location": "Walmart.com (online drawing)",
+   "status": "confirmed",
+   "notes": "Drawing result emails from 4:32 AM; GVLU 7:06 AM 'Walmart draw winners are out.' Dozens of wins reported (UPCs, Unova HH, tins); several winners had cards declined as fraud; a few wins cancelled. No link in the Discord posts in this window.",
+   "link": "",
+   "createdAt": 1796051160000
+  },
+  {
+   "id": 397,
+   "retailer": "Target",
+   "product": "NeeDoh (incl. Candy Swirl)",
+   "location": "Fremont Hub",
+   "status": "confirmed",
+   "notes": "Romanovski thread from 5:48 AM: 2 at Fremont Hub, counts rose to 5 by 6:29 AM; Candy Swirl Needoh noted 7:01 AM. Pokemon and One Piece OOS there. No link in post.",
+   "link": "",
+   "createdAt": 1796048940000
+  },
+  {
+   "id": 391,
+   "retailer": "Costco",
+   "product": "Pokemon TCG Ascended Heroes Mini Tins (5-pack)",
+   "location": "Bay Area + Santa Cruz area",
+   "status": "spotted",
+   "notes": "_Psy_ 6:25 AM: as of yesterday morning everywhere still on order (PokeNotify scan). frooomz 7:11 AM: on order in Santa Cruz and surrounding. In transit / on order counts for Pokemon. No confirmed in-stock drop. No link in post.",
+   "link": "",
+   "createdAt": 1796048700000
+  },
   {
    "id": 384,
    "retailer": "Costco",
@@ -3861,6 +3971,36 @@
  ],
  "southBay": [
   {
+   "id": 398,
+   "retailer": "Target",
+   "product": "NeeDoh",
+   "location": "Coleman, San Jose + Pacific Commons, Fremont (Squeezy only)",
+   "status": "confirmed",
+   "notes": "Coleman 8:01 AM: employee said no more Pokemon boxes, only NeeDohs left. Pac Commons 7:39 AM: only NeeDoh Squeezy left. No links in posts.",
+   "link": "",
+   "createdAt": 1796054460000
+  },
+  {
+   "id": 396,
+   "retailer": "Target",
+   "product": "NeeDoh (incl. Squeezy types)",
+   "location": "Silver Creek, San Jose + The Plant, San Jose",
+   "status": "confirmed",
+   "notes": "pnayctwmn23 7:16 AM Silver Creek Target San Jose + photos; 7:44 AM NeeDohs at The Plant San Jose (store not named in post; Squeezy types described 7:29 AM). No link in posts.",
+   "link": "",
+   "createdAt": 1796053440000
+  },
+  {
+   "id": 388,
+   "retailer": "Target",
+   "product": "Pokemon TCG \u2014 OOS",
+   "location": "Santa Clara (Camino Real) + Cupertino + Sunnyvale + Story Road + Coleman, San Jose",
+   "status": "gone",
+   "notes": "Morning checks all OOS: Santa Clara manager said no Pokemon 6:48 AM; Cupertino 3 in line 6:51 AM, nothing 7:05 AM; Sunnyvale OOS 7:04 AM; Story Road OOS 7:06 AM; Coleman OOS 7:23 AM (only NeeDoh left). No links in posts.",
+   "link": "",
+   "createdAt": 1796052180000
+  },
+  {
    "id": 376,
    "retailer": "Walmart",
    "product": "Pok\u00e9mon TCG \u2014 OOS",
@@ -3979,39 +4119,9 @@
    "notes": "AC 7:26 AM photo: full NeeDoh shelf at Santa Clara Target, NEE DOH GUMDROP boxes visible among assorted NeeDoh. No link in post.",
    "link": "",
    "createdAt": 1795965960000
-  },
-  {
-   "id": 328,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG",
-   "location": "Mountain View",
-   "status": "gone",
-   "notes": "Mikey 7:24 AM: Mtv target OOS (photo of empty shelf). NeeDoh Color Glow in stock there \u2014 see NeeDoh alert. No link in post.",
-   "link": "",
-   "createdAt": 1795965840000
-  },
-  {
-   "id": 336,
-   "retailer": "Best Buy",
-   "product": "Pok\u00e9mon TCG",
-   "location": "Mountain View",
-   "status": "gone",
-   "notes": "Aaron 7:14 AM: Best Buy MTV OOS, manager said nothing today. No link in post.",
-   "link": "",
-   "createdAt": 1795965240000
-  },
-  {
-   "id": 340,
-   "retailer": "Target",
-   "product": "NeeDoh Cloud",
-   "location": "Sunnyvale",
-   "status": "confirmed",
-   "notes": "CheNsTa 6:53 AM: manager said no Pokemon, only NeeDoh; 7:06 AM thread photo 'Cloud needoh'. Forwarded to #needoh by Julia 8:04 AM. No link in post.",
-   "link": "",
-   "createdAt": 1795963980000
   }
  ],
  "counts": {
-  "total": 385
+  "total": 396
  }
 }
