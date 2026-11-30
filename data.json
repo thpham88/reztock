@@ -1,13 +1,193 @@
 {
- "generatedAt": 1796056143730,
- "lastSweepAt": 1796054460000,
+ "generatedAt": 1796071322674,
+ "lastSweepAt": 1796069100000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. Every Target checked this morning (Santa Clara, Cupertino, Sunnyvale, Story, Coleman, Fremont Hub, Dublin, Pac Commons, Westlake, Metreon, Serramonte, Stonestown, RWC, Albany, Emeryville) was Pokemon OOS; the only line reported was 3 people at Cupertino at 6:51 AM and that store had nothing. One Piece OP-18 sleeved boosters ($6.99) are in stock now at Bayfair Target \u2014 walk in, no line intel. Costco Ascended Heroes Mini Tins still on order/in transit, no drop yet. No wristband/ticket intel.",
+  "text": "Nothing worth lining up for right now. Morning B&N drops are done: Cupertino UPCs sold out by 11:12 AM (line was 10 AM, product 11 AM), Stevens Creek had <15 items total, Hillsdale had 5-7 in line but no Pokemon. Go-now leftovers only: Target Serramonte battle decks (~15), Pleasant Hill ~12 Delta Reign ETBs, Walmart Trinity 30th mini tins. Costco Figure Collection not arriving until ~12/5 per chat intel, no drop today.",
   "where": "",
-  "checkAt": 1796054820000
+  "checkAt": 1796069220000
  },
  "alerts": [
+  {
+   "id": 415,
+   "retailer": "Online",
+   "product": "Walmart Collectibles Drawing - winners (UPC, tins, bundles)",
+   "location": "Online - Walmart.com",
+   "status": "confirmed",
+   "notes": "Cyber Monday drawing winners reported all window (many UPC wins 8:08 AM-12:05 PM, plus tins); some UPC wins auto-cancelled. No One Piece winners reported. Link exactly as posted Nov 29 poll.",
+   "link": "https://www.walmart.com/shop/departments/collectibles/limited-time-drawing",
+   "createdAt": 1796069100000
+  },
+  {
+   "id": 414,
+   "retailer": "Walmart",
+   "product": "NeeDoh",
+   "location": "Hesperian, San Leandro",
+   "status": "confirmed",
+   "notes": "Lots of dumplings and needohs 11:41 AM (specific types not answered). Target Hesperian had NO NeeDoh 11:32 AM. No link.",
+   "link": "",
+   "createdAt": 1796067660000
+  },
+  {
+   "id": 412,
+   "retailer": "Walmart",
+   "product": "One Piece / Pok\u00e9mon",
+   "location": "Hesperian, San Leandro",
+   "status": "gone",
+   "notes": "No OP or Pokemon 11:41 AM; NeeDoh in stock there (separate alert). No link.",
+   "link": "",
+   "createdAt": 1796067660000
+  },
+  {
+   "id": 404,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon",
+   "location": "South Bay / Peninsula / East Bay cluster",
+   "status": "gone",
+   "notes": "OOS in window: Mountain View 8:09, Tanforan 8:20, Albany 8:39, RWC 8:52, Santa Clara 10:03, Silver Creek 10:21, Livermore 10:36, Colma 10:45, Alameda 10:18, Amador/Dublin 11:38, Oakridge 11:26, Bayfair, Pacific Commons. No links.",
+   "link": "",
+   "createdAt": 1796067480000
+  },
+  {
+   "id": 410,
+   "retailer": "Target",
+   "product": "One Piece",
+   "location": "Bayfair, Hesperian, Whipple",
+   "status": "gone",
+   "notes": "Bayfair OP in stock at opening ($15.99 pegs, pre-window 7:57 AM) sold out by 11:14 AM. Hesperian OOS 11:32 AM, Whipple OOS 10:45 AM. No link. SJ/SF Bandai OOS not counted.",
+   "link": "",
+   "createdAt": 1796067120000
+  },
+  {
+   "id": 409,
+   "retailer": "Target",
+   "product": "NeeDoh Nice Cube Glow (mini)",
+   "location": "Santa Clara",
+   "status": "confirmed",
+   "notes": "5 in stock 11:27 AM, photo of display boxes. No link in post.",
+   "link": "",
+   "createdAt": 1796066820000
+  },
+  {
+   "id": 402,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon UPC + Delta Reign sleeved boosters",
+   "location": "Stevens Creek, San Jose",
+   "status": "confirmed",
+   "notes": "In stock 9:55 AM, <15 items total, line from 10 AM; update 11:23 AM: only 6 Day UPC and couple DR sleeves. No link in post.",
+   "link": "",
+   "createdAt": 1796066580000
+  },
+  {
+   "id": 399,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon UPC / Perfect Order ETB / 30th Booster / Delta Reign packs",
+   "location": "Brentwood",
+   "status": "gone",
+   "notes": "Store listed 6 Ultra, 2 Perfect Order ETB, 12 30th Booster, tons DR/PB packs, limit 1; UPC sold out and bundles likely gone by 11:21 AM, Mewtwo promo still at checkout. No link.",
+   "link": "",
+   "createdAt": 1796066460000
+  },
+  {
+   "id": 403,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon Ultra Premium Collection (UPC) + Delta Reign blisters",
+   "location": "Cupertino",
+   "status": "gone",
+   "notes": "In stock 9:43 AM, product out 11 AM, line from 10 AM; 6-16 UPCs reported (disputed); sold out by 11:12 AM; ~$275 after tax. No link in post.",
+   "link": "",
+   "createdAt": 1796065920000
+  },
+  {
+   "id": 406,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon",
+   "location": "Los Gatos / Hillsdale",
+   "status": "gone",
+   "notes": "Los Gatos sold out/nothing new 9:43 AM. Hillsdale: 5 in line 10:26, 7 by 10:32, but no Pokemon confirmed 11:11 AM. No links.",
+   "link": "",
+   "createdAt": 1796065860000
+  },
+  {
+   "id": 405,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon 30th Mini Tins",
+   "location": "Trinity, Stockton area",
+   "status": "confirmed",
+   "notes": "In stock 11:04 AM. No link in post.",
+   "link": "",
+   "createdAt": 1796065440000
+  },
+  {
+   "id": 411,
+   "retailer": "Target",
+   "product": "NeeDoh",
+   "location": "Bridgepointe, San Mateo / Redwood City",
+   "status": "confirmed",
+   "notes": "Bridgepointe NeeDoh in stock 8:49 AM photo. RWC: Wow Flake 8:52 AM, full display 10:56 AM, heavy restock noted 11:01 AM. No links.",
+   "link": "",
+   "createdAt": 1796064960000
+  },
+  {
+   "id": 401,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign ETBs",
+   "location": "Pleasant Hill",
+   "status": "confirmed",
+   "notes": "Small restock 10:49 AM: UPC gone, about a dozen Delta Reign ETBs left. Earlier OOS 10:19 AM. No link in post.",
+   "link": "",
+   "createdAt": 1796064540000
+  },
+  {
+   "id": 413,
+   "retailer": "Target",
+   "product": "NeeDoh Color Change / Squeezy",
+   "location": "Alameda / Pacific Commons",
+   "status": "confirmed",
+   "notes": "Alameda 10:18 AM: needohs and squeezys in stock; Wild Cats and Gum Drops gone by ~10:23 AM, Color Change left. Pac Commons ~8:37 AM: only Squeezy left. No links.",
+   "link": "",
+   "createdAt": 1796062680000
+  },
+  {
+   "id": 400,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG Battle Decks",
+   "location": "Serramonte",
+   "status": "confirmed",
+   "notes": "Still have both battle decks in cage 10:07 AM; ~15 left ~11:20 AM. No link in post.",
+   "link": "",
+   "createdAt": 1796062020000
+  },
+  {
+   "id": 408,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign checklane packs",
+   "location": "Antioch/Brentwood",
+   "status": "confirmed",
+   "notes": "In stock 9:57 AM, photo. No link in post.",
+   "link": "",
+   "createdAt": 1796061420000
+  },
+  {
+   "id": 416,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon Center Squishmallows - Psyduck and Chikorita",
+   "location": "Online - Pokemon Center",
+   "status": "confirmed",
+   "notes": "Posted as restock alert 9:25 AM. Second link in post: https://www.pokemoncenter.com/product/72-11265-101 (post does not say which is which).",
+   "link": "https://www.pokemoncenter.com/product/72-11264-101",
+   "createdAt": 1796059500000
+  },
+  {
+   "id": 407,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign",
+   "location": "A Street",
+   "status": "confirmed",
+   "notes": "A st Target has DLR 8:30 AM; PokeNotify noted ~3 packs. No link in post.",
+   "link": "",
+   "createdAt": 1796056200000
+  },
   {
    "id": 398,
    "retailer": "Target",
@@ -3971,6 +4151,46 @@
  ],
  "southBay": [
   {
+   "id": 409,
+   "retailer": "Target",
+   "product": "NeeDoh Nice Cube Glow (mini)",
+   "location": "Santa Clara",
+   "status": "confirmed",
+   "notes": "5 in stock 11:27 AM, photo of display boxes. No link in post.",
+   "link": "",
+   "createdAt": 1796066820000
+  },
+  {
+   "id": 402,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon UPC + Delta Reign sleeved boosters",
+   "location": "Stevens Creek, San Jose",
+   "status": "confirmed",
+   "notes": "In stock 9:55 AM, <15 items total, line from 10 AM; update 11:23 AM: only 6 Day UPC and couple DR sleeves. No link in post.",
+   "link": "",
+   "createdAt": 1796066580000
+  },
+  {
+   "id": 403,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon Ultra Premium Collection (UPC) + Delta Reign blisters",
+   "location": "Cupertino",
+   "status": "gone",
+   "notes": "In stock 9:43 AM, product out 11 AM, line from 10 AM; 6-16 UPCs reported (disputed); sold out by 11:12 AM; ~$275 after tax. No link in post.",
+   "link": "",
+   "createdAt": 1796065920000
+  },
+  {
+   "id": 406,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon",
+   "location": "Los Gatos / Hillsdale",
+   "status": "gone",
+   "notes": "Los Gatos sold out/nothing new 9:43 AM. Hillsdale: 5 in line 10:26, 7 by 10:32, but no Pokemon confirmed 11:11 AM. No links.",
+   "link": "",
+   "createdAt": 1796065860000
+  },
+  {
    "id": 398,
    "retailer": "Target",
    "product": "NeeDoh",
@@ -4079,49 +4299,9 @@
    "notes": "agalvin 8:36 AM: Santa Clara Target has some NeeDoh gumdrops; Pokemon OOS. No link in post.",
    "link": "",
    "createdAt": 1795970160000
-  },
-  {
-   "id": 345,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG",
-   "location": "Cottle, San Jose",
-   "status": "gone",
-   "notes": "El Gran Kabigon 8:21 AM: Cottle Target OOS + photo. No link in post.",
-   "link": "",
-   "createdAt": 1795969260000
-  },
-  {
-   "id": 337,
-   "retailer": "Target",
-   "product": "NeeDoh Color Glow (color-changing)",
-   "location": "Mountain View",
-   "status": "confirmed",
-   "notes": "Mikey 7:48 AM photo (NEE DOH COLOR GLOW boxes); 8:02 AM 'Mtv has a lot of those in stock'. Pok\u00e9mon OOS at this store. No link in post.",
-   "link": "",
-   "createdAt": 1795967280000
-  },
-  {
-   "id": 334,
-   "retailer": "Walmart",
-   "product": "Pok\u00e9mon TCG",
-   "location": "Mountain View",
-   "status": "gone",
-   "notes": "Aaron 7:46 AM: Walmart MTV OOS (photo of empty shelf; only Naruto). No link in post.",
-   "link": "",
-   "createdAt": 1795967160000
-  },
-  {
-   "id": 343,
-   "retailer": "Target",
-   "product": "NeeDoh Gumdrop + assorted NeeDoh",
-   "location": "Santa Clara",
-   "status": "confirmed",
-   "notes": "AC 7:26 AM photo: full NeeDoh shelf at Santa Clara Target, NEE DOH GUMDROP boxes visible among assorted NeeDoh. No link in post.",
-   "link": "",
-   "createdAt": 1795965960000
   }
  ],
  "counts": {
-  "total": 396
+  "total": 414
  }
 }
