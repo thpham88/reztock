@@ -1,13 +1,113 @@
 {
- "generatedAt": 1796093988726,
- "lastSweepAt": 1796091720000,
+ "generatedAt": 1796115052679,
+ "lastSweepAt": 1796111940000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. No line formed anywhere in the window (Dublin Amador: 'nobody was in line' 4:41 PM), no wristband/ticket reports, no in-transit reports. Only drawing was the Walmart online Cyber Monday drawing \u2014 winners already notified this morning, some multiple wins cancelled. Best lead is already on shelves, not a line-up: Dublin Amador Target Delta Reign blisters still reported 6:24 PM and plenty of One Piece there earlier. Pinole tins are street-dated Dec 4; Costco 30th Figure Bundle timing is unconfirmed.",
+  "text": "Nothing worth lining up for right now. Zero in-stock Pok\u00e9mon at counted retailers this window \u2014 Target/Best Buy/Costco reports were all OOS, and Costco Ascended Heroes tins are on order only (4,697 on order, 0 on hand, 0 in transit). No line counts, wristband or ticket intel. Next dated drop is Best Buy Fri Dec 4 at 7 AM (Black Bolt/White Flare, 30th tins/binder) \u2014 one sleeping-bag comment for Thu night, no store or line count yet, so no line-up call tonight.",
   "where": "",
-  "checkAt": 1796092980000
+  "checkAt": 1796114580000
  },
  "alerts": [
+  {
+   "id": 444,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon TCG 30th Celebration Figure Collection Bundle (Mew + Mewtwo)",
+   "location": "Northern California",
+   "status": "upcoming",
+   "notes": "11:59 PM Nov 30 (betterwithrice): Mew/Mewtwo figures still coming next week. No confirmed stock. No link in post.",
+   "link": "",
+   "createdAt": 1796111940000
+  },
+  {
+   "id": 442,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon TCG \u2014 no stock",
+   "location": "Great Oaks, San Jose",
+   "status": "gone",
+   "notes": "11:59 PM Nov 30 (Hellz_Odin): Great Oaks SJ doesn't have any stock the last few drops. No link in post.",
+   "link": "",
+   "createdAt": 1796111940000
+  },
+  {
+   "id": 443,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon TCG Ascended Heroes 2-Pack Tins \u2014 on order 4,697, on hand 0, in transit 0",
+   "location": "Northern California",
+   "status": "upcoming",
+   "notes": "NEW PIN: AYoung1K table updated Nov 30 11:28 PM PT, pinned 11:57 PM. OH 0, IT 0, OO 4,697. Manny 11:58 PM: Santa Clara/Sunnyvale bumped up to 154; 'last wave before upcs'. Same table reposted in Bay Area server #in-store-chat Dec 1 12:29 AM. No link in posts.",
+   "link": "",
+   "createdAt": 1796111820000
+  },
+  {
+   "id": 438,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 out of stock (East Bay cluster)",
+   "location": "East Bay (multiple)",
+   "status": "gone",
+   "notes": "OOS in window: Fallon 7:12 PM, 'phill' (as posted, unclear) 8:59 PM, Walnut Creek 10:03 PM. No links in posts.",
+   "link": "",
+   "createdAt": 1796104980000
+  },
+  {
+   "id": 435,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG \u2014 out of stock",
+   "location": "Colma",
+   "status": "gone",
+   "notes": "9:24 PM: 'Colma BB oos, asked around 9pm' (Dkshadow). No link in post.",
+   "link": "",
+   "createdAt": 1796102640000
+  },
+  {
+   "id": 439,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 out of stock (South Bay cluster)",
+   "location": "South Bay (multiple)",
+   "status": "gone",
+   "notes": "OOS in window: Westgate 7:04 PM + again 9:02 PM, Cottle 7:11 PM, Silver Creek 7:28 PM, Landess 8:37 PM, McKee 9:13 PM. Hillsdale 7:43 PM also OOS (retailer not stated in post text). No links in posts.",
+   "link": "",
+   "createdAt": 1796101980000
+  },
+  {
+   "id": 436,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 out of stock (SF Peninsula cluster)",
+   "location": "SF Peninsula (multiple)",
+   "status": "gone",
+   "notes": "OOS in window: Westlake 8:25 PM, Bp (as posted) 9:03 PM. No links in posts.",
+   "link": "",
+   "createdAt": 1796101380000
+  },
+  {
+   "id": 440,
+   "retailer": "Walmart",
+   "product": "NeeDoh Lump of Coal",
+   "location": "Manteca, Tracy, Milpitas, Salinas, Yuba City, Vacaville, Folsom, Lodi, Modesto",
+   "status": "spotted",
+   "notes": "Dropped Nov 30: Manteca/Tracy 8:42 PM, Milpitas 8:48 PM, Salinas/Yuba City/Vacaville/Folsom/Lodi/Modesto 8:51 PM; Yuba City dropped at opening. Retailer Walmart inferred from thread context (drop replies do not name it). No quantities, no link in posts.",
+   "link": "",
+   "createdAt": 1796100660000
+  },
+  {
+   "id": 441,
+   "retailer": "Walmart",
+   "product": "NeeDoh Lump of Coal \u2014 none found",
+   "location": "San Leandro (both Walmarts)",
+   "status": "gone",
+   "notes": "8:45 PM Nov 30 (Lala): went to both Walmarts in San Leandro, was not able to find any. No link in post.",
+   "link": "",
+   "createdAt": 1796100300000
+  },
+  {
+   "id": 437,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG \u2014 Dec 4 in-store drop: Black Bolt & White Flare Premium Collection $59.99, 30th Binder Collection $31.99, 30th ex Tins $21.99, Mega Forces Tins $21.99",
+   "location": "All stores (opens early 7 AM Fri Dec 4)",
+   "status": "upcoming",
+   "notes": "Announced 8:26 PM Nov 30 (Manny), corroborated 8:40 PM. All MSRP, quantities limited. One post 11:27 PM asked about sharing a sleeping bag Thu night/Fri morning \u2014 no store named, no line count. No link in posts.",
+   "link": "",
+   "createdAt": 1796099160000
+  },
   {
    "id": 430,
    "retailer": "Target",
@@ -4331,6 +4431,26 @@
  ],
  "southBay": [
   {
+   "id": 442,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon TCG \u2014 no stock",
+   "location": "Great Oaks, San Jose",
+   "status": "gone",
+   "notes": "11:59 PM Nov 30 (Hellz_Odin): Great Oaks SJ doesn't have any stock the last few drops. No link in post.",
+   "link": "",
+   "createdAt": 1796111940000
+  },
+  {
+   "id": 440,
+   "retailer": "Walmart",
+   "product": "NeeDoh Lump of Coal",
+   "location": "Manteca, Tracy, Milpitas, Salinas, Yuba City, Vacaville, Folsom, Lodi, Modesto",
+   "status": "spotted",
+   "notes": "Dropped Nov 30: Manteca/Tracy 8:42 PM, Milpitas 8:48 PM, Salinas/Yuba City/Vacaville/Folsom/Lodi/Modesto 8:51 PM; Yuba City dropped at opening. Retailer Walmart inferred from thread context (drop replies do not name it). No quantities, no link in posts.",
+   "link": "",
+   "createdAt": 1796100660000
+  },
+  {
    "id": 428,
    "retailer": "Best Buy",
    "product": "Pok\u00e9mon Delta Reign Booster Bundle \u2014 1 in stock per staff, otherwise OOS",
@@ -4459,29 +4579,9 @@
    "notes": "Marry009 10:27 AM: Walmart Gilroy holiday NeeDohs this morning; worker said Lump of Coal and Reindoh sold out at 8:30 AM; photo shows Nice Cube Candy Swirl. No link in post.",
    "link": "",
    "createdAt": 1795976820000
-  },
-  {
-   "id": 353,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG",
-   "location": "Story Road, San Jose",
-   "status": "gone",
-   "notes": "PK2OP 10:01 AM: Story Target OOS + photo. No link in post.",
-   "link": "",
-   "createdAt": 1795975260000
-  },
-  {
-   "id": 366,
-   "retailer": "Target",
-   "product": "NeeDoh assorted (Squeezy, color-change) \u2014 going fast, only color change left 10:51 AM",
-   "location": "Cupertino (presumed Target, retailer not named in posts)",
-   "status": "confirmed",
-   "notes": "Julia 9:58 AM Cupertino 9:15 stocked shelves photo; Rafureshia 10:07 AM going fast; blinky 10:51 AM only color change left. Retailer not named in posts. No link in posts.",
-   "link": "",
-   "createdAt": 1795975080000
   }
  ],
  "counts": {
-  "total": 432
+  "total": 442
  }
 }
