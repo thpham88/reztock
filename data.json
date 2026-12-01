@@ -1,13 +1,33 @@
 {
- "generatedAt": 1796115052679,
- "lastSweepAt": 1796111940000,
+ "generatedAt": 1796136978983,
+ "lastSweepAt": 1796136060000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. Zero in-stock Pok\u00e9mon at counted retailers this window \u2014 Target/Best Buy/Costco reports were all OOS, and Costco Ascended Heroes tins are on order only (4,697 on order, 0 on hand, 0 in transit). No line counts, wristband or ticket intel. Next dated drop is Best Buy Fri Dec 4 at 7 AM (Black Bolt/White Flare, 30th tins/binder) \u2014 one sleeping-bag comment for Thu night, no store or line count yet, so no line-up call tonight.",
+  "text": "Nothing worth lining up for right now. Morning Target lines (Cupertino 10, Landess 12, McKee 14, Silver Creek 8, Holger 5) were for Starbucks cups \u2014 Cupertino and Landess managers confirmed NO Pokemon, cups only. Other lines had no confirmed Pokemon product. No wristband/ticket intel, no confirmed TCG stock in window.",
   "where": "",
-  "checkAt": 1796114580000
+  "checkAt": 1796136180000
  },
  "alerts": [
+  {
+   "id": 446,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon \u2014 no Pok\u00e9mon stock, Starbucks cups only (15 cups)",
+   "location": "Landess",
+   "status": "gone",
+   "notes": "6:41 AM: 12 in line. No pokemon but 15 cups, 3 spots left; 6:43 AM cups only confirmed. No link in Discord post.",
+   "link": "",
+   "createdAt": 1796136060000
+  },
+  {
+   "id": 445,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon \u2014 no Pok\u00e9mon stock, Starbucks cups only",
+   "location": "Cupertino",
+   "status": "gone",
+   "notes": "6:26 AM: No pokemon; 6:42 AM manager announced no Pokemon. 10 in line at 6:12 AM for Pokemon/Starbucks. No link in Discord post.",
+   "link": "",
+   "createdAt": 1796135160000
+  },
   {
    "id": 444,
    "retailer": "Costco",
@@ -4431,6 +4451,16 @@
  ],
  "southBay": [
   {
+   "id": 445,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon \u2014 no Pok\u00e9mon stock, Starbucks cups only",
+   "location": "Cupertino",
+   "status": "gone",
+   "notes": "6:26 AM: No pokemon; 6:42 AM manager announced no Pokemon. 10 in line at 6:12 AM for Pokemon/Starbucks. No link in Discord post.",
+   "link": "",
+   "createdAt": 1796135160000
+  },
+  {
    "id": 442,
    "retailer": "Costco",
    "product": "Pok\u00e9mon TCG \u2014 no stock",
@@ -4569,19 +4599,9 @@
    "notes": "PK2OP 10:59 AM: Silver Creek Target OOS + photo. No link in post.",
    "link": "",
    "createdAt": 1795978740000
-  },
-  {
-   "id": 365,
-   "retailer": "Walmart",
-   "product": "NeeDoh holiday \u2014 Lump of Coal + Reindoh SOLD OUT 8:30 AM; NeeDoh Nice Cube Candy Swirl pictured",
-   "location": "Gilroy",
-   "status": "gone",
-   "notes": "Marry009 10:27 AM: Walmart Gilroy holiday NeeDohs this morning; worker said Lump of Coal and Reindoh sold out at 8:30 AM; photo shows Nice Cube Candy Swirl. No link in post.",
-   "link": "",
-   "createdAt": 1795976820000
   }
  ],
  "counts": {
-  "total": 442
+  "total": 444
  }
 }
