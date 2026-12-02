@@ -1,13 +1,183 @@
 {
- "generatedAt": 1796223414759,
- "lastSweepAt": 1796222280000,
+ "generatedAt": 1796244792495,
+ "lastSweepAt": 1796243880000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. No wristband/ticket intel and no named-product line reports in the 12:43-6:43 AM window. Small count reports only, product not named: Fremont Hub Target 4, Serra Target 2 rising to 5, Cupertino Target 9, Mountain View Target 3, Coleman Target 4, plus an unidentifiable 'BP' count 5 rising to 12. Go-now only: Walmart Almaden was fully stocked at 6:01 AM (mini tins / Mystery Power Box / 30th boxes in photos, binders 2 left ~6:35 AM) \u2014 already open, not a line-up. No One Piece, no NeeDoh, no confirmed online restock. Costco pins unchanged \u2014 AH tins still on order (OH 0, IT 0, OO 4,697).",
+  "text": "Nothing worth lining up for right now. No line, wristband or ticket intel at any counted retailer in the 6:43 AM-12:43 PM window. The only big line was SF Bandai (not a counted retailer): 2 in line 10:44 AM rising to 20-40 by 12:13 PM, line to Webster/Geary, for OP17/OP13/EB05/OP18 double packs \u2014 EB05 sold out, no prices stated. Go-now only: Pokemon Center invite-only 30th UPC online ($359.98 bundle), Target Delta Reign at Manteca (~6 bundles), Rohnert Park blisters and Serra (2), NeeDoh at San Ramon / Pacifica / Westgate Targets. Most Targets and all checked Barnes & Noble stores were OOS. Costco pins unchanged \u2014 AH tins OH 0, IT 0, OO 4,697. Best Buy stock counts not out yet, expected Thu evening.",
   "where": "",
-  "checkAt": 1796222580000
+  "checkAt": 1796244180000
  },
  "alerts": [
+  {
+   "id": 554,
+   "retailer": "Target",
+   "product": "Pokemon TCG \u2014 out of stock (cluster)",
+   "location": "East Bay: Bayfair, Livermore, Amador Dublin, A St Hayward, Walnut Creek, Phill, Richmond",
+   "status": "gone",
+   "notes": "OOS Dec 2 window: Bayfair 8:52 AM and 12:05 PM, Livermore 9:12/9:15 AM, Amador 9:28 AM and 12:23 PM, A St 10:04 AM, Walnut Creek 12:12 PM, Phill 12:38 PM, Richmond 7:22 AM BAPR. No links in posts.",
+   "link": "",
+   "createdAt": 1796243880000
+  },
+  {
+   "id": 553,
+   "retailer": "Target",
+   "product": "Pokemon TCG \u2014 out of stock (cluster)",
+   "location": "South Bay / Peninsula: Hillsdale, Plant, Metreon, Stonestown, Petaluma, Westlake",
+   "status": "gone",
+   "notes": "OOS Dec 2 window: Hillsdale 8:35 AM, Plant 8:55 AM (still OOS 9:48 AM BAPR), Metreon 7:05 AM, Stonestown 11:31 AM, Petaluma 10:46 AM, Westlake at open 7:03 AM. No links in posts.",
+   "link": "",
+   "createdAt": 1796239860000
+  },
+  {
+   "id": 544,
+   "retailer": "Target",
+   "product": "Pokemon Delta Reign blisters",
+   "location": "Rohnert Park",
+   "status": "spotted",
+   "notes": "11:29 AM Dec 2, Mareezyy: Delta Reign blisters Rohnert Park; Julia ping confirmed Target. No link in post.",
+   "link": "",
+   "createdAt": 1796239740000
+  },
+  {
+   "id": 555,
+   "retailer": "Barnes & Noble",
+   "product": "Pokemon TCG \u2014 out of stock / no cards",
+   "location": "Stevens Creek / Los Gatos / Cupertino / Hillsdale",
+   "status": "gone",
+   "notes": "OOS Dec 2: Stevens Creek 9:45 AM, Los Gatos 9:46 AM, Cupertino 10:58 AM, Hillsdale no cards 10:14 AM. Photos. No links in posts.",
+   "link": "",
+   "createdAt": 1796237880000
+  },
+  {
+   "id": 548,
+   "retailer": "Walmart",
+   "product": "Pokemon TCG boxes/tins \u2014 binders gone, other stock still shown",
+   "location": "Mountain View",
+   "status": "spotted",
+   "notes": "8:30 AM Dec 2 Aaron: MTV Walmart had stuff; 3 binders gone by 8:31 AM. 10:43 AM asoapier photo: display still stocked with assorted boxes/tins, names/counts not stated. No link in post.",
+   "link": "",
+   "createdAt": 1796236980000
+  },
+  {
+   "id": 540,
+   "retailer": "Online",
+   "product": "Pokemon TCG 30th Celebration Ultra Premium Collection Day & Night Bundle (BUNDLE1223) \u2014 $359.98",
+   "location": "PokemonCenter.com",
+   "status": "confirmed",
+   "notes": "10:34 AM Dec 2, clussyking order photo: BUNDLE1223 in stock via invite, $359.98; others confirmed ~$396 total. Bundle link in PBay post was truncated in view \u2014 no complete link captured, do not guess.",
+   "link": "",
+   "createdAt": 1796236440000
+  },
+  {
+   "id": 546,
+   "retailer": "Target",
+   "product": "Pokemon TCG \u2014 product not stated in post (a few left, photo)",
+   "location": "Capitol / McKee, San Jose",
+   "status": "spotted",
+   "notes": "9:49 AM Dec 2, pnayctwmn23: a few left at Target on Capitol and McKee, photo only for product. No link in post.",
+   "link": "",
+   "createdAt": 1796233740000
+  },
+  {
+   "id": 541,
+   "retailer": "Online",
+   "product": "Pokemon TCG 30th Celebration Ultra Premium Collection (UPC) \u2014 invite only, Day",
+   "location": "PokemonCenter.com",
+   "status": "confirmed",
+   "notes": "9:13 AM Dec 2, Julia: PKC UPC invite only. Day link in main field; Night: https://www.pokemoncenter.com/product/10-10448-122 . No price in post.",
+   "link": "https://www.pokemoncenter.com/product/10-10448-121",
+   "createdAt": 1796231580000
+  },
+  {
+   "id": 547,
+   "retailer": "Target",
+   "product": "NeeDoh color changing \u2014 some left",
+   "location": "San Ramon",
+   "status": "spotted",
+   "notes": "8:30 AM Dec 2, UmbreonRC: SR Target some color changing NeeDohs left, photo. No link in post.",
+   "link": "",
+   "createdAt": 1796229000000
+  },
+  {
+   "id": 549,
+   "retailer": "Online",
+   "product": "Pokemon TCG \u2014 Target drawing winners out (product not named in post)",
+   "location": "Target.com",
+   "status": "confirmed",
+   "notes": "8:26 AM Dec 2 GVLU: Target winners are out, check emails. 9:04 AM drawing email photo: selected, purchase by Dec 3 10am CT, product truncated 'Meg...' in screenshot. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1796228760000
+  },
+  {
+   "id": 551,
+   "retailer": "Target",
+   "product": "NeeDoh \u2014 some in stock (Pokemon OOS)",
+   "location": "Westgate, San Jose",
+   "status": "spotted",
+   "notes": "8:17 AM Dec 2, Gemhime03: Westgate OOS of Pokemon but has some NeeDohs & Squishy; retailer not named in post (Westgate Target). Photos. No link in post.",
+   "link": "",
+   "createdAt": 1796228220000
+  },
+  {
+   "id": 545,
+   "retailer": "Online",
+   "product": "Pokemon Delta Reign bundle \u2014 Target hit reported",
+   "location": "Target.com",
+   "status": "confirmed",
+   "notes": "8:14 AM Dec 2, Blocka: hit on Delta Reign bundle at Target (online implied by channel). No link in the Discord post.",
+   "link": "",
+   "createdAt": 1796228040000
+  },
+  {
+   "id": 543,
+   "retailer": "Target",
+   "product": "Pokemon Mega Evolution \u2013 Delta Reign booster bundles / 3-pack blisters / sleeved boosters / ETB",
+   "location": "Manteca",
+   "status": "spotted",
+   "notes": "8:06 AM Dec 2, Crodimmu: maybe 6 booster bundles, few 3pk blisters, a peg of sleeves, 1 ETB with a tear. No link in post.",
+   "link": "",
+   "createdAt": 1796227560000
+  },
+  {
+   "id": 556,
+   "retailer": "Target",
+   "product": "NeeDoh \u2014 out of stock (Pokemon also OOS)",
+   "location": "Colma",
+   "status": "gone",
+   "notes": "7:28 AM Dec 2, labrat6512: Colma OOS Pokemon and NeeDoh. No link in post.",
+   "link": "",
+   "createdAt": 1796225280000
+  },
+  {
+   "id": 550,
+   "retailer": "Target",
+   "product": "NeeDoh color changing",
+   "location": "Pacifica",
+   "status": "spotted",
+   "notes": "7:11 AM Dec 2, Gengarlicious: Pac Target Pokemon OOS, they have color changing NeeDohs. No link in post.",
+   "link": "",
+   "createdAt": 1796224260000
+  },
+  {
+   "id": 542,
+   "retailer": "Target",
+   "product": "Pokemon Delta Reign \u2014 2 reported",
+   "location": "Serra",
+   "status": "spotted",
+   "notes": "7:09 AM Dec 2, Julia: 2 at Serra Target. No link in post.",
+   "link": "",
+   "createdAt": 1796224140000
+  },
+  {
+   "id": 552,
+   "retailer": "Target",
+   "product": "Pokemon TCG \u2014 product not stated in post (count report, 7 reported)",
+   "location": "Redwood City",
+   "status": "spotted",
+   "notes": "6:59 AM Dec 2, VossButchykun: 7 at RWC Target, product not named. No link in post.",
+   "link": "",
+   "createdAt": 1796223540000
+  },
   {
    "id": 535,
    "retailer": "Target",
@@ -5381,6 +5551,46 @@
  ],
  "southBay": [
   {
+   "id": 555,
+   "retailer": "Barnes & Noble",
+   "product": "Pokemon TCG \u2014 out of stock / no cards",
+   "location": "Stevens Creek / Los Gatos / Cupertino / Hillsdale",
+   "status": "gone",
+   "notes": "OOS Dec 2: Stevens Creek 9:45 AM, Los Gatos 9:46 AM, Cupertino 10:58 AM, Hillsdale no cards 10:14 AM. Photos. No links in posts.",
+   "link": "",
+   "createdAt": 1796237880000
+  },
+  {
+   "id": 548,
+   "retailer": "Walmart",
+   "product": "Pokemon TCG boxes/tins \u2014 binders gone, other stock still shown",
+   "location": "Mountain View",
+   "status": "spotted",
+   "notes": "8:30 AM Dec 2 Aaron: MTV Walmart had stuff; 3 binders gone by 8:31 AM. 10:43 AM asoapier photo: display still stocked with assorted boxes/tins, names/counts not stated. No link in post.",
+   "link": "",
+   "createdAt": 1796236980000
+  },
+  {
+   "id": 546,
+   "retailer": "Target",
+   "product": "Pokemon TCG \u2014 product not stated in post (a few left, photo)",
+   "location": "Capitol / McKee, San Jose",
+   "status": "spotted",
+   "notes": "9:49 AM Dec 2, pnayctwmn23: a few left at Target on Capitol and McKee, photo only for product. No link in post.",
+   "link": "",
+   "createdAt": 1796233740000
+  },
+  {
+   "id": 551,
+   "retailer": "Target",
+   "product": "NeeDoh \u2014 some in stock (Pokemon OOS)",
+   "location": "Westgate, San Jose",
+   "status": "spotted",
+   "notes": "8:17 AM Dec 2, Gemhime03: Westgate OOS of Pokemon but has some NeeDohs & Squishy; retailer not named in post (Westgate Target). Photos. No link in post.",
+   "link": "",
+   "createdAt": 1796228220000
+  },
+  {
    "id": 537,
    "retailer": "Target",
    "product": "Pokemon TCG \u2014 product not stated in post (count report)",
@@ -5489,49 +5699,9 @@
    "notes": "Thread 12:30 PM: Unova Heavy Hitters release date 12/04. No link in post.",
    "link": "",
    "createdAt": 1796157000000
-  },
-  {
-   "id": 461,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 OOS cluster (South Bay)",
-   "location": "Sunnyvale, Colman SJ, Westgate SJ, Silver Creek SJ, Plant SJ, Story Rd SJ",
-   "status": "gone",
-   "notes": "OOS reports 7:22 AM\u201312:10 PM. Silver Creek: ~18 units, ~20 in line, sold out. Colman: Pok\u00e9mon & OP OOS 8:04 AM. No links in posts.",
-   "link": "",
-   "createdAt": 1796155800000
-  },
-  {
-   "id": 468,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 OOS cluster (Peninsula / North Bay / Central Valley)",
-   "location": "Mountain View, BP, Pleasant Hill, San Rafael, Santa Rosa, Westlake, Manteca, Lathrop",
-   "status": "gone",
-   "notes": "OOS reports 8:57 AM\u201310:33 AM. BP: no Pok\u00e9mon, no OP, no NeeDoh 8:57 AM. Santa Rosa gone by 9:40 AM after opening stock. Pacific Commons OOS 10:26 AM, later packs in back 12:11 PM. No links in posts.",
-   "link": "",
-   "createdAt": 1796149980000
-  },
-  {
-   "id": 518,
-   "retailer": "Walmart",
-   "product": "NeeDoh + squishies",
-   "location": "Morgan Hill",
-   "status": "spotted",
-   "notes": "Spotted 10:32 AM, photo post. No link in post.",
-   "link": "",
-   "createdAt": 1796149920000
-  },
-  {
-   "id": 479,
-   "retailer": "Walmart",
-   "product": "NeeDoh (+ some squishes)",
-   "location": "Morgan Hill",
-   "status": "spotted",
-   "notes": "Youngbuck66 10:32 AM. No link in post.",
-   "link": "",
-   "createdAt": 1796149920000
   }
  ],
  "counts": {
-  "total": 537
+  "total": 554
  }
 }
