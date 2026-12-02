@@ -1,13 +1,143 @@
 {
- "generatedAt": 1796158692797,
- "lastSweepAt": 1796155980000,
+ "generatedAt": 1796180450138,
+ "lastSweepAt": 1796177820000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. This morning's Target Delta Reign/30th stock sold out fast at most stores (Silver Creek ~20 in line for ~18 units, gone; Santa Rosa gone by 9:40 AM) and the B&N triple restock drew only 9\u201312 in line with stock unconfirmed. Leftover/go-now only: Pacific Commons packs in back (12:11 PM), Amador Dublin Delta Reign, B&N Cupertino UPCs. Next real line-up: Best Buy Fri Dec 4, 7 AM drop (30th/Mega Forces tins $21.99).",
+  "text": "Nothing worth lining up for right now. Dec 1 morning Delta Reign wave at Targets is mostly gone by afternoon, triple Barnes & Noble 11 AM restock is done, and Costco had no new stock (2:40 PM ping was a false alert, pins unchanged). Next line-up opportunity is Fri Dec 4, 7 AM Best Buy drop (30th Tin $21.99, Mega Forces Tin $21.99, Unova Heavy Hitters) \u2014 lines expected 4-5 AM that morning, stock numbers expected Dec 2-3. Go-now leftovers only: Target Pacific Commons Delta Reign packs in back (some left 1:44 PM), Target Petaluma Delta Reign 2:24 PM, Walmart Pleasanton Bellibolt ex 4:20 PM.",
   "where": "",
-  "checkAt": 1796157780000
+  "checkAt": 1796179380000
  },
  "alerts": [
+  {
+   "id": 519,
+   "retailer": "Walmart",
+   "product": "NeeDoh Dumplings",
+   "location": "Milpitas / Hesperian",
+   "status": "confirmed",
+   "notes": "Milpitas: Dumplings in stock 12:55 PM (photo). Hesperian: only NeeDoh Dumplings 6:17 PM. No link in posts.",
+   "link": "",
+   "createdAt": 1796177820000
+  },
+  {
+   "id": 507,
+   "retailer": "Online",
+   "product": "Walmart Collectibles Drawing winners \u2014 Pok\u00e9mon 30th UPC + Mega Forces EX Tin",
+   "location": "Walmart.com",
+   "status": "confirmed",
+   "notes": "Win notifications all day Dec 1: Mega Forces EX Tin win 12:55 PM; 30th UPC win 5:44 PM (random Night/Day variant) + 10:53 AM Bay Area server; double win from Sunday drawing 7:14 AM. Drawing link from posts.",
+   "link": "https://www.walmart.com/shop/collectibles/draw",
+   "createdAt": 1796175840000
+  },
+  {
+   "id": 496,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon \u2014 out of stock (cluster)",
+   "location": "East Bay: Fallon, Fremont Hub, Whipple, Pinole, Pleasant Hill, Richmond, Walnut Creek, Bayfair, A St Hayward",
+   "status": "gone",
+   "notes": "OOS Dec 1: Fallon 8:13 AM; Fremont Hub 8:17 AM & 4:59 PM; Whipple 8:23 AM & 2:32 PM; Pinole 8:53 AM; Pleasant Hill 9:31 AM & 4:14 PM; Richmond 9:41 AM; Walnut Creek 12:13 PM; Bayfair 12:56 PM & 5:21 PM; A St Hayward 4:44 PM. No link in posts.",
+   "link": "",
+   "createdAt": 1796172240000
+  },
+  {
+   "id": 494,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon \u2014 out of stock (cluster)",
+   "location": "Peninsula/North/Central: Westlake, Tanforan, Redwood City, Serra, San Rafael, Fairfield, Manteca",
+   "status": "gone",
+   "notes": "OOS Dec 1: Westlake ~10:10 AM; Tanforan 1:18 PM; Redwood City 3:52 PM (line ~20 at 6:50 AM for Pokemon/NeeDoh/Starbucks); Serra 4:26 PM; San Rafael 9:43 AM; Fairfield 9:56 AM; Manteca 9:38 AM no Pokemon. No link in posts.",
+   "link": "",
+   "createdAt": 1796171160000
+  },
+  {
+   "id": 506,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon Iono's Bellibolt ex box",
+   "location": "Pleasanton",
+   "status": "spotted",
+   "notes": "Spotted 4:20 PM at customer service, photo post. No link in post.",
+   "link": "",
+   "createdAt": 1796170800000
+  },
+  {
+   "id": 522,
+   "retailer": "Target",
+   "product": "NeeDoh \u2014 out of stock",
+   "location": "Emeryville",
+   "status": "gone",
+   "notes": "NeeDoh OOS 3:16 PM, photo post. No link in post.",
+   "link": "",
+   "createdAt": 1796166960000
+  },
+  {
+   "id": 511,
+   "retailer": "Target",
+   "product": "One Piece \u2014 out of stock (Heroine boxes left at San Leandro)",
+   "location": "Coleman San Jose / San Leandro / Scotts Valley",
+   "status": "gone",
+   "notes": "OP OOS: Coleman 8:04 AM; San Leandro 7:28 AM (Heroine OP boxes left); Scotts Valley by 3:08 PM. No link in posts.",
+   "link": "",
+   "createdAt": 1796166480000
+  },
+  {
+   "id": 498,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon \u2014 out of stock (cluster)",
+   "location": "South Bay: Sunnyvale, Coleman, Westgate, Mountain View, Plant, Story Rd, Cupertino, Silver Creek, Santa Clara, Cottle",
+   "status": "gone",
+   "notes": "OOS Dec 1: Sunnyvale 7:35 AM; Coleman (Pokemon & One Piece) 8:04 AM; Westgate 8:37 AM; Mountain View 8:58 AM; Plant 11:42 AM & 6:29 PM; Story Rd 12:10 PM; Cupertino 2:25 PM (still OOS 3:08 PM Bay Area server); Silver Creek 3:17 PM; Santa Clara 4:56 PM; Cottle still OOS 5:03 PM. No link in posts.",
+   "link": "",
+   "createdAt": 1796166180000
+  },
+  {
+   "id": 501,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon \u2014 no drop today, Delta Reign singles only",
+   "location": "Dublin",
+   "status": "gone",
+   "notes": "Reported 2:52 PM: no drop today, Delta Reign singles only. No link in post.",
+   "link": "",
+   "createdAt": 1796165520000
+  },
+  {
+   "id": 492,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign",
+   "location": "Petaluma",
+   "status": "spotted",
+   "notes": "Spotted 2:24 PM. No link in post.",
+   "link": "",
+   "createdAt": 1796163840000
+  },
+  {
+   "id": 508,
+   "retailer": "Online",
+   "product": "One Piece Gift Collection \u2014 Walmart drawing wins, then orders halted/oversold",
+   "location": "Walmart.com",
+   "status": "gone",
+   "notes": "Win notifications 11:37 AM and 11:42 AM; 2:09 PM update: orders halted/oversold, never progressed past processed, waiting for more inventory for main site/stores. Drawing link in notes context; no direct link in halt post.",
+   "link": "https://www.walmart.com/shop/collectibles/draw",
+   "createdAt": 1796162940000
+  },
+  {
+   "id": 505,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon \u2014 out of stock",
+   "location": "Milpitas",
+   "status": "gone",
+   "notes": "Pokemon OOS 1:07 PM. NeeDoh Dumplings in stock there (separate alert). No link in post.",
+   "link": "",
+   "createdAt": 1796159220000
+  },
+  {
+   "id": 500,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon Unova Heavy Hitters \u2014 release Dec 4",
+   "location": "Cupertino",
+   "status": "upcoming",
+   "notes": "Thread 12:30 PM: Unova Heavy Hitters release date 12/04. No link in post.",
+   "link": "",
+   "createdAt": 1796157000000
+  },
   {
    "id": 456,
    "retailer": "Target",
@@ -17,6 +147,16 @@
    "notes": "OOS reports 7:07 AM\u201312:13 PM. San Leandro: OOS on NeeDoh, Pok\u00e9mon and OP 7:28 AM. Albany: NeeDoh + Pok\u00e9mon OOS. No links in posts.",
    "link": "",
    "createdAt": 1796155980000
+  },
+  {
+   "id": 485,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign packs (in back)",
+   "location": "Pacific Commons, Fremont",
+   "status": "spotted",
+   "notes": "Spotted 12:11 PM, still some left 1:44 PM. Cross-posted Bay Area server 12:12 PM. Earlier OOS 10:26 AM before back-stock restock. No link in post.",
+   "link": "",
+   "createdAt": 1796155860000
   },
   {
    "id": 457,
@@ -59,6 +199,16 @@
    "createdAt": 1796153820000
   },
   {
+   "id": 523,
+   "retailer": "Online",
+   "product": "NeeDoh Dumplings \u2014 Walmart drawing wins",
+   "location": "Walmart.com",
+   "status": "confirmed",
+   "notes": "Drawing win notifications Dec 1: Dumplings win 11:17 AM, NeeDoh email 11:34 AM; wins ~$7.50 with extra shipping if only one item. Drawing link from posts.",
+   "link": "https://www.walmart.com/shop/collectibles/draw",
+   "createdAt": 1796153640000
+  },
+  {
    "id": 474,
    "retailer": "Online",
    "product": "Pok\u00e9mon TCG UPC \u2014 Walmart drawing winners",
@@ -79,6 +229,16 @@
    "createdAt": 1796149980000
   },
   {
+   "id": 518,
+   "retailer": "Walmart",
+   "product": "NeeDoh + squishies",
+   "location": "Morgan Hill",
+   "status": "spotted",
+   "notes": "Spotted 10:32 AM, photo post. No link in post.",
+   "link": "",
+   "createdAt": 1796149920000
+  },
+  {
    "id": 479,
    "retailer": "Walmart",
    "product": "NeeDoh (+ some squishes)",
@@ -89,6 +249,16 @@
    "createdAt": 1796149920000
   },
   {
+   "id": 503,
+   "retailer": "Barnes & Noble",
+   "product": "Cards restock \u2014 line forming (product not stated)",
+   "location": "Hillsdale",
+   "status": "spotted",
+   "notes": "12 people in line 10:31 AM. Product not stated in post. No link in post.",
+   "link": "",
+   "createdAt": 1796149860000
+  },
+  {
    "id": 467,
    "retailer": "Barnes & Noble",
    "product": "Pok\u00e9mon TCG restock (triple Barnes restock)",
@@ -97,6 +267,16 @@
    "notes": "Aloha808 10:31 AM: 12 in line. Product not named in post. No link in post.",
    "link": "",
    "createdAt": 1796149860000
+  },
+  {
+   "id": 499,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon + One Piece + Riftbound \u2014 handful; Pok\u00e9mon 30th UPCs also reported",
+   "location": "Cupertino",
+   "status": "spotted",
+   "notes": "Triple Barnes restock Dec 1: line from 10 AM, cards out 11 AM. Spotted 10:08 AM. UPCs in stock 11:07 AM per #south-bay-chat. Black Bolt/White Flare seen out early at some Barnes, maybe sold. No link in post.",
+   "link": "",
+   "createdAt": 1796148480000
   },
   {
    "id": 465,
@@ -119,6 +299,16 @@
    "createdAt": 1796148180000
   },
   {
+   "id": 512,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon \u2014 out of stock",
+   "location": "Milpitas",
+   "status": "gone",
+   "notes": "OOS 10:02 AM. No link in post.",
+   "link": "",
+   "createdAt": 1796148120000
+  },
+  {
    "id": 463,
    "retailer": "Best Buy",
    "product": "Pok\u00e9mon TCG \u2014 OOS",
@@ -127,6 +317,16 @@
    "notes": "Tazoz 10:02 AM. No link in post.",
    "link": "",
    "createdAt": 1796148120000
+  },
+  {
+   "id": 502,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon / One Piece restock \u2014 triple Barnes restock (product not named in photo)",
+   "location": "Los Gatos / Stevens Creek",
+   "status": "spotted",
+   "notes": "Los Gatos: 9 in line 9:56 AM, part of triple restock with Stevens Creek + Cupertino (Rafureshia 10:09 AM). Stevens Creek photo 10:03 AM, product not named in text. No link in posts.",
+   "link": "",
+   "createdAt": 1796147760000
   },
   {
    "id": 466,
@@ -139,6 +339,16 @@
    "createdAt": 1796147760000
   },
   {
+   "id": 486,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign sleeves + Riftbound",
+   "location": "Morgan Hill",
+   "status": "spotted",
+   "notes": "Spotted 9:50 AM, check lanes. No link in post.",
+   "link": "",
+   "createdAt": 1796147400000
+  },
+  {
    "id": 458,
    "retailer": "Target",
    "product": "Pok\u00e9mon TCG Delta Reign sleeves",
@@ -147,6 +357,16 @@
    "notes": "Youngbuck66 9:50 AM: check lanes. No link in post.",
    "link": "",
    "createdAt": 1796147400000
+  },
+  {
+   "id": 504,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon 30th Celebration Tin $21.99 + Mega Forces Tin $21.99 + Unova Heavy Hitters \u2014 Fri Dec 4, 7 AM drop",
+   "location": "Best Buy (all stores)",
+   "status": "upcoming",
+   "notes": "Announced 9:29 AM Dec 1 for Fri Dec 4, 7 AM in-store. Stock numbers expected Dec 2-3. Lines expected 4-5 AM per 4:56 PM post. San Carlos/Plant/Pleasant Hill/Union City/Dublin had no stock Dec 1, stock in shipments for Friday (5:29 PM). No link in post.",
+   "link": "",
+   "createdAt": 1796146140000
   },
   {
    "id": 464,
@@ -167,6 +387,16 @@
    "notes": "Julia 9:25 AM: figures line live, no TCG today.",
    "link": "https://www.pokemoncenter.com/category/new-releases",
    "createdAt": 1796145900000
+  },
+  {
+   "id": 520,
+   "retailer": "Target",
+   "product": "NeeDoh",
+   "location": "Mountain View / Novato",
+   "status": "spotted",
+   "notes": "Photo posts: Mountain View 8:55 AM, Novato 9:12 AM. Specific products not named in text. No link in posts.",
+   "link": "",
+   "createdAt": 1796145120000
   },
   {
    "id": 478,
@@ -199,6 +429,16 @@
    "createdAt": 1796143740000
   },
   {
+   "id": 510,
+   "retailer": "Target",
+   "product": "One Piece \u2014 in stock briefly, then gone",
+   "location": "Stonestown, San Francisco",
+   "status": "gone",
+   "notes": "One Piece present 8:43 AM, zero by 8:49 AM. No price stated. No link in post.",
+   "link": "",
+   "createdAt": 1796143380000
+  },
+  {
    "id": 459,
    "retailer": "Target",
    "product": "Pok\u00e9mon TCG Delta Reign",
@@ -207,6 +447,16 @@
    "notes": "burpacola 8:43 AM; two lines in front reported 7:48/8:51 AM. No link in post.",
    "link": "",
    "createdAt": 1796143380000
+  },
+  {
+   "id": 487,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign blisters + battle decks",
+   "location": "Holger, San Jose",
+   "status": "spotted",
+   "notes": "Spotted 8:40 AM. Later: 2 battle decks restocked 12:56 PM; 3 Delta Reign ETBs found hidden in home section ~1:32-2:37 PM (1 kept, 2 taken by employee); Delta sleeves placed ~2:02 PM. Mostly gone. No link in post.",
+   "link": "",
+   "createdAt": 1796143200000
   },
   {
    "id": 448,
@@ -219,6 +469,16 @@
    "createdAt": 1796143200000
   },
   {
+   "id": 489,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign sleeves + coin blisters",
+   "location": "Novato",
+   "status": "spotted",
+   "notes": "Spotted 8:37 AM. No link in post.",
+   "link": "",
+   "createdAt": 1796143020000
+  },
+  {
    "id": 450,
    "retailer": "Target",
    "product": "Pok\u00e9mon TCG Delta Reign sleeves + coin blisters",
@@ -227,6 +487,16 @@
    "notes": "Summer805 8:37 AM. No link in post.",
    "link": "",
    "createdAt": 1796143020000
+  },
+  {
+   "id": 490,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign \u2014 full TCG Drops wall",
+   "location": "Vallejo",
+   "status": "spotted",
+   "notes": "Spotted 8:35 AM, full wall. No link in post.",
+   "link": "",
+   "createdAt": 1796142900000
   },
   {
    "id": 454,
@@ -249,6 +519,26 @@
    "createdAt": 1796142180000
   },
   {
+   "id": 521,
+   "retailer": "Target",
+   "product": "NeeDoh ducks",
+   "location": "Amador Plaza, Dublin",
+   "status": "spotted",
+   "notes": "Delta Reign & ducks at Amador 8:15 AM (Julia). No link in post.",
+   "link": "",
+   "createdAt": 1796141700000
+  },
+  {
+   "id": 488,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign",
+   "location": "Amador Plaza, Dublin",
+   "status": "spotted",
+   "notes": "Morning restock 8:13 AM, still pictured 9:36 AM. NeeDoh ducks also there (separate NeeDoh alert). No link in post.",
+   "link": "",
+   "createdAt": 1796141580000
+  },
+  {
    "id": 460,
    "retailer": "Target",
    "product": "Pok\u00e9mon TCG Delta Reign restock",
@@ -257,6 +547,26 @@
    "notes": "Scooby-Doo ~8:13 AM; still present 9:36 AM (Jerm photo). No link in post.",
    "link": "",
    "createdAt": 1796141580000
+  },
+  {
+   "id": 491,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign bundles/sleeves/3-packs + battle decks \u2014 lots",
+   "location": "Stonestown, San Francisco",
+   "status": "spotted",
+   "notes": "Spotted 8:10 AM, lots. One Piece also there 8:43 AM, zero by 8:49 AM. Two lines out front 7:48 AM. No link in post.",
+   "link": "",
+   "createdAt": 1796141400000
+  },
+  {
+   "id": 484,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign booster bundles, sleeves, 3-packs, coin blisters",
+   "location": "Slatten Ranch, Antioch",
+   "status": "spotted",
+   "notes": "Spotted 8:04 AM. No link in post.",
+   "link": "",
+   "createdAt": 1796141040000
   },
   {
    "id": 452,
@@ -269,6 +579,26 @@
    "createdAt": 1796141040000
   },
   {
+   "id": 515,
+   "retailer": "Target",
+   "product": "NeeDoh \u2014 nice squeeze",
+   "location": "Silver Creek, San Jose",
+   "status": "confirmed",
+   "notes": "In stock 8:03-8:05 AM; NeeDoh OOS by 6:20 PM. No link in post.",
+   "link": "",
+   "createdAt": 1796140980000
+  },
+  {
+   "id": 509,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon 30th Celebration \u2014 Target online drawing live (Booster Bundle, UPC Night, Figure Collection Mewtwo, Delta Reign, Perfect Order)",
+   "location": "Target.com",
+   "status": "upcoming",
+   "notes": "Drawings live 7:57 AM (Julia). Links: Booster Bundle (main link), UPC Night https://www.target.com/p/pok-233-mon-trading-card-game-30th-celebration-ultra-premium-collection-night/-/A-1012850572 , Figure Mewtwo https://www.target.com/p/pok-233-mon-trading-card-game-30th-celebration-figure-collection-mewtwo/-/A-1012850573 , plus Delta Reign/Perfect Order links in 10:43 AM Bay Area post.",
+   "link": "https://www.target.com/p/pok-233-mon-trading-card-game-30th-celebration-booster-bundle-box/-/A-1011407490",
+   "createdAt": 1796140620000
+  },
+  {
    "id": 469,
    "retailer": "Online",
    "product": "Pok\u00e9mon TCG 30th Celebration \u2014 Target.com drawings (Booster Bundle Box, UPC Night, Figure Collection Mewtwo)",
@@ -277,6 +607,16 @@
    "notes": "Julia 7:57 AM drawings post. Also: UPC Night https://www.target.com/p/pok-233-mon-trading-card-game-30th-celebration-ultra-premium-collection-night/-/A-1012850572 ; Figure Mewtwo https://www.target.com/p/pok-233-mon-trading-card-game-30th-celebration-figure-collection-mewtwo/-/A-1012850573 . One report 8:11 AM said app showed sold out / could not join.",
    "link": "https://www.target.com/p/pok-233-mon-trading-card-game-30th-celebration-booster-bundle-box/-/A-1011407490",
    "createdAt": 1796140620000
+  },
+  {
+   "id": 495,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon \u2014 full shelves (One Piece also OOS by afternoon)",
+   "location": "Scotts Valley",
+   "status": "spotted",
+   "notes": "Spotted 7:33 AM full shelves; Pokemon and One Piece OOS by 3:08 PM. No link in post.",
+   "link": "",
+   "createdAt": 1796139180000
   },
   {
    "id": 449,
@@ -307,6 +647,26 @@
    "notes": "Spotted 7:27 AM (7 in line at 6:51 AM); gone by 8:57 AM \u2014 'no Pokemon no op no needoh' (Julia). No link in post.",
    "link": "",
    "createdAt": 1796138820000
+  },
+  {
+   "id": 516,
+   "retailer": "Target",
+   "product": "NeeDoh \u2014 shelves full",
+   "location": "Whipple, Hayward",
+   "status": "confirmed",
+   "notes": "In stock 7:21 AM, shelves full, photo post (7:00 AM photo). No link in post.",
+   "link": "",
+   "createdAt": 1796138460000
+  },
+  {
+   "id": 513,
+   "retailer": "Target",
+   "product": "NeeDoh Nice Cube Glitter & Glow + NeeDoh",
+   "location": "Vallejo",
+   "status": "confirmed",
+   "notes": "In stock at opening 7:21 AM, photo post, incl. Nice Cube Glitter & Glow. No link in post.",
+   "link": "",
+   "createdAt": 1796138460000
   },
   {
    "id": 481,
@@ -359,6 +719,16 @@
    "createdAt": 1796138040000
   },
   {
+   "id": 493,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign",
+   "location": "Metreon, San Francisco",
+   "status": "spotted",
+   "notes": "Spotted 7:11 AM, photo post. No link in post.",
+   "link": "",
+   "createdAt": 1796137860000
+  },
+  {
    "id": 447,
    "retailer": "Target",
    "product": "Pok\u00e9mon TCG 30th Celebration UPCs, Pok\u00e9 Balls, Delta Reign 3-packs, ETB",
@@ -369,6 +739,26 @@
    "createdAt": 1796137680000
   },
   {
+   "id": 517,
+   "retailer": "Target",
+   "product": "NeeDoh (Pok\u00e9mon OOS)",
+   "location": "Albany",
+   "status": "confirmed",
+   "notes": "NeeDoh in stock 7:07 AM; Pokemon OOS there. No link in post.",
+   "link": "",
+   "createdAt": 1796137620000
+  },
+  {
+   "id": 497,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon \u2014 full pegs, $6.99",
+   "location": "Capitola",
+   "status": "spotted",
+   "notes": "Spotted 7:05 AM, full pegs. No link in post.",
+   "link": "",
+   "createdAt": 1796137500000
+  },
+  {
    "id": 453,
    "retailer": "Target",
    "product": "Pok\u00e9mon TCG Delta Reign sleeved boosters $6.99",
@@ -377,6 +767,16 @@
    "notes": "gunmetale46 7:05 AM photo. No link in post.",
    "link": "",
    "createdAt": 1796137500000
+  },
+  {
+   "id": 514,
+   "retailer": "Target",
+   "product": "NeeDoh",
+   "location": "Serra, Daly City",
+   "status": "confirmed",
+   "notes": "NeeDoh stock 7:04 AM, photo post. Later 4:26 PM Pokemon OOS at Serra but lots of butter squishys reported. No link in post.",
+   "link": "",
+   "createdAt": 1796137440000
   },
   {
    "id": 446,
@@ -4821,6 +5221,56 @@
  ],
  "southBay": [
   {
+   "id": 519,
+   "retailer": "Walmart",
+   "product": "NeeDoh Dumplings",
+   "location": "Milpitas / Hesperian",
+   "status": "confirmed",
+   "notes": "Milpitas: Dumplings in stock 12:55 PM (photo). Hesperian: only NeeDoh Dumplings 6:17 PM. No link in posts.",
+   "link": "",
+   "createdAt": 1796177820000
+  },
+  {
+   "id": 511,
+   "retailer": "Target",
+   "product": "One Piece \u2014 out of stock (Heroine boxes left at San Leandro)",
+   "location": "Coleman San Jose / San Leandro / Scotts Valley",
+   "status": "gone",
+   "notes": "OP OOS: Coleman 8:04 AM; San Leandro 7:28 AM (Heroine OP boxes left); Scotts Valley by 3:08 PM. No link in posts.",
+   "link": "",
+   "createdAt": 1796166480000
+  },
+  {
+   "id": 498,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon \u2014 out of stock (cluster)",
+   "location": "South Bay: Sunnyvale, Coleman, Westgate, Mountain View, Plant, Story Rd, Cupertino, Silver Creek, Santa Clara, Cottle",
+   "status": "gone",
+   "notes": "OOS Dec 1: Sunnyvale 7:35 AM; Coleman (Pokemon & One Piece) 8:04 AM; Westgate 8:37 AM; Mountain View 8:58 AM; Plant 11:42 AM & 6:29 PM; Story Rd 12:10 PM; Cupertino 2:25 PM (still OOS 3:08 PM Bay Area server); Silver Creek 3:17 PM; Santa Clara 4:56 PM; Cottle still OOS 5:03 PM. No link in posts.",
+   "link": "",
+   "createdAt": 1796166180000
+  },
+  {
+   "id": 505,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon \u2014 out of stock",
+   "location": "Milpitas",
+   "status": "gone",
+   "notes": "Pokemon OOS 1:07 PM. NeeDoh Dumplings in stock there (separate alert). No link in post.",
+   "link": "",
+   "createdAt": 1796159220000
+  },
+  {
+   "id": 500,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon Unova Heavy Hitters \u2014 release Dec 4",
+   "location": "Cupertino",
+   "status": "upcoming",
+   "notes": "Thread 12:30 PM: Unova Heavy Hitters release date 12/04. No link in post.",
+   "link": "",
+   "createdAt": 1796157000000
+  },
+  {
    "id": 461,
    "retailer": "Target",
    "product": "Pok\u00e9mon TCG \u2014 OOS cluster (South Bay)",
@@ -4841,6 +5291,16 @@
    "createdAt": 1796149980000
   },
   {
+   "id": 518,
+   "retailer": "Walmart",
+   "product": "NeeDoh + squishies",
+   "location": "Morgan Hill",
+   "status": "spotted",
+   "notes": "Spotted 10:32 AM, photo post. No link in post.",
+   "link": "",
+   "createdAt": 1796149920000
+  },
+  {
    "id": 479,
    "retailer": "Walmart",
    "product": "NeeDoh (+ some squishes)",
@@ -4849,6 +5309,16 @@
    "notes": "Youngbuck66 10:32 AM. No link in post.",
    "link": "",
    "createdAt": 1796149920000
+  },
+  {
+   "id": 499,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon + One Piece + Riftbound \u2014 handful; Pok\u00e9mon 30th UPCs also reported",
+   "location": "Cupertino",
+   "status": "spotted",
+   "notes": "Triple Barnes restock Dec 1: line from 10 AM, cards out 11 AM. Spotted 10:08 AM. UPCs in stock 11:07 AM per #south-bay-chat. Black Bolt/White Flare seen out early at some Barnes, maybe sold. No link in post.",
+   "link": "",
+   "createdAt": 1796148480000
   },
   {
    "id": 465,
@@ -4871,6 +5341,16 @@
    "createdAt": 1796148180000
   },
   {
+   "id": 512,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon \u2014 out of stock",
+   "location": "Milpitas",
+   "status": "gone",
+   "notes": "OOS 10:02 AM. No link in post.",
+   "link": "",
+   "createdAt": 1796148120000
+  },
+  {
    "id": 463,
    "retailer": "Best Buy",
    "product": "Pok\u00e9mon TCG \u2014 OOS",
@@ -4881,97 +5361,17 @@
    "createdAt": 1796148120000
   },
   {
-   "id": 466,
+   "id": 502,
    "retailer": "Barnes & Noble",
-   "product": "Pok\u00e9mon TCG restock (triple Barnes restock)",
-   "location": "Los Gatos",
+   "product": "Pok\u00e9mon / One Piece restock \u2014 triple Barnes restock (product not named in photo)",
+   "location": "Los Gatos / Stevens Creek",
    "status": "spotted",
-   "notes": "Aaron 9:56 AM: 9 in line. Product not named in post. No link in post.",
+   "notes": "Los Gatos: 9 in line 9:56 AM, part of triple restock with Stevens Creek + Cupertino (Rafureshia 10:09 AM). Stevens Creek photo 10:03 AM, product not named in text. No link in posts.",
    "link": "",
    "createdAt": 1796147760000
-  },
-  {
-   "id": 458,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG Delta Reign sleeves",
-   "location": "Morgan Hill",
-   "status": "spotted",
-   "notes": "Youngbuck66 9:50 AM: check lanes. No link in post.",
-   "link": "",
-   "createdAt": 1796147400000
-  },
-  {
-   "id": 483,
-   "retailer": "Target",
-   "product": "NeeDoh",
-   "location": "Mountain View",
-   "status": "spotted",
-   "notes": "Rafureshia 8:55 AM photo. No link in post.",
-   "link": "",
-   "createdAt": 1796144100000
-  },
-  {
-   "id": 448,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG Delta Reign blisters + battle decks",
-   "location": "Holger, San Jose",
-   "status": "confirmed",
-   "notes": "D_Y 8:40 AM; thread also noted Perfect Order Bundle. No link in post.",
-   "link": "",
-   "createdAt": 1796143200000
-  },
-  {
-   "id": 451,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG (shelves stocked)",
-   "location": "McKee, San Jose",
-   "status": "spotted",
-   "notes": "Deverogepi 7:19 AM photo. No link in post.",
-   "link": "",
-   "createdAt": 1796138340000
-  },
-  {
-   "id": 471,
-   "retailer": "Target",
-   "product": "NeeDoh (incl. Nice Squeeze)",
-   "location": "Silver Creek, San Jose",
-   "status": "confirmed",
-   "notes": "pnayctwmn23 7:16 AM photo; 8:05 AM follow-up. No link in post.",
-   "link": "",
-   "createdAt": 1796138160000
-  },
-  {
-   "id": 445,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon \u2014 no Pok\u00e9mon stock, Starbucks cups only",
-   "location": "Cupertino",
-   "status": "gone",
-   "notes": "6:26 AM: No pokemon; 6:42 AM manager announced no Pokemon. 10 in line at 6:12 AM for Pokemon/Starbucks. No link in Discord post.",
-   "link": "",
-   "createdAt": 1796135160000
-  },
-  {
-   "id": 442,
-   "retailer": "Costco",
-   "product": "Pok\u00e9mon TCG \u2014 no stock",
-   "location": "Great Oaks, San Jose",
-   "status": "gone",
-   "notes": "11:59 PM Nov 30 (Hellz_Odin): Great Oaks SJ doesn't have any stock the last few drops. No link in post.",
-   "link": "",
-   "createdAt": 1796111940000
-  },
-  {
-   "id": 440,
-   "retailer": "Walmart",
-   "product": "NeeDoh Lump of Coal",
-   "location": "Manteca, Tracy, Milpitas, Salinas, Yuba City, Vacaville, Folsom, Lodi, Modesto",
-   "status": "spotted",
-   "notes": "Dropped Nov 30: Manteca/Tracy 8:42 PM, Milpitas 8:48 PM, Salinas/Yuba City/Vacaville/Folsom/Lodi/Modesto 8:51 PM; Yuba City dropped at opening. Retailer Walmart inferred from thread context (drop replies do not name it). No quantities, no link in posts.",
-   "link": "",
-   "createdAt": 1796100660000
   }
  ],
  "counts": {
-  "total": 481
+  "total": 521
  }
 }
