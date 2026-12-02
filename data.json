@@ -1,13 +1,73 @@
 {
- "generatedAt": 1796201932720,
- "lastSweepAt": 1796196960000,
+ "generatedAt": 1796223414759,
+ "lastSweepAt": 1796222280000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. No confirmed lines, wristbands, or tickets in the Dec 1 evening window \u2014 only speculation about camping for the Fri Dec 4 Best Buy 7 AM drop (no line counts). Evening stock was mostly gone: Whipple/Silver Creek/Cupertino Target OOS, B&N San Mateo OOS, Walmart Story Rd tins gone; McKee Target Delta Reign and Whipple sleeved boosters were go-now spots, not line-ups. Costco AH tins still on order, no change.",
+  "text": "Nothing worth lining up for right now. No wristband/ticket intel and no named-product line reports in the 12:43-6:43 AM window. Small count reports only, product not named: Fremont Hub Target 4, Serra Target 2 rising to 5, Cupertino Target 9, Mountain View Target 3, Coleman Target 4, plus an unidentifiable 'BP' count 5 rising to 12. Go-now only: Walmart Almaden was fully stocked at 6:01 AM (mini tins / Mystery Power Box / 30th boxes in photos, binders 2 left ~6:35 AM) \u2014 already open, not a line-up. No One Piece, no NeeDoh, no confirmed online restock. Costco pins unchanged \u2014 AH tins still on order (OH 0, IT 0, OO 4,697).",
   "where": "",
-  "checkAt": 1796200980000
+  "checkAt": 1796222580000
  },
  "alerts": [
+  {
+   "id": 535,
+   "retailer": "Target",
+   "product": "Pokemon TCG \u2014 product not stated in post (count report)",
+   "location": "Coleman",
+   "status": "spotted",
+   "notes": "or13it 6:38 AM Dec 2: '4 at Coleman' \u2014 count reported, product not named. No link in post.",
+   "link": "",
+   "createdAt": 1796222280000
+  },
+  {
+   "id": 537,
+   "retailer": "Target",
+   "product": "Pokemon TCG \u2014 product not stated in post (count report)",
+   "location": "Mountain View",
+   "status": "spotted",
+   "notes": "koiking 6:35 AM Dec 2: '3 at mtv' \u2014 count reported, product not named. No link in post.",
+   "link": "",
+   "createdAt": 1796222100000
+  },
+  {
+   "id": 539,
+   "retailer": "Target",
+   "product": "Pokemon TCG \u2014 product not stated in post (count report)",
+   "location": "Cupertino",
+   "status": "spotted",
+   "notes": "CheNsTa 6:22 AM Dec 2: '9 at cupertino target' \u2014 count reported, product not named. Cupertino was OOS Dec 1. No link in post.",
+   "link": "",
+   "createdAt": 1796221320000
+  },
+  {
+   "id": 534,
+   "retailer": "Walmart",
+   "product": "Pokemon TCG mini tins / Mystery Power Box / 30th boxes (photos, no exact name in text)",
+   "location": "Almaden",
+   "status": "confirmed",
+   "notes": "AhoyBeaches 6:01 AM Dec 2 thread 'Walmart Almaden fully stocked' \u2014 photos show mini tins, Mystery Power Box, yellow 30th boxes, green Mega Evolution-style boxes. Binders: 2 left when poster left (~6:35 AM). No price, no link in post.",
+   "link": "",
+   "createdAt": 1796220060000
+  },
+  {
+   "id": 538,
+   "retailer": "Target",
+   "product": "Pokemon TCG \u2014 product not stated in post (count report)",
+   "location": "Serra",
+   "status": "spotted",
+   "notes": "labrat6512 5:44 AM Dec 2: '2 at Serra', updated 6:39 AM '5 now' \u2014 count reported, product not named. No link in post.",
+   "link": "",
+   "createdAt": 1796219040000
+  },
+  {
+   "id": 536,
+   "retailer": "Target",
+   "product": "Pokemon TCG \u2014 product not stated in post (count report)",
+   "location": "Fremont Hub",
+   "status": "spotted",
+   "notes": "jlodream 5:17 AM Dec 2: '4 at Fremont hub' \u2014 count reported, product not named in post. No link in post.",
+   "link": "",
+   "createdAt": 1796217420000
+  },
   {
    "id": 529,
    "retailer": "Costco",
@@ -5321,6 +5381,26 @@
  ],
  "southBay": [
   {
+   "id": 537,
+   "retailer": "Target",
+   "product": "Pokemon TCG \u2014 product not stated in post (count report)",
+   "location": "Mountain View",
+   "status": "spotted",
+   "notes": "koiking 6:35 AM Dec 2: '3 at mtv' \u2014 count reported, product not named. No link in post.",
+   "link": "",
+   "createdAt": 1796222100000
+  },
+  {
+   "id": 539,
+   "retailer": "Target",
+   "product": "Pokemon TCG \u2014 product not stated in post (count report)",
+   "location": "Cupertino",
+   "status": "spotted",
+   "notes": "CheNsTa 6:22 AM Dec 2: '9 at cupertino target' \u2014 count reported, product not named. Cupertino was OOS Dec 1. No link in post.",
+   "link": "",
+   "createdAt": 1796221320000
+  },
+  {
    "id": 527,
    "retailer": "Walmart",
    "product": "Pokemon tins (Black Friday stock)",
@@ -5449,29 +5529,9 @@
    "notes": "Youngbuck66 10:32 AM. No link in post.",
    "link": "",
    "createdAt": 1796149920000
-  },
-  {
-   "id": 499,
-   "retailer": "Barnes & Noble",
-   "product": "Pok\u00e9mon + One Piece + Riftbound \u2014 handful; Pok\u00e9mon 30th UPCs also reported",
-   "location": "Cupertino",
-   "status": "spotted",
-   "notes": "Triple Barnes restock Dec 1: line from 10 AM, cards out 11 AM. Spotted 10:08 AM. UPCs in stock 11:07 AM per #south-bay-chat. Black Bolt/White Flare seen out early at some Barnes, maybe sold. No link in post.",
-   "link": "",
-   "createdAt": 1796148480000
-  },
-  {
-   "id": 465,
-   "retailer": "Barnes & Noble",
-   "product": "Pok\u00e9mon TCG UPCs",
-   "location": "Cupertino",
-   "status": "confirmed",
-   "notes": "Restock photo 10:08 AM (mrcupcakebandit); Foolsfolly 11:07 AM: 'they have upcs at barnes'. Exact UPC variant not stated. No link in post.",
-   "link": "",
-   "createdAt": 1796148480000
   }
  ],
  "counts": {
-  "total": 531
+  "total": 537
  }
 }
