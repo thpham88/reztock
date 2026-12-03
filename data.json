@@ -1,13 +1,53 @@
 {
- "generatedAt": 1796288996015,
- "lastSweepAt": 1796282280000,
+ "generatedAt": 1796310925644,
+ "lastSweepAt": 1796308980000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. No line counts, chairs, wristbands or tickets reported at any counted store in the 6:43 PM-12:43 AM window. Costco chatter was only a vague 'what time y'all lining up' with no store named, and the Costco 30th UPC depot arrivals (Tracy CA Dec 15, LA Dec 9) are depot dates, not sell dates. Best Buy's pinned inventory table is for the Friday Dec 4 drop, not tonight. Targets/Walmart/Best Buy Colma were mostly OOS tonight.",
+  "text": "Nothing worth lining up for right now. Only thin line intel in the 12:43-6:43 AM window, product not named at either store: BP Target 1 + ghost chair at 4:34 AM growing to 6 by 6:24 AM, and Walnut Creek Target 5 in line at 6:43 AM \u2014 no wristbands, tickets, or confirmed stock tied to either line, so signals are too thin to justify a drive. Best Buy Friday Dec 4 7 AM drop is tomorrow, already known, not tonight. No One Piece, no confirmed online restock in window.",
   "where": "",
-  "checkAt": 1796287380000
+  "checkAt": 1796308980000
  },
  "alerts": [
+  {
+   "id": 584,
+   "retailer": "Target",
+   "product": "Pokemon TCG \u2014 line forming, product not named",
+   "location": "Walnut Creek",
+   "status": "spotted",
+   "notes": "6:43 AM Dec 3 Hashtagsallday: 5 in line at Walnut Creek Target. Product not named. No link.",
+   "link": "",
+   "createdAt": 1796308980000
+  },
+  {
+   "id": 582,
+   "retailer": "Online",
+   "product": "Pokemon TCG 30th Celebration Binder Collection \u2014 link posted, not confirmed live",
+   "location": "Walmart.com",
+   "status": "upcoming",
+   "notes": "6:33 AM Dec 3 LinkReaper (submitted by barberpuke): product link posted, no explicit in-stock wording in post. Reply 6:33 AM bandough408: 'Wait for Friday'. NOT confirmed live \u2014 filed as upcoming only.",
+   "link": "https://www.walmart.com/ip/20747957681",
+   "createdAt": 1796308380000
+  },
+  {
+   "id": 581,
+   "retailer": "Walmart",
+   "product": "NeeDoh \u2014 fuzz ball, cool cat, big cube, color change (+ Dumpling)",
+   "location": "Senter Rd, San Jose",
+   "status": "spotted",
+   "notes": "6:32 AM Dec 3 jjanice88: NeeDoh in stock at Customer Service, photos 6:29 AM. Follow-up 6:35 AM: still have boba, sushi and ramen squishy covered by cardboards. No count given. No link in post.",
+   "link": "",
+   "createdAt": 1796308320000
+  },
+  {
+   "id": 583,
+   "retailer": "Target",
+   "product": "Pokemon TCG \u2014 line forming, product not named",
+   "location": "BP Target (SF Peninsula, as posted)",
+   "status": "spotted",
+   "notes": "Line intel Dec 3: 1 in line + ghost chair 4:34 AM, 4 in line 5:56 AM, 6 in line 6:24 AM (YoungBumi). Product not named. No link. Post-window update: BP Target OOS at open 7:04 AM (next sweep).",
+   "link": "",
+   "createdAt": 1796307840000
+  },
   {
    "id": 579,
    "retailer": "Costco",
@@ -5791,6 +5831,16 @@
  ],
  "southBay": [
   {
+   "id": 581,
+   "retailer": "Walmart",
+   "product": "NeeDoh \u2014 fuzz ball, cool cat, big cube, color change (+ Dumpling)",
+   "location": "Senter Rd, San Jose",
+   "status": "spotted",
+   "notes": "6:32 AM Dec 3 jjanice88: NeeDoh in stock at Customer Service, photos 6:29 AM. Follow-up 6:35 AM: still have boba, sushi and ramen squishy covered by cardboards. No count given. No link in post.",
+   "link": "",
+   "createdAt": 1796308320000
+  },
+  {
    "id": 575,
    "retailer": "Target",
    "product": "Pokemon TCG \u2014 out of stock (cluster)",
@@ -5929,19 +5979,9 @@
    "notes": "8:55 PM Dec 1, Sin7: McKee Target has Delta Reign (photo of stocked shelves, sleeved boosters and boxed items); no link in post",
    "link": "",
    "createdAt": 1796187300000
-  },
-  {
-   "id": 526,
-   "retailer": "Target",
-   "product": "Pokemon TCG",
-   "location": "Cupertino Target",
-   "status": "gone",
-   "notes": "7:29 PM Dec 1, moon: Cupertino Target OOS (Ross also OOS, not counted); no link in post",
-   "link": "",
-   "createdAt": 1796182140000
   }
  ],
  "counts": {
-  "total": 578
+  "total": 582
  }
 }
