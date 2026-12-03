@@ -1,13 +1,73 @@
 {
- "generatedAt": 1796266737528,
- "lastSweepAt": 1796265240000,
+ "generatedAt": 1796288996015,
+ "lastSweepAt": 1796282280000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. No line, wristband, or ticket reports in the 12:43-6:43 PM window at any counted store. The big drops were online and are already gone: Costco.com 30th ETB + Bundle 2-pack ($129.99) OOS by ~5:59 PM and Pokemon Center invite-only UPC OOS ~4:21 PM. In-store leftovers only (Cottle Target Delta Reign blisters/Poke Balls, Walmart Almaden/Hesperian). Heads-up only: Best Buy Friday 7 AM drop tracker counts posted 6:04 PM \u2014 no in-window line intel for it.",
+  "text": "Nothing worth lining up for right now. No line counts, chairs, wristbands or tickets reported at any counted store in the 6:43 PM-12:43 AM window. Costco chatter was only a vague 'what time y'all lining up' with no store named, and the Costco 30th UPC depot arrivals (Tracy CA Dec 15, LA Dec 9) are depot dates, not sell dates. Best Buy's pinned inventory table is for the Friday Dec 4 drop, not tonight. Targets/Walmart/Best Buy Colma were mostly OOS tonight.",
   "where": "",
-  "checkAt": 1796265780000
+  "checkAt": 1796287380000
  },
  "alerts": [
+  {
+   "id": 579,
+   "retailer": "Costco",
+   "product": "Pokemon TCG 30th Celebration UPC \u2014 depot arrivals, on order",
+   "location": "Costco depots (Tracy CA, Los Angeles, San Diego)",
+   "status": "upcoming",
+   "notes": "11:18 PM Dec 2 OPoke: 378,840 units on order across 16 depots, depot arrivals start 12/03, NOT sell dates \u2014 clubs sell after depot receives. CA: Los Angeles 38,720 on 12/09, Tracy 40,040 on 12/15, San Diego 8,600 on 12/17. No link in post.",
+   "link": "",
+   "createdAt": 1796282280000
+  },
+  {
+   "id": 578,
+   "retailer": "Online",
+   "product": "Pokemon TCG 30th Celebration ETB + Bundle 2-Pack \u2014 $125.99",
+   "location": "Costco.com",
+   "status": "gone",
+   "notes": "9:39 PM Dec 2 Manny screenshot: Costco.com OOS, 'due to overwhelming demand', delivering to 95050. No link in Manny's post; saved link attached per Product_Links.md (SKU 2007497).",
+   "link": "https://www.costco.com/.product.2007497.html",
+   "createdAt": 1796276340000
+  },
+  {
+   "id": 575,
+   "retailer": "Target",
+   "product": "Pokemon TCG \u2014 out of stock (cluster)",
+   "location": "Coleman San Jose, Pleasant Hill, Bridgepoint San Mateo, Colma, Serramonte, Stonestown, Redwood City",
+   "status": "gone",
+   "notes": "OOS Dec 2 evening window: Bridgepoint 6:56 PM + 9:07 PM, Colma 7:02 PM, Pleasant Hill 7:24 PM, Serramonte 7:27 PM, Stonestown 8:00 PM, Coleman 8:27 PM (cross-posted Bay Area server), Redwood City 8:36 PM. No links.",
+   "link": "",
+   "createdAt": 1796272560000
+  },
+  {
+   "id": 580,
+   "retailer": "Best Buy",
+   "product": "Pokemon TCG Friday drop \u2014 Unova Heavy Hitters / Mega Forces Tin / 30th Binder / 30th Tin inventory table",
+   "location": "Multiple Bay Area stores",
+   "status": "upcoming",
+   "notes": "8:34 PM Dec 2 AYoung1K pinned table, scanned 5:35 PM Dec 2, discussed as Friday (Dec 4) stock, not confirmed purchasable Dec 2 night. In stock 35/36 stores, only zero Milpitas Unova HH 0. South Bay (UHH/Mega/Binder/Tin): El Camino MTV 79/97/77/36, Blossom Hill 42/72/58/35, Gilroy 41/75/60/33, Plant 30/66/53/18, Milpitas 0/50/44/18. Other counts 18-110/store. No link.",
+   "link": "",
+   "createdAt": 1796272440000
+  },
+  {
+   "id": 577,
+   "retailer": "Best Buy",
+   "product": "Pokemon TCG \u2014 out of stock",
+   "location": "Colma",
+   "status": "gone",
+   "notes": "8:17 PM Dec 2 justonejaim: Colma Best Buy OOS for Pokemon (has Gundam/Winx). Note: separate Best Buy Friday inventory table scanned 5:35 PM shows Colma stock for Friday drop. No link.",
+   "link": "",
+   "createdAt": 1796271420000
+  },
+  {
+   "id": 576,
+   "retailer": "Walmart",
+   "product": "Pokemon TCG \u2014 out of stock",
+   "location": "Antioch",
+   "status": "gone",
+   "notes": "7:36 PM Dec 2 iplaythepistol: Antioch Walmart OOS, unspecified Pokemon. No link.",
+   "link": "",
+   "createdAt": 1796268960000
+  },
   {
    "id": 570,
    "retailer": "Target",
@@ -5731,6 +5791,16 @@
  ],
  "southBay": [
   {
+   "id": 575,
+   "retailer": "Target",
+   "product": "Pokemon TCG \u2014 out of stock (cluster)",
+   "location": "Coleman San Jose, Pleasant Hill, Bridgepoint San Mateo, Colma, Serramonte, Stonestown, Redwood City",
+   "status": "gone",
+   "notes": "OOS Dec 2 evening window: Bridgepoint 6:56 PM + 9:07 PM, Colma 7:02 PM, Pleasant Hill 7:24 PM, Serramonte 7:27 PM, Stonestown 8:00 PM, Coleman 8:27 PM (cross-posted Bay Area server), Redwood City 8:36 PM. No links.",
+   "link": "",
+   "createdAt": 1796272560000
+  },
+  {
    "id": 570,
    "retailer": "Target",
    "product": "Pokemon TCG \u2014 out of stock (cluster)",
@@ -5869,19 +5939,9 @@
    "notes": "7:29 PM Dec 1, moon: Cupertino Target OOS (Ross also OOS, not counted); no link in post",
    "link": "",
    "createdAt": 1796182140000
-  },
-  {
-   "id": 528,
-   "retailer": "Target",
-   "product": "Pokemon TCG",
-   "location": "Silver Creek Target, San Jose",
-   "status": "gone",
-   "notes": "7:02 PM Dec 1, Pichu#1217: Silver Creek OOS (photo post, product not named in text); no link in post",
-   "link": "",
-   "createdAt": 1796180520000
   }
  ],
  "counts": {
-  "total": 572
+  "total": 578
  }
 }
