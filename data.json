@@ -1,13 +1,243 @@
 {
- "generatedAt": 1796331555076,
- "lastSweepAt": 1796329740000,
+ "generatedAt": 1796354118563,
+ "lastSweepAt": 1796352180000,
  "verdict": {
   "lineUp": true,
-  "text": "LINE UP for tomorrow Fri Dec 4 - lines already forming today. Best Buy Almaden: 10 chairs at 10:02 AM for the Fri 7 AM Best Buy drop (Julia announcement 10:09 AM: Best Buy opens 7 AM tomorrow, lines starting now). Target Hillsdale San Jose: about 12 chairs outside at 8:43 AM for tomorrow, vendor Jose on site. Barnes & Noble Hillsdale also had about 10 in line at 10:51 AM, product not named. No wristband/ticket intel in window. Best Buy is the confirmed drop; chairs are already stacking a day early, so expect a long wait if you go.",
-  "where": "Best Buy Almaden (San Jose) + Target Hillsdale (San Jose) - Fri Dec 4 morning",
-  "checkAt": 1796330580000
+  "text": "LINE UP for Fri Dec 4 \u2014 Best Buy 7 AM drop + Costco 30th UPC. Evidence: Best Buy Plant San Jose 27 chairs + 2 tents at 5:31 PM for 30th tins; Almaden 20+ chairs (last count 11:09 AM, tents/chairs photo 1:44 PM); Colma ~10 chairs / 3 people; Dublin and Pleasant Hill lines forming, no counts. Best bet: Best Buy Mountain View had NO line as of 4:10 PM and bans ghost chairs \u2014 7 AM release there. Costco: new pin confirms 30th UPC item 2007500, $139.99, do-not-sell Dec 4, ~120 per store, limit 1. No wristband/ticket intel anywhere. Hillsdale Target (~12 chairs, 8:43 AM) and B&N Hillsdale (~10, 10:51 AM) had no updates this window; B&N Hillsdale reported no new cards today at 1:40 PM.",
+  "where": "Best Buy Mountain View (no line at 4:10 PM) / Best Buy Plant & Almaden San Jose / Costco warehouses \u2014 Fri Dec 4",
+  "checkAt": 1796352180000
  },
  "alerts": [
+  {
+   "id": 638,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon TCG 30th Celebration ETB + Bundle orders \u2014 cancelled / oversold",
+   "location": "Costco.com (online)",
+   "status": "gone",
+   "notes": "Cancellation cluster 4:05-6:43 PM for Dec 2 orders. ayoung1kim 5:22 PM and jmurkz 6:43 PM: Costco support said it was oversold. No link in the posts; saved link attached per Product_Links.md.",
+   "link": "https://www.costco.com/.product.2007497.html",
+   "createdAt": 1796352180000
+  },
+  {
+   "id": 637,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon TCG 30th Celebration ETB / Booster Bundle \u2014 OOS for delivery, limit 1 per 7 days claim",
+   "location": "Costco.com (online)",
+   "status": "gone",
+   "notes": "Julia 6:38 PM: according to this it's 1 per 7 days; product page image shows item out of stock for delivery at 94402.",
+   "link": "https://www.costco.com/.product.4201053980.html",
+   "createdAt": 1796351880000
+  },
+  {
+   "id": 625,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG 30th Binder Collection \u2014 Fri Dec 4 7 AM release, no line yet",
+   "location": "Mountain View (770 E El Camino Real)",
+   "status": "upcoming",
+   "notes": "jaredpadilla01 6:27-6:28 PM: release tomorrow 7 AM, no line as of ~4:10 PM, no ghost chairs allowed. River 4:48 PM: MTV no line or ghost chairs. Manny 6:30 PM 'people already lined up' had no location stated. No link.",
+   "link": "",
+   "createdAt": 1796351280000
+  },
+  {
+   "id": 630,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG \u2014 lines forming (no counts)",
+   "location": "Dublin / Pleasant Hill / Union City",
+   "status": "spotted",
+   "notes": "Dublin line forming 6:24 PM; Pleasant Hill line seen 5:39 PM; Union City lining up reported as hearsay 5:40 PM. No counts given. No link.",
+   "link": "",
+   "createdAt": 1796351040000
+  },
+  {
+   "id": 627,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG 30th tins \u2014 line forming for Fri Dec 4 drop",
+   "location": "The Plant, San Jose",
+   "status": "spotted",
+   "notes": "pks_ 1:51 PM: ghost chairs + 1 in line, 25-30 chairs counted 1:53 PM, for sure the 30th tins. Pichu 5:31 PM: about 27 chairs + 2 tents. No link.",
+   "link": "",
+   "createdAt": 1796347860000
+  },
+  {
+   "id": 632,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG Unova Heavy Hitters \u2014 0 in stock",
+   "location": "Milpitas",
+   "status": "gone",
+   "notes": "zalis 5:21 PM: Milpitas still shows 0 for Heavy Hitters. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1796347260000
+  },
+  {
+   "id": 624,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG Delta Reign singles",
+   "location": "Berkeley (University Ave)",
+   "status": "confirmed",
+   "notes": "IsThisSanto 4:28 PM: University Target Berkeley has Delta Reign singles, quantity unknown (staff did not bring them out). No link in the Discord post.",
+   "link": "",
+   "createdAt": 1796344080000
+  },
+  {
+   "id": 639,
+   "retailer": "Target",
+   "product": "NeeDoh \u2014 some in stock again",
+   "location": "Santa Clara",
+   "status": "confirmed",
+   "notes": "Ks 4:01 PM: Santa Clara Target Pok\u00e9mon OOS, edited: some needohs again. Specific products not named. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1796342460000
+  },
+  {
+   "id": 634,
+   "retailer": "Target",
+   "product": "NeeDoh \u2014 assorted (shelf photo)",
+   "location": "Sunnyvale",
+   "status": "confirmed",
+   "notes": "Ttl 3:45 PM: Sunnyvale Target with photo of a stocked NeeDoh shelf. Specific products not named. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1796341500000
+  },
+  {
+   "id": 622,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 out of stock cluster (South Bay / Peninsula)",
+   "location": "Sunnyvale / Santa Clara / Westgate San Jose / Plant San Jose / Westlake Daly City",
+   "status": "gone",
+   "notes": "Sunnyvale OOS 3:43 PM; Santa Clara Pok\u00e9mon OOS 4:01 PM (NeeDohs back \u2014 filed separately); Westgate OOS 5:34 PM; Plant OOS 5:40 PM; Westlake still OOS 4:50 PM. No links.",
+   "link": "",
+   "createdAt": 1796341380000
+  },
+  {
+   "id": 618,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG Delta Reign pack with coin + 30th Anniversary Battle Packs",
+   "location": "Albany",
+   "status": "confirmed",
+   "notes": "Trash panda 3:43 PM: Albany Target has DR pack with coin and 30th anniversary battle packs. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1796341380000
+  },
+  {
+   "id": 617,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon cards (packs, photo)",
+   "location": "San Ramon",
+   "status": "confirmed",
+   "notes": "CornChao 3:08 PM: San Ramon Target still in stock, shelf photo. Product not named in text. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1796339280000
+  },
+  {
+   "id": 631,
+   "retailer": "Barnes & Noble",
+   "product": "One Piece + Pok\u00e9mon TCG \u2014 out of stock",
+   "location": "Fairfield",
+   "status": "gone",
+   "notes": "Ac7o7 2:50 PM: B&N FF OOS Pokemon & OP. No price stated. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1796338200000
+  },
+  {
+   "id": 619,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon TCG 30th Celebration UPC \u2014 item 2007500, $139.99, do-not-sell Dec 4",
+   "location": "Costco warehouses",
+   "status": "upcoming",
+   "notes": "New pin: custardboi matrix photo pinned 2:18 PM \u2014 item 2007500, DO NOT SELL 12/4/26, 1 unit limit, ~120 units/location per BritBrat post 2:11 PM. In transit being checked 3:00 PM. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1796335860000
+  },
+  {
+   "id": 626,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG \u2014 line forming for Fri Dec 4 drop",
+   "location": "Colma",
+   "status": "spotted",
+   "notes": "trapmoneyloo 2:10 PM: chairs lined up. betterwithrice 3:44 PM: ~10 chairs, 3 people actually there. Line slowly dwindling 5:20 PM per person in line. No link.",
+   "link": "",
+   "createdAt": 1796335800000
+  },
+  {
+   "id": 620,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon TCG: Perfect Order ETB + Bundle 2-Pack \u2014 $124.99",
+   "location": "Costco.com (online)",
+   "status": "gone",
+   "notes": "Rafureshia 2:08 PM: live, no queue. Thread: in stock for a minute, OOS by ~2:16 PM. Manny 2:09 PM #costco: sold out.",
+   "link": "https://www.costco.com/.product.4201042378.html",
+   "createdAt": 1796335680000
+  },
+  {
+   "id": 628,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG \u2014 line update for Fri Dec 4 7 AM drop",
+   "location": "Almaden, San Jose",
+   "status": "spotted",
+   "notes": "LMOOLAH 1:44 PM photo: tents/chairs outside Almaden. No new count in window; last count 20+ chairs at 11:09 AM. Update asks at 3:13/5:03 PM unanswered. No link.",
+   "link": "",
+   "createdAt": 1796334240000
+  },
+  {
+   "id": 621,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 out of stock cluster (East Bay)",
+   "location": "Pleasant Hill / Walnut Creek / Whipple Union City",
+   "status": "gone",
+   "notes": "Pleasant Hill OOS 1:42 PM; Whipple Pok\u00e9mon OOS 4:01 PM; Walnut Creek nada 6:33 PM. No links.",
+   "link": "",
+   "createdAt": 1796334120000
+  },
+  {
+   "id": 629,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon TCG \u2014 no new cards today",
+   "location": "Hillsdale",
+   "status": "gone",
+   "notes": "PokeGuyHaiyah 1:40 PM in Hillsdale B&N thread: no new cards today. No new line count; last count ~10 in line at 10:51 AM. No link.",
+   "link": "",
+   "createdAt": 1796334000000
+  },
+  {
+   "id": 636,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon cards \u2014 stock visible, no line",
+   "location": "Bayfair, San Leandro",
+   "status": "confirmed",
+   "notes": "ChokinMyChicken 1:31 PM: Bayfair Target, no line, photo shows Pok\u00e9mon stock on shelves (not quantified). No link in the Discord post.",
+   "link": "",
+   "createdAt": 1796333460000
+  },
+  {
+   "id": 623,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 no Pok\u00e9mon or NeeDoh",
+   "location": "Serra / Serramonte, Daly City",
+   "status": "gone",
+   "notes": "labrat6512 1:23 PM: Serra Target no Pokemon or Needoh, with photos. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1796332980000
+  },
+  {
+   "id": 635,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon TCG 30th Celebration Figure Collection \u2013 Mewtwo (x2, Target raffle win)",
+   "location": "Target.com",
+   "status": "confirmed",
+   "notes": "GamingHashBrown 1:13 PM: finally picked for a Target raffle, grabbed 2 Mewtwo figure collections. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1796332380000
+  },
+  {
+   "id": 633,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon TCG \u2014 nothing in store",
+   "location": "Milpitas",
+   "status": "gone",
+   "notes": "GucciBear 1:06 PM: nothing here. The 12:36 PM Milpitas ping was debunked as a false ping (back-area cart, not put out). No link.",
+   "link": "",
+   "createdAt": 1796331960000
+  },
   {
    "id": 598,
    "retailer": "Target",
@@ -6151,6 +6381,86 @@
  ],
  "southBay": [
   {
+   "id": 625,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG 30th Binder Collection \u2014 Fri Dec 4 7 AM release, no line yet",
+   "location": "Mountain View (770 E El Camino Real)",
+   "status": "upcoming",
+   "notes": "jaredpadilla01 6:27-6:28 PM: release tomorrow 7 AM, no line as of ~4:10 PM, no ghost chairs allowed. River 4:48 PM: MTV no line or ghost chairs. Manny 6:30 PM 'people already lined up' had no location stated. No link.",
+   "link": "",
+   "createdAt": 1796351280000
+  },
+  {
+   "id": 627,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG 30th tins \u2014 line forming for Fri Dec 4 drop",
+   "location": "The Plant, San Jose",
+   "status": "spotted",
+   "notes": "pks_ 1:51 PM: ghost chairs + 1 in line, 25-30 chairs counted 1:53 PM, for sure the 30th tins. Pichu 5:31 PM: about 27 chairs + 2 tents. No link.",
+   "link": "",
+   "createdAt": 1796347860000
+  },
+  {
+   "id": 632,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG Unova Heavy Hitters \u2014 0 in stock",
+   "location": "Milpitas",
+   "status": "gone",
+   "notes": "zalis 5:21 PM: Milpitas still shows 0 for Heavy Hitters. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1796347260000
+  },
+  {
+   "id": 639,
+   "retailer": "Target",
+   "product": "NeeDoh \u2014 some in stock again",
+   "location": "Santa Clara",
+   "status": "confirmed",
+   "notes": "Ks 4:01 PM: Santa Clara Target Pok\u00e9mon OOS, edited: some needohs again. Specific products not named. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1796342460000
+  },
+  {
+   "id": 634,
+   "retailer": "Target",
+   "product": "NeeDoh \u2014 assorted (shelf photo)",
+   "location": "Sunnyvale",
+   "status": "confirmed",
+   "notes": "Ttl 3:45 PM: Sunnyvale Target with photo of a stocked NeeDoh shelf. Specific products not named. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1796341500000
+  },
+  {
+   "id": 622,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 out of stock cluster (South Bay / Peninsula)",
+   "location": "Sunnyvale / Santa Clara / Westgate San Jose / Plant San Jose / Westlake Daly City",
+   "status": "gone",
+   "notes": "Sunnyvale OOS 3:43 PM; Santa Clara Pok\u00e9mon OOS 4:01 PM (NeeDohs back \u2014 filed separately); Westgate OOS 5:34 PM; Plant OOS 5:40 PM; Westlake still OOS 4:50 PM. No links.",
+   "link": "",
+   "createdAt": 1796341380000
+  },
+  {
+   "id": 628,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG \u2014 line update for Fri Dec 4 7 AM drop",
+   "location": "Almaden, San Jose",
+   "status": "spotted",
+   "notes": "LMOOLAH 1:44 PM photo: tents/chairs outside Almaden. No new count in window; last count 20+ chairs at 11:09 AM. Update asks at 3:13/5:03 PM unanswered. No link.",
+   "link": "",
+   "createdAt": 1796334240000
+  },
+  {
+   "id": 633,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon TCG \u2014 nothing in store",
+   "location": "Milpitas",
+   "status": "gone",
+   "notes": "GucciBear 1:06 PM: nothing here. The 12:36 PM Milpitas ping was debunked as a false ping (back-area cart, not put out). No link.",
+   "link": "",
+   "createdAt": 1796331960000
+  },
+  {
    "id": 598,
    "retailer": "Target",
    "product": "Pokemon TCG Pokeballs",
@@ -6219,89 +6529,9 @@
    "notes": "beekar 8:03 AM: no Pokemon at Landess, a lot of color changing Needohs left.",
    "link": "",
    "createdAt": 1796313780000
-  },
-  {
-   "id": 610,
-   "retailer": "Target",
-   "product": "NeeDoh - assorted",
-   "location": "Sunnyvale / Mountain View / Santa Clara",
-   "status": "confirmed",
-   "notes": "Sunnyvale: Mikey 7:20 AM thread 'they have needoh' (Pokemon OOS). MTV: lots of Needohs, Ejan photo 8:20 AM. Santa Clara: Iggsta photo 7:42 AM.",
-   "link": "",
-   "createdAt": 1796312520000
-  },
-  {
-   "id": 599,
-   "retailer": "Target",
-   "product": "Pokemon TCG Delta Reign blisters",
-   "location": "Coleman Ave, San Jose",
-   "status": "confirmed",
-   "notes": "PREVIA92 7:37 AM: Colman Target delta blisters.",
-   "link": "",
-   "createdAt": 1796312220000
-  },
-  {
-   "id": 601,
-   "retailer": "Walmart",
-   "product": "Pokemon TCG Delta Reign sleeves + Perfect Order ETBs",
-   "location": "Mountain View",
-   "status": "confirmed",
-   "notes": "Corrected in thread 7:26-7:33 AM: Pokemon is Walmart MTV (not Target) - Delta Reign sleeves + Perfect Order ETBs. Target MTV Pokemon OOS.",
-   "link": "",
-   "createdAt": 1796311920000
-  },
-  {
-   "id": 597,
-   "retailer": "Target",
-   "product": "Pokemon TCG Delta Reign blisters",
-   "location": "Holger Way, San Jose",
-   "status": "confirmed",
-   "notes": "thefather99 7:29 AM Holger only Delta blisters; stackloop 10:28 AM (Bay Area server) still plenty available.",
-   "link": "",
-   "createdAt": 1796311740000
-  },
-  {
-   "id": 581,
-   "retailer": "Walmart",
-   "product": "NeeDoh \u2014 fuzz ball, cool cat, big cube, color change (+ Dumpling)",
-   "location": "Senter Rd, San Jose",
-   "status": "spotted",
-   "notes": "6:32 AM Dec 3 jjanice88: NeeDoh in stock at Customer Service, photos 6:29 AM. Follow-up 6:35 AM: still have boba, sushi and ramen squishy covered by cardboards. No count given. No link in post.",
-   "link": "",
-   "createdAt": 1796308320000
-  },
-  {
-   "id": 575,
-   "retailer": "Target",
-   "product": "Pokemon TCG \u2014 out of stock (cluster)",
-   "location": "Coleman San Jose, Pleasant Hill, Bridgepoint San Mateo, Colma, Serramonte, Stonestown, Redwood City",
-   "status": "gone",
-   "notes": "OOS Dec 2 evening window: Bridgepoint 6:56 PM + 9:07 PM, Colma 7:02 PM, Pleasant Hill 7:24 PM, Serramonte 7:27 PM, Stonestown 8:00 PM, Coleman 8:27 PM (cross-posted Bay Area server), Redwood City 8:36 PM. No links.",
-   "link": "",
-   "createdAt": 1796272560000
-  },
-  {
-   "id": 570,
-   "retailer": "Target",
-   "product": "Pokemon TCG \u2014 out of stock (cluster)",
-   "location": "Pacific Commons, SF Masonic, Redwood City, Whipple, Silver Creek, Bayfair, Santa Clara, Walnut Creek, Livermore, Plant",
-   "status": "gone",
-   "notes": "OOS Dec 2 window: Pac Commons 12:49 PM, SF Masonic 1:14 PM, RWC 1:50 PM, Whipple 3:20+5:29 PM, Silver Creek 3:21 PM, Bayfair 5:06 PM (no Pokemon or One Piece), Santa Clara 5:33 PM, Walnut Creek 5:39/5:44 PM, Livermore 6:24 PM, Plant 6:34 PM. No links.",
-   "link": "",
-   "createdAt": 1796265240000
-  },
-  {
-   "id": 565,
-   "retailer": "Walmart",
-   "product": "Pokemon Delta + Perfect Order ETBs \u2014 still has",
-   "location": "Almaden, San Jose",
-   "status": "spotted",
-   "notes": "4:50 PM Dec 2 Rafureshia photo: still has Delta and some PO ETBs. No link.",
-   "link": "",
-   "createdAt": 1796259000000
   }
  ],
  "counts": {
-  "total": 614
+  "total": 637
  }
 }
