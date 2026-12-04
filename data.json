@@ -1,13 +1,123 @@
 {
- "generatedAt": 1796374562884,
- "lastSweepAt": 1796372040000,
+ "generatedAt": 1796396743093,
+ "lastSweepAt": 1796395320000,
  "verdict": {
   "lineUp": true,
-  "text": "LINE UP for Fri Dec 4 7 AM drop \u2014 but pick Target or San Carlos, not the big Best Buys. Target lines are still short: Mountain View 2 people (10:23 PM), Story Rd San Jose 6 (10:49 PM), Sunnyvale 10 (11:17 PM), Cottle Rd 9 (12:04 AM). Best Buy San Carlos is the shortest Best Buy line at ~16 (11:18 PM). Best Buy Mountain View ~40, Almaden ~20 people/50 chairs, Emeryville 40+, Pleasant Hill up to 50-55 \u2014 cooked. Drop: 30th Binder $31.99, 30th Tin $21.99, Mega Forces Tin $21.99, Unova Heavy Hitters $59.99; Best Buy and Target both open 7 AM. Costco is a NO: no Bay Area Costco has the 30th UPC in transit yet (not for ~2 weeks per server intel).",
-  "where": "Target Mountain View / Story Rd San Jose / Best Buy San Carlos",
-  "checkAt": 1796373780000
+  "text": "LINE UP \u2014 Fri Dec 4, 7 AM Pok\u00e9mon 30th drop is live this morning at Target and Best Buy; lines formed overnight at 35+ stores. Shortest bets right now: Target San Ramon (6 incl. ghost chairs), Marin City Target (~6), Metreon Target (10), McKee Target (11), Albany Target (11); Best Buy Milpitas (15-18, possibly at cap for tins) and Gilroy Best Buy (~20, 6 tents). Cooked: Best Buy Dublin 80+, San Carlos 74+ (at cutoff, first 62 get everything), SF Harrison 68 (Heavy Hitters reported out), Colma Best Buy 66, MTV Best Buy ~60, Pleasant Hill ~70. No wristbands/tickets anywhere. Limits conflict: launch notice says 1 per guest, #target reports 2 per SKU with looping allowed \u2014 varies by store. Santa Clara Target drop unconfirmed (worker told the 1 person in line nothing about a drop). Costco: no Bay Area stock \u2014 UPC bundle is online early links only ($287.99, not live).",
+  "where": "Target San Ramon / Marin City / Metreon / McKee / Albany; Best Buy Milpitas / Gilroy",
+  "checkAt": 1796395380000
  },
  "alerts": [
+  {
+   "id": 663,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG 30th Anniversary \u2014 Dec 4 drop, lines forming (Peninsula/SF)",
+   "location": "Redwood City / Colma / Tanforan / Metreon SF / BP",
+   "status": "spotted",
+   "notes": "Latest counts: RWC 22 (6:42 AM, manager may let line loop), Colma 30+, Tanforan 28-30, Metreon 10, BP 20+ (worker confirmed, 2 per SKU). BAPR cross-check: RWC 19 at 6:28 AM. Opens 7 AM. No link.",
+   "link": "",
+   "createdAt": 1796395320000
+  },
+  {
+   "id": 660,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG 30th Anniversary \u2014 Dec 4 drop, lines forming (East Bay)",
+   "location": "Fremont Hub / Whipple Union City / Emeryville / Albany / PAC / Dublin Fallon / Dublin Amador / San Ramon / Walnut Creek",
+   "status": "spotted",
+   "notes": "Latest counts: Fremont Hub 24-29 (staff rolling product out 6:42 AM), Emeryville 25 (many empty chairs), PAC ~20 (16-18 Heavy Hitters reported), Dublin Fallon 15, Dublin Amador 15+, Whipple ~15, Albany 11, Walnut Creek 9, San Ramon 6 incl ghost chairs. Opens 7 AM. No link.",
+   "link": "",
+   "createdAt": 1796395320000
+  },
+  {
+   "id": 662,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG 30th Anniversary \u2014 Dec 4 drop, lines forming (South Bay)",
+   "location": "Santa Clara / Sunnyvale / Cupertino / McKee San Jose / Plant San Jose / Coleman San Jose / Mountain View",
+   "status": "spotted",
+   "notes": "Latest counts: Cupertino 17 (6:41 AM), Coleman 18 (6:25 AM), Sunnyvale 20 (5:34 AM), MTV 17 (6:06 AM), McKee 11, Plant 10, Santa Clara 1 (drop uncertain there \u2014 worker told line nothing about a Dec 4 drop). Launch notice: Dec 4, select stores get a pallet, limit 1 per guest. Opens 7 AM. No link.",
+   "link": "",
+   "createdAt": 1796395260000
+  },
+  {
+   "id": 661,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG 30th Anniversary \u2014 Dec 4 drop, lines forming (North Bay)",
+   "location": "San Rafael / Marin City / Fairfield",
+   "status": "spotted",
+   "notes": "Counts: Fairfield ~21 (6:17 AM), San Rafael ~16 (people in cars), Marin City ~6. Opens 7 AM. No link.",
+   "link": "",
+   "createdAt": 1796395140000
+  },
+  {
+   "id": 667,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG 30th Anniversary \u2014 Dec 4 drop, lines forming (East Bay)",
+   "location": "Dublin / Pleasant Hill / Union City / Pinole / Milpitas / Slatten Ranch Livermore",
+   "status": "spotted",
+   "notes": "Latest counts: Dublin 80+, Pleasant Hill ~70, Pinole 50-55+ (infamous for line cutters), Union City 40+, Slatten Ranch ~40 (guess), Milpitas 15-18 (potentially at cap for tins). BAPR confirms Milpitas ghost chairs. Opens 7 AM. No link.",
+   "link": "",
+   "createdAt": 1796394600000
+  },
+  {
+   "id": 665,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG 30th Anniversary \u2014 Dec 4 drop, lines forming (South Bay/Sac)",
+   "location": "Mountain View / Plant San Jose / Gilroy / Natomas",
+   "status": "spotted",
+   "notes": "Latest counts: MTV ~60 (room for a couple for Heavy Hitters at 3:22 AM), Natomas 60+, Plant 39, Gilroy ~20 (6 tents). Opens 7 AM. No link.",
+   "link": "",
+   "createdAt": 1796394120000
+  },
+  {
+   "id": 664,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG 30th Anniversary \u2014 Dec 4 drop, lines forming (Peninsula/SF)",
+   "location": "Colma / SF Harrison / San Carlos",
+   "status": "spotted",
+   "notes": "Latest counts: San Carlos 74+ (5:41 AM, at cutoff for most items, only first 62 get everything), SF Harrison 68 (63 binders, Heavy Hitters reported already out, many ghost chairs), Colma 66 (104 binders reported, Heavy Hitters ~50, 30th tin cutoff ~45). Opens 7 AM. No link.",
+   "link": "",
+   "createdAt": 1796393700000
+  },
+  {
+   "id": 669,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon TCG 30th Binder Collections \u2014 Walmart drawing order cancelled (debit card)",
+   "location": "Walmart.com (online)",
+   "status": "spotted",
+   "notes": "GiantSmalls 3:45 AM: Walmart draw order of 30th binder collections cancelled due to debit card processing issue; asks if debit cards are not recommended for the draw. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1796384700000
+  },
+  {
+   "id": 666,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG 30th Anniversary \u2014 limit intel, Dec 4 drop",
+   "location": "Target (general)",
+   "status": "spotted",
+   "notes": "Lopmon/Terriermon 3:33 AM: '2 per sku, new rule change. Can loop unless specifically said not to.' Conflicts with Santa Clara launch-notice image saying limit 1 per guest \u2014 limits vary by store. No link.",
+   "link": "",
+   "createdAt": 1796383980000
+  },
+  {
+   "id": 670,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon TCG 30th Celebration UPC Bundle \u2014 $287.99 early links, pin edited (Costco.com)",
+   "location": "Costco.com (online)",
+   "status": "upcoming",
+   "notes": "Costco pin edited 2:15 AM: price now $287.99 (was $288.99 in alert 643). Early links only, not live: keyword=4201063569, 2007501, 1997997. 'Will not work until Costco flips the switch.'",
+   "link": "https://www.costco.com/CatalogSearch?dept=All&keyword=4201063569",
+   "createdAt": 1796379300000
+  },
+  {
+   "id": 668,
+   "retailer": "Walmart",
+   "product": "Walmart Collectibles Drawing \u2014 portal (standing)",
+   "location": "Walmart.com (online)",
+   "status": "spotted",
+   "notes": "StickyBot stickied 1:00 AM: Walmart > Departments > Collectibles > Limited Time Drawing. Link copied exactly from post.",
+   "link": "https://www.walmart.com/shop/collectibles/draw",
+   "createdAt": 1796374800000
+  },
   {
    "id": 649,
    "retailer": "Target",
@@ -6581,6 +6691,36 @@
  ],
  "southBay": [
   {
+   "id": 662,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG 30th Anniversary \u2014 Dec 4 drop, lines forming (South Bay)",
+   "location": "Santa Clara / Sunnyvale / Cupertino / McKee San Jose / Plant San Jose / Coleman San Jose / Mountain View",
+   "status": "spotted",
+   "notes": "Latest counts: Cupertino 17 (6:41 AM), Coleman 18 (6:25 AM), Sunnyvale 20 (5:34 AM), MTV 17 (6:06 AM), McKee 11, Plant 10, Santa Clara 1 (drop uncertain there \u2014 worker told line nothing about a Dec 4 drop). Launch notice: Dec 4, select stores get a pallet, limit 1 per guest. Opens 7 AM. No link.",
+   "link": "",
+   "createdAt": 1796395260000
+  },
+  {
+   "id": 667,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG 30th Anniversary \u2014 Dec 4 drop, lines forming (East Bay)",
+   "location": "Dublin / Pleasant Hill / Union City / Pinole / Milpitas / Slatten Ranch Livermore",
+   "status": "spotted",
+   "notes": "Latest counts: Dublin 80+, Pleasant Hill ~70, Pinole 50-55+ (infamous for line cutters), Union City 40+, Slatten Ranch ~40 (guess), Milpitas 15-18 (potentially at cap for tins). BAPR confirms Milpitas ghost chairs. Opens 7 AM. No link.",
+   "link": "",
+   "createdAt": 1796394600000
+  },
+  {
+   "id": 665,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG 30th Anniversary \u2014 Dec 4 drop, lines forming (South Bay/Sac)",
+   "location": "Mountain View / Plant San Jose / Gilroy / Natomas",
+   "status": "spotted",
+   "notes": "Latest counts: MTV ~60 (room for a couple for Heavy Hitters at 3:22 AM), Natomas 60+, Plant 39, Gilroy ~20 (6 tents). Opens 7 AM. No link.",
+   "link": "",
+   "createdAt": 1796394120000
+  },
+  {
    "id": 649,
    "retailer": "Target",
    "product": "Pok\u00e9mon TCG Dec 4 drop \u2014 lines forming",
@@ -6699,39 +6839,9 @@
    "notes": "LMOOLAH 1:44 PM photo: tents/chairs outside Almaden. No new count in window; last count 20+ chairs at 11:09 AM. Update asks at 3:13/5:03 PM unanswered. No link.",
    "link": "",
    "createdAt": 1796334240000
-  },
-  {
-   "id": 633,
-   "retailer": "Walmart",
-   "product": "Pok\u00e9mon TCG \u2014 nothing in store",
-   "location": "Milpitas",
-   "status": "gone",
-   "notes": "GucciBear 1:06 PM: nothing here. The 12:36 PM Milpitas ping was debunked as a false ping (back-area cart, not put out). No link.",
-   "link": "",
-   "createdAt": 1796331960000
-  },
-  {
-   "id": 598,
-   "retailer": "Target",
-   "product": "Pokemon TCG Pokeballs",
-   "location": "Oakridge, San Jose",
-   "status": "confirmed",
-   "notes": "SW96 12:29 PM: Oakridge target has some balls, with photo.",
-   "link": "",
-   "createdAt": 1796329740000
-  },
-  {
-   "id": 608,
-   "retailer": "Target",
-   "product": "Pokemon TCG - out of stock cluster (South Bay)",
-   "location": "Cupertino / Sunnyvale / Mountain View / Westgate / Cottle / Silver Creek",
-   "status": "gone",
-   "notes": "Cupertino: '4' 6:49 AM then 'No pokemon' 7:04 AM, OOS 12:19 PM in Bay Area server; Sunnyvale OOS 7:20 AM; MTV Target Pokemon OOS (corrected); Westgate OOS 8:07 AM; Cottle OOS 8:19 AM; Silver Creek OOS 9:46 AM.",
-   "link": "",
-   "createdAt": 1796329140000
   }
  ],
  "counts": {
-  "total": 657
+  "total": 668
  }
 }
