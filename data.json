@@ -1,13 +1,113 @@
 {
- "generatedAt": 1796460984422,
- "lastSweepAt": 1796459580000,
+ "generatedAt": 1796485429581,
+ "lastSweepAt": 1796481660000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. Costco Ascended Heroes Mini Tins are only in transit (77 at Sunnyvale and Mountain View, On Hand 0 region-wide per the pinned NorCal table, no confirmed Sat drop time), and by 12:33 AM Mystic reported people already out and the line cooked for just 77 units \u2014 joining now is not worth the drive. Costco.com 30th UPC 2-pack Round 2 ended/OOS at 7:09-7:17 PM Dec 4.",
-  "where": "Costco Sunnyvale / Mountain View \u2014 AH Mini Tins in transit only",
-  "checkAt": 1796460180000
+  "text": "Nothing worth lining up for right now. Costco AH Mini Tins are in transit only (pinned table OH 0 / IT 462), Sunnyvale already had ~30 in line at 6:24 AM with stock unconfirmed until the truck unloads, SSF-ECR said no Pokemon today at 6:00 AM, and SSF Airport had ~10 in line with no confirmation. Target lines (Story 15+ product unclear, Salinas ~10 Pokemon / ~15 NeeDoh, Serra 4 with no Pokemon) have no confirmed stock worth the drive.",
+  "where": "",
+  "checkAt": 1796481780000
  },
  "alerts": [
+  {
+   "id": 740,
+   "retailer": "Target",
+   "product": "Pokemon cards",
+   "location": "Serramonte (Serra)",
+   "status": "gone",
+   "notes": "labrat6512: 4 ppl at Serra 6:30 AM; thread 6:41 AM: 'No pokemon ..some needoh though'. No link in post.",
+   "link": "",
+   "createdAt": 1796481660000
+  },
+  {
+   "id": 738,
+   "retailer": "Target",
+   "product": "NeeDoh (type unspecified)",
+   "location": "Serramonte (Serra)",
+   "status": "spotted",
+   "notes": "labrat6512 thread 6:41 AM: 'some needoh' at Serra Target, no Pokemon. Type not specified. No link in post.",
+   "link": "",
+   "createdAt": 1796481660000
+  },
+  {
+   "id": 739,
+   "retailer": "Target",
+   "product": "Pokemon cards (product not named) \u2014 line report 15+",
+   "location": "Story Road, San Jose",
+   "status": "spotted",
+   "notes": "Marry009 6:35 AM: '15+ at Story Target'. Product/ reason unclear; poster later said just driving by, not sure. Speculation about NeeDoh/OP18 not confirmed \u2014 filed as line report only. No link in post.",
+   "link": "",
+   "createdAt": 1796481300000
+  },
+  {
+   "id": 736,
+   "retailer": "Costco",
+   "product": "Pokemon cards \u2014 line forming, stock unconfirmed",
+   "location": "SSF Airport",
+   "status": "spotted",
+   "notes": "Kow 6:35 AM: SSF airport ~10 ppl outside line. Stock unconfirmed. No link in post.",
+   "link": "",
+   "createdAt": 1796481300000
+  },
+  {
+   "id": 735,
+   "retailer": "Costco",
+   "product": "Pokemon cards \u2014 line forming, stock unconfirmed",
+   "location": "Sunnyvale",
+   "status": "spotted",
+   "notes": "jlodream 6:24-6:27 AM: line at Sunnyvale around 30 people. Leonard 6:29 AM: not confirmed yet until truck unloaded. No link in post.",
+   "link": "",
+   "createdAt": 1796480640000
+  },
+  {
+   "id": 741,
+   "retailer": "Target",
+   "product": "NeeDoh (type unspecified) \u2014 line forming",
+   "location": "Salinas",
+   "status": "spotted",
+   "notes": "Pokepoke 6:23 AM: Salinas Target another ~15 people for NeeDoh (spelled nedoh). No confirmed stock quantities. No link in post.",
+   "link": "",
+   "createdAt": 1796480580000
+  },
+  {
+   "id": 737,
+   "retailer": "Target",
+   "product": "Pokemon cards \u2014 line forming",
+   "location": "Salinas",
+   "status": "spotted",
+   "notes": "Pokepoke 6:23 AM: Salinas Target about 10 people for pokemon. No confirmed stock quantities. No link in post.",
+   "link": "",
+   "createdAt": 1796480580000
+  },
+  {
+   "id": 734,
+   "retailer": "Target",
+   "product": "Pokemon cards (product not named) \u2014 count report",
+   "location": "Cupertino",
+   "status": "spotted",
+   "notes": "CheNsTa 6:10 AM: '2 at Cupertino target'; thread 6:35 AM: 'Nvm all bailed'. Product not named. No link in post.",
+   "link": "",
+   "createdAt": 1796479800000
+  },
+  {
+   "id": 732,
+   "retailer": "Costco",
+   "product": "Pokemon cards",
+   "location": "SSF-ECR (South San Francisco, El Camino Real)",
+   "status": "gone",
+   "notes": "Snorlax 6:00 AM: called SSF-ECR, she said no pokemon today; SSF-Airport called, no answer. No link in post.",
+   "link": "",
+   "createdAt": 1796479200000
+  },
+  {
+   "id": 733,
+   "retailer": "Costco",
+   "product": "Ascended Heroes Mini Tins \u2014 in transit",
+   "location": "NorCal Costco locations (pinned table)",
+   "status": "upcoming",
+   "notes": "Julia 4:01 AM: AH Tins again in transit, read pinned message. Pinned NorCal table unchanged: OH 0 / IT 462 / OO 4,235. Mystic 12:33 AM: 77 per warehouse, line cooked by 5-6 AM. Queue link in post was passthequeue.org, not a product link.",
+   "link": "",
+   "createdAt": 1796472060000
+  },
   {
    "id": 729,
    "retailer": "Target",
@@ -7281,6 +7381,36 @@
  ],
  "southBay": [
   {
+   "id": 739,
+   "retailer": "Target",
+   "product": "Pokemon cards (product not named) \u2014 line report 15+",
+   "location": "Story Road, San Jose",
+   "status": "spotted",
+   "notes": "Marry009 6:35 AM: '15+ at Story Target'. Product/ reason unclear; poster later said just driving by, not sure. Speculation about NeeDoh/OP18 not confirmed \u2014 filed as line report only. No link in post.",
+   "link": "",
+   "createdAt": 1796481300000
+  },
+  {
+   "id": 735,
+   "retailer": "Costco",
+   "product": "Pokemon cards \u2014 line forming, stock unconfirmed",
+   "location": "Sunnyvale",
+   "status": "spotted",
+   "notes": "jlodream 6:24-6:27 AM: line at Sunnyvale around 30 people. Leonard 6:29 AM: not confirmed yet until truck unloaded. No link in post.",
+   "link": "",
+   "createdAt": 1796480640000
+  },
+  {
+   "id": 734,
+   "retailer": "Target",
+   "product": "Pokemon cards (product not named) \u2014 count report",
+   "location": "Cupertino",
+   "status": "spotted",
+   "notes": "CheNsTa 6:10 AM: '2 at Cupertino target'; thread 6:35 AM: 'Nvm all bailed'. Product not named. No link in post.",
+   "link": "",
+   "createdAt": 1796479800000
+  },
+  {
    "id": 721,
    "retailer": "Costco",
    "product": "Pok\u00e9mon TCG Ascended Heroes 2-Pack Mini Tins",
@@ -7399,39 +7529,9 @@
    "notes": "Multiple variants in stock 8:41 AM PST Dec 4, photo. No link.",
    "link": "",
    "createdAt": 1796402460000
-  },
-  {
-   "id": 662,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG 30th Anniversary \u2014 Dec 4 drop, lines forming (South Bay)",
-   "location": "Santa Clara / Sunnyvale / Cupertino / McKee San Jose / Plant San Jose / Coleman San Jose / Mountain View",
-   "status": "spotted",
-   "notes": "Latest counts: Cupertino 17 (6:41 AM), Coleman 18 (6:25 AM), Sunnyvale 20 (5:34 AM), MTV 17 (6:06 AM), McKee 11, Plant 10, Santa Clara 1 (drop uncertain there \u2014 worker told line nothing about a Dec 4 drop). Launch notice: Dec 4, select stores get a pallet, limit 1 per guest. Opens 7 AM. No link.",
-   "link": "",
-   "createdAt": 1796395260000
-  },
-  {
-   "id": 667,
-   "retailer": "Best Buy",
-   "product": "Pok\u00e9mon TCG 30th Anniversary \u2014 Dec 4 drop, lines forming (East Bay)",
-   "location": "Dublin / Pleasant Hill / Union City / Pinole / Milpitas / Slatten Ranch Livermore",
-   "status": "spotted",
-   "notes": "Latest counts: Dublin 80+, Pleasant Hill ~70, Pinole 50-55+ (infamous for line cutters), Union City 40+, Slatten Ranch ~40 (guess), Milpitas 15-18 (potentially at cap for tins). BAPR confirms Milpitas ghost chairs. Opens 7 AM. No link.",
-   "link": "",
-   "createdAt": 1796394600000
-  },
-  {
-   "id": 665,
-   "retailer": "Best Buy",
-   "product": "Pok\u00e9mon TCG 30th Anniversary \u2014 Dec 4 drop, lines forming (South Bay/Sac)",
-   "location": "Mountain View / Plant San Jose / Gilroy / Natomas",
-   "status": "spotted",
-   "notes": "Latest counts: MTV ~60 (room for a couple for Heavy Hitters at 3:22 AM), Natomas 60+, Plant 39, Gilroy ~20 (6 tents). Opens 7 AM. No link.",
-   "link": "",
-   "createdAt": 1796394120000
   }
  ],
  "counts": {
-  "total": 727
+  "total": 737
  }
 }
