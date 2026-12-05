@@ -1,13 +1,303 @@
 {
- "generatedAt": 1796418160054,
- "lastSweepAt": 1796414880000,
+ "generatedAt": 1796439457919,
+ "lastSweepAt": 1796437140000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. Dec 4 30th drop lines are done: Pinole Best Buy 70+ and Colma/Stonestown/Serramonte Targets all sold out by ~10:35 AM, and the Costco.com UPC 2-pack ($287.99) sold out ~12:44 PM. Only go-now leftovers remain (e.g. Petaluma/Tanforan Targets, Pleasant Hill Best Buy tins, B&N Stevens Creek/Los Gatos/Cupertino) \u2014 no new line, wristband or ticket intel. B&N Walnut Creek may put cards out at 3 PM today, but that is a single unconfirmed thread reply, not worth a line.",
+  "text": "Nothing worth lining up for right now. No in-window line counts, wristband or ticket intel at counted stores in the 12:43-6:43 PM window, and most South Bay/Peninsula/East Bay Targets and Best Buys reported OOS. Go-now leftovers only: Target Laguna (Elk Grove) midday restock and Amador Dublin Target packs in a photo \u2014 far / unquantified, not a line. The live one is online: Costco.com 30th UPC 2-pack Round 2 ($287.99) was still live at 6:38 PM with a queue over an hour \u2014 order online, do not drive/line up.",
   "where": "",
-  "checkAt": 1796416980000
+  "checkAt": 1796438580000
  },
  "alerts": [
+  {
+   "id": 718,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon 30th UPC \u2014 Costco pins update",
+   "location": "Costco.com / Bay Area in-store",
+   "status": "spotted",
+   "notes": "Pins CHANGED: 7 newer pins since 12:43 PM run. Support fixing declined/cancelled-in-error orders with manual replacement (respond by Dec 6 if unwanted); single-pack UPC scheduled Tracy depot Dec 16 before warehouses; new queue/PassTheQueue pins.",
+   "link": "https://www.costco.com/.product.4201063569.html",
+   "createdAt": 1796437140000
+  },
+  {
+   "id": 705,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (unspecified, OOS report)",
+   "location": "Holger Way, San Jose",
+   "status": "gone",
+   "notes": "Holger target oos 6:14 PM Dec 4, photo of empty shelves. No link.",
+   "link": "",
+   "createdAt": 1796436840000
+  },
+  {
+   "id": 711,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon \u2014 no scraps / OOS",
+   "location": "Citrus Heights (Birdcage)",
+   "status": "gone",
+   "notes": "Citrus Heights/Bird Cage no scraps 5:27 PM Dec 4, photo empty shelves; retailer inferred. No link.",
+   "link": "",
+   "createdAt": 1796434020000
+  },
+  {
+   "id": 702,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (unspecified, OOS report)",
+   "location": "Santa Clara",
+   "status": "gone",
+   "notes": "Second report: Santa Clara target OOS 5:19 PM Dec 4. No link.",
+   "link": "",
+   "createdAt": 1796433540000
+  },
+  {
+   "id": 700,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (unspecified, OOS report)",
+   "location": "Tanforan, San Bruno",
+   "status": "gone",
+   "notes": "Tanforan OOS 5:05 PM Dec 4, photo of empty shelves; retailer inferred from location/image. No link.",
+   "link": "",
+   "createdAt": 1796432700000
+  },
+  {
+   "id": 697,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon \u2014 OOS (PB mini portfolios exception noted)",
+   "location": "Colma",
+   "status": "gone",
+   "notes": "Colma Best Buy oos 4:49 PM Dec 4 unless PB mini portfolios; Gift of Rift OOS, poster got last one. Wording ambiguous as posted. No link.",
+   "link": "",
+   "createdAt": 1796431740000
+  },
+  {
+   "id": 719,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon \u2014 none reported",
+   "location": "a st (as posted)",
+   "status": "gone",
+   "notes": "a st (no pokemon) 4:47 PM Dec 4, image. Location as posted, ambiguous. No link.",
+   "link": "",
+   "createdAt": 1796431620000
+  },
+  {
+   "id": 695,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon packs (photo, appears in stock)",
+   "location": "Amador, Dublin",
+   "status": "confirmed",
+   "notes": "Photo 4:47 PM Dec 4 showing Pokemon packs on shelves at Amador Dublin Target; quantity unclear, status inferred from photo. No link.",
+   "link": "",
+   "createdAt": 1796431620000
+  },
+  {
+   "id": 690,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon (unspecified, OOS report)",
+   "location": "Union City",
+   "status": "gone",
+   "notes": "UC Best Buy OOS 4:46 PM Dec 4. No link.",
+   "link": "",
+   "createdAt": 1796431560000
+  },
+  {
+   "id": 716,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon TCG 30th Celebration UPC 2-Pack (Day & Night) $287.99 \u2014 Round 2 restock",
+   "location": "Costco.com",
+   "status": "confirmed",
+   "notes": "Round 2 live 4:38 PM Dec 4, limit 1 per 7 days, queue ~29 min at start, still live 6:23-6:38 PM with queue >1 hr. Item 4201063569. Link from Discord post.",
+   "link": "https://www.costco.com/.product.4201063569.html",
+   "createdAt": 1796431080000
+  },
+  {
+   "id": 696,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (unspecified, OOS report)",
+   "location": "Stonestown, San Francisco",
+   "status": "gone",
+   "notes": "Stonestown Target OOS 4:34 PM Dec 4, only new Yu-Gi-Oh available. No link.",
+   "link": "",
+   "createdAt": 1796430840000
+  },
+  {
+   "id": 692,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (unspecified, OOS report)",
+   "location": "Pinole",
+   "status": "gone",
+   "notes": "Pinole Target OOS 4:05 PM Dec 4. No link.",
+   "link": "",
+   "createdAt": 1796429100000
+  },
+  {
+   "id": 717,
+   "retailer": "Barnes & Noble",
+   "product": "NeeDoh \u2014 various / Mini cubes / swirls",
+   "location": "Hillsdale, San Mateo",
+   "status": "confirmed",
+   "notes": "Box of various little NeeDohs put out 3:50 PM Dec 4; second box put out by 4:08 PM with Mini cubes / swirls. No link.",
+   "link": "",
+   "createdAt": 1796428200000
+  },
+  {
+   "id": 698,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon \u2014 none (other TCG only)",
+   "location": "Redwood City",
+   "status": "gone",
+   "notes": "RwC target no pokemon but other TCG 3:44 PM Dec 4. No link.",
+   "link": "",
+   "createdAt": 1796427840000
+  },
+  {
+   "id": 703,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (unspecified, OOS report)",
+   "location": "The Plant, San Jose",
+   "status": "gone",
+   "notes": "The Plant Target OOS 3:37 PM Dec 4. No link.",
+   "link": "",
+   "createdAt": 1796427420000
+  },
+  {
+   "id": 715,
+   "retailer": "Walmart",
+   "product": "One Piece gift collections \u2014 delayed / FedEx label created",
+   "location": "Online",
+   "status": "spotted",
+   "notes": "Reports 3:35-6:26 PM Dec 4: FedEx label created for some, still delayed for others, re-charged, no delivery date yet. No price, no link in the Discord post.",
+   "link": "",
+   "createdAt": 1796427300000
+  },
+  {
+   "id": 699,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (unspecified, OOS report)",
+   "location": "A st (as posted)",
+   "status": "gone",
+   "notes": "A st Target oos 3:31 PM Dec 4 (Bay Area server). Location as posted, ambiguous. No link.",
+   "link": "",
+   "createdAt": 1796427060000
+  },
+  {
+   "id": 713,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon Center 30th Celebration UPC orders \u2014 in transit / delivered",
+   "location": "Pokemon Center online",
+   "status": "spotted",
+   "notes": "Reports 3:30-6:29 PM Dec 4: some delivered, some arriving tomorrow/Dec 14, FedEx delays. Product is UPC per channel context. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1796427000000
+  },
+  {
+   "id": 704,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon \u2014 midday restock",
+   "location": "Laguna, Elk Grove",
+   "status": "confirmed",
+   "notes": "Laguna target did a midday restock 3:30 PM Dec 4, photo of stocked wall, no quantities. Poster: go at your discretion. No link.",
+   "link": "",
+   "createdAt": 1796427000000
+  },
+  {
+   "id": 714,
+   "retailer": "Target",
+   "product": "NeeDoh Nice Cube",
+   "location": "Santa Clara",
+   "status": "confirmed",
+   "notes": "Full NeeDoh Nice Cube display photo at Santa Clara Target ~3 PM, posted 3:16 PM Dec 4. No link.",
+   "link": "",
+   "createdAt": 1796426160000
+  },
+  {
+   "id": 691,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (unspecified, OOS report)",
+   "location": "Walnut Creek",
+   "status": "gone",
+   "notes": "WC Target OOS 2:59 PM Dec 4. No link.",
+   "link": "",
+   "createdAt": 1796425140000
+  },
+  {
+   "id": 701,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (unspecified, OOS report)",
+   "location": "Santa Clara",
+   "status": "gone",
+   "notes": "Santa Clara target oos 2:55 PM Dec 4, reported in both servers. No link.",
+   "link": "",
+   "createdAt": 1796424900000
+  },
+  {
+   "id": 689,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon 30th binders",
+   "location": "San Ramon (Bishop Ranch)",
+   "status": "gone",
+   "notes": "Binders in stock 2:45 PM Dec 4, limit 1, ~$40 for 5 packs; worker said OOS by 3:09 PM. Retailer inferred Target from Bishop Ranch/image, not named in post text. No link.",
+   "link": "",
+   "createdAt": 1796424300000
+  },
+  {
+   "id": 694,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (unspecified, OOS report)",
+   "location": "Livermore",
+   "status": "gone",
+   "notes": "Image-only OOS report 2:29 PM Dec 4. No link.",
+   "link": "",
+   "createdAt": 1796423340000
+  },
+  {
+   "id": 706,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon (unspecified, OOS report)",
+   "location": "Mountain View",
+   "status": "gone",
+   "notes": "MTV Walmart OoS 1:44 PM Dec 4. No link.",
+   "link": "",
+   "createdAt": 1796420640000
+  },
+  {
+   "id": 709,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon booster bundle order \u2014 in transit, arriving late",
+   "location": "Online",
+   "status": "spotted",
+   "notes": "In transit / delayed reports 1:17-1:46 PM Dec 4, marketplace seller GT Collectibles; cancellation was speculation, status as posted is delayed. No link.",
+   "link": "",
+   "createdAt": 1796419020000
+  },
+  {
+   "id": 708,
+   "retailer": "Target",
+   "product": "Target online drawing \u2014 raffle hit (product not named)",
+   "location": "Online",
+   "status": "spotted",
+   "notes": "Poster hit a raffle on 2nd account 1:13 PM Dec 4; product not named in that message. Separate in-window confirmation limit was 2 on a pre-window win. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1796418780000
+  },
+  {
+   "id": 693,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (unspecified, OOS report)",
+   "location": "Richmond",
+   "status": "gone",
+   "notes": "Richmond target oos 1:13 PM Dec 4. No link.",
+   "link": "",
+   "createdAt": 1796418780000
+  },
+  {
+   "id": 707,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon 30th ETB raffle shipments \u2014 in transit / damaged",
+   "location": "Online",
+   "status": "spotted",
+   "notes": "Grouped reports 12:43-1:11 PM Dec 4: shipments stuck Stockton/Sacramento FedEx, one confirmed damaged and returned to Walmart. Earlier raffle wins, not a new drop. No link.",
+   "link": "",
+   "createdAt": 1796416980000
+  },
   {
    "id": 688,
    "retailer": "Costco",
@@ -6871,6 +7161,66 @@
  ],
  "southBay": [
   {
+   "id": 705,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (unspecified, OOS report)",
+   "location": "Holger Way, San Jose",
+   "status": "gone",
+   "notes": "Holger target oos 6:14 PM Dec 4, photo of empty shelves. No link.",
+   "link": "",
+   "createdAt": 1796436840000
+  },
+  {
+   "id": 702,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (unspecified, OOS report)",
+   "location": "Santa Clara",
+   "status": "gone",
+   "notes": "Second report: Santa Clara target OOS 5:19 PM Dec 4. No link.",
+   "link": "",
+   "createdAt": 1796433540000
+  },
+  {
+   "id": 703,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (unspecified, OOS report)",
+   "location": "The Plant, San Jose",
+   "status": "gone",
+   "notes": "The Plant Target OOS 3:37 PM Dec 4. No link.",
+   "link": "",
+   "createdAt": 1796427420000
+  },
+  {
+   "id": 714,
+   "retailer": "Target",
+   "product": "NeeDoh Nice Cube",
+   "location": "Santa Clara",
+   "status": "confirmed",
+   "notes": "Full NeeDoh Nice Cube display photo at Santa Clara Target ~3 PM, posted 3:16 PM Dec 4. No link.",
+   "link": "",
+   "createdAt": 1796426160000
+  },
+  {
+   "id": 701,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (unspecified, OOS report)",
+   "location": "Santa Clara",
+   "status": "gone",
+   "notes": "Santa Clara target oos 2:55 PM Dec 4, reported in both servers. No link.",
+   "link": "",
+   "createdAt": 1796424900000
+  },
+  {
+   "id": 706,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon (unspecified, OOS report)",
+   "location": "Mountain View",
+   "status": "gone",
+   "notes": "MTV Walmart OoS 1:44 PM Dec 4. No link.",
+   "link": "",
+   "createdAt": 1796420640000
+  },
+  {
    "id": 681,
    "retailer": "Barnes & Noble",
    "product": "Pok\u00e9mon 30th Poster Collection (11) + tins (18)",
@@ -6959,69 +7309,9 @@
    "notes": "Counts rose 10 at ~7 PM to ~40 at 11:58 PM, multiple authors/channels. Strict no-ghost-chair manager. Best Buy opens 7 AM Dec 4. No link.",
    "link": "",
    "createdAt": 1796371080000
-  },
-  {
-   "id": 659,
-   "retailer": "Walmart",
-   "product": "Pok\u00e9mon TCG \u2014 no Pok\u00e9mon stock",
-   "location": "Almaden, San Jose",
-   "status": "gone",
-   "notes": "Treasures408 11:05 PM: No Pokemon but some sports and Naruto at Almaden Walmart. No link.",
-   "link": "",
-   "createdAt": 1796367900000
-  },
-  {
-   "id": 650,
-   "retailer": "Best Buy",
-   "product": "Pok\u00e9mon TCG Dec 4 drop \u2014 line ~20 people / 50 chairs",
-   "location": "Almaden, San Jose",
-   "status": "spotted",
-   "notes": "Youngbuck66 10:07 PM: about 50 chairs and about 20 bodies at Almaden BB. Cooked by 10 PM. Opens 7 AM Dec 4. No link.",
-   "link": "",
-   "createdAt": 1796364420000
-  },
-  {
-   "id": 647,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 out of stock",
-   "location": "Landess San Jose / Cottle Rd San Jose",
-   "status": "gone",
-   "notes": "Landess OOS 7:20 PM (nikefiendin, photo); Cottle OOS 8:51 PM (mobster_s9, photo). Product not named in text. No link.",
-   "link": "",
-   "createdAt": 1796359860000
-  },
-  {
-   "id": 625,
-   "retailer": "Best Buy",
-   "product": "Pok\u00e9mon TCG 30th Binder Collection \u2014 Fri Dec 4 7 AM release, no line yet",
-   "location": "Mountain View (770 E El Camino Real)",
-   "status": "upcoming",
-   "notes": "jaredpadilla01 6:27-6:28 PM: release tomorrow 7 AM, no line as of ~4:10 PM, no ghost chairs allowed. River 4:48 PM: MTV no line or ghost chairs. Manny 6:30 PM 'people already lined up' had no location stated. No link.",
-   "link": "",
-   "createdAt": 1796351280000
-  },
-  {
-   "id": 627,
-   "retailer": "Best Buy",
-   "product": "Pok\u00e9mon TCG 30th tins \u2014 line forming for Fri Dec 4 drop",
-   "location": "The Plant, San Jose",
-   "status": "spotted",
-   "notes": "pks_ 1:51 PM: ghost chairs + 1 in line, 25-30 chairs counted 1:53 PM, for sure the 30th tins. Pichu 5:31 PM: about 27 chairs + 2 tents. No link.",
-   "link": "",
-   "createdAt": 1796347860000
-  },
-  {
-   "id": 632,
-   "retailer": "Best Buy",
-   "product": "Pok\u00e9mon TCG Unova Heavy Hitters \u2014 0 in stock",
-   "location": "Milpitas",
-   "status": "gone",
-   "notes": "zalis 5:21 PM: Milpitas still shows 0 for Heavy Hitters. No link in the Discord post.",
-   "link": "",
-   "createdAt": 1796347260000
   }
  ],
  "counts": {
-  "total": 686
+  "total": 715
  }
 }
