@@ -1,13 +1,133 @@
 {
- "generatedAt": 1796439457919,
- "lastSweepAt": 1796437140000,
+ "generatedAt": 1796460984422,
+ "lastSweepAt": 1796459580000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. No in-window line counts, wristband or ticket intel at counted stores in the 12:43-6:43 PM window, and most South Bay/Peninsula/East Bay Targets and Best Buys reported OOS. Go-now leftovers only: Target Laguna (Elk Grove) midday restock and Amador Dublin Target packs in a photo \u2014 far / unquantified, not a line. The live one is online: Costco.com 30th UPC 2-pack Round 2 ($287.99) was still live at 6:38 PM with a queue over an hour \u2014 order online, do not drive/line up.",
-  "where": "",
-  "checkAt": 1796438580000
+  "text": "Nothing worth lining up for right now. Costco Ascended Heroes Mini Tins are only in transit (77 at Sunnyvale and Mountain View, On Hand 0 region-wide per the pinned NorCal table, no confirmed Sat drop time), and by 12:33 AM Mystic reported people already out and the line cooked for just 77 units \u2014 joining now is not worth the drive. Costco.com 30th UPC 2-pack Round 2 ended/OOS at 7:09-7:17 PM Dec 4.",
+  "where": "Costco Sunnyvale / Mountain View \u2014 AH Mini Tins in transit only",
+  "checkAt": 1796460180000
  },
  "alerts": [
+  {
+   "id": 729,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (Dec 4 morning leftovers)",
+   "location": "Petaluma",
+   "status": "gone",
+   "notes": "LB 12:33 AM Dec 5: sold out / rearranged. No link.",
+   "link": "",
+   "createdAt": 1796459580000
+  },
+  {
+   "id": 727,
+   "retailer": "Walmart",
+   "product": "Collectibles Limited Time Drawing (Pok\u00e9mon TCG)",
+   "location": "Walmart.com",
+   "status": "spotted",
+   "notes": "StickyBot 11:57 PM Dec 4: drawing link reposted/stickied, still live. No new round/winners reported in window.",
+   "link": "https://www.walmart.com/shop/collectibles/draw",
+   "createdAt": 1796457420000
+  },
+  {
+   "id": 724,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon TCG Ascended Heroes 2-Pack Mini Tins \u2014 NorCal inventory table",
+   "location": "Northern California (56 warehouses)",
+   "status": "spotted",
+   "notes": "New pin AYoung1K 11:53 PM Dec 4 (image updated 9:54 PM): On Hand 0, In Transit 462, On Order 4,235. South Bay: Santa Clara OO 154, Mountain View IT 77/OO 154, Sunnyvale IT 77/OO 77, Gilroy OO 77. No link (image only).",
+   "link": "",
+   "createdAt": 1796457180000
+  },
+  {
+   "id": 721,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon TCG Ascended Heroes 2-Pack Mini Tins",
+   "location": "Sunnyvale / Mountain View / El Camino",
+   "status": "spotted",
+   "notes": "In transit: Manny 10:17 PM Dec 4 \u2014 77 in transit Sunnyvale and Mountain View; El Camino 154 in transit per same post (conflicts with pinned table, see separate alert).",
+   "link": "",
+   "createdAt": 1796451420000
+  },
+  {
+   "id": 726,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG (product not named; photo 2 black boxes)",
+   "location": "The Plant, San Jose",
+   "status": "confirmed",
+   "notes": "blinky 8:43 PM Dec 4: 2 left. No link.",
+   "link": "",
+   "createdAt": 1796445780000
+  },
+  {
+   "id": 731,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon",
+   "location": "Serra",
+   "status": "gone",
+   "notes": "FriedChicken 8:35 PM Dec 4: still OOS. No link.",
+   "link": "",
+   "createdAt": 1796445300000
+  },
+  {
+   "id": 728,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (product not named)",
+   "location": "Bayfair",
+   "status": "gone",
+   "notes": "zini24 8:30 PM Dec 4: OOS. No link.",
+   "link": "",
+   "createdAt": 1796445000000
+  },
+  {
+   "id": 730,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon",
+   "location": "Serramonte",
+   "status": "gone",
+   "notes": "BoloBao 7:18 PM Dec 4: OOS. No link.",
+   "link": "",
+   "createdAt": 1796440680000
+  },
+  {
+   "id": 725,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon",
+   "location": "Colma",
+   "status": "gone",
+   "notes": "SouljiaKai 7:12 PM Dec 4: OOS. No link.",
+   "link": "",
+   "createdAt": 1796440320000
+  },
+  {
+   "id": 723,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon TCG 30th Celebration Ultra Premium Collection 2-Pack (Round 2) \u2014 Costco.com",
+   "location": "Costco.com",
+   "status": "gone",
+   "notes": "OOS / event ended 7:09-7:17 PM Dec 4 \u2014 multiple reports: OOS, event ended, sold out. No link in OOS posts.",
+   "link": "",
+   "createdAt": 1796440140000
+  },
+  {
+   "id": 720,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon TCG ETB / Booster Bundles \u2014 Costco.com on order",
+   "location": "Costco.com",
+   "status": "upcoming",
+   "notes": "Hinks 7:04 PM Dec 4: even more ETB/booster bundles on order for Costco.com, 100k+ on order. Set not specified. No link in post \u2014 no link in the Discord post.",
+   "link": "",
+   "createdAt": 1796439840000
+  },
+  {
+   "id": 722,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon TCG 30th Celebration Ultra Premium Collection 2-Pack (Round 2) \u2014 Costco.com",
+   "location": "Costco.com",
+   "status": "confirmed",
+   "notes": "Julia 6:54 PM Dec 4: UPCs still live on Costco.com. Running low by 7:01-7:02 PM (#costco).",
+   "link": "https://www.costco.com/.product.4201063569.html",
+   "createdAt": 1796439240000
+  },
   {
    "id": 718,
    "retailer": "Costco",
@@ -7161,6 +7281,26 @@
  ],
  "southBay": [
   {
+   "id": 721,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon TCG Ascended Heroes 2-Pack Mini Tins",
+   "location": "Sunnyvale / Mountain View / El Camino",
+   "status": "spotted",
+   "notes": "In transit: Manny 10:17 PM Dec 4 \u2014 77 in transit Sunnyvale and Mountain View; El Camino 154 in transit per same post (conflicts with pinned table, see separate alert).",
+   "link": "",
+   "createdAt": 1796451420000
+  },
+  {
+   "id": 726,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG (product not named; photo 2 black boxes)",
+   "location": "The Plant, San Jose",
+   "status": "confirmed",
+   "notes": "blinky 8:43 PM Dec 4: 2 left. No link.",
+   "link": "",
+   "createdAt": 1796445780000
+  },
+  {
    "id": 705,
    "retailer": "Target",
    "product": "Pok\u00e9mon (unspecified, OOS report)",
@@ -7289,29 +7429,9 @@
    "notes": "Latest counts: MTV ~60 (room for a couple for Heavy Hitters at 3:22 AM), Natomas 60+, Plant 39, Gilroy ~20 (6 tents). Opens 7 AM. No link.",
    "link": "",
    "createdAt": 1796394120000
-  },
-  {
-   "id": 649,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG Dec 4 drop \u2014 lines forming",
-   "location": "Mountain View / Story Rd San Jose / Sunnyvale / Cottle Rd San Jose",
-   "status": "spotted",
-   "notes": "MTV Target 2 in line 10:23 PM; Story Rd 6 in line 10:49 PM; Sunnyvale 10 in line 11:17 PM; Cottle 0 at 10:10 PM, 9 by 12:04 AM (cross-posted Bay Area server 12:14 AM). Target opens 7 AM Dec 4. No link.",
-   "link": "",
-   "createdAt": 1796372040000
-  },
-  {
-   "id": 645,
-   "retailer": "Best Buy",
-   "product": "Pok\u00e9mon TCG Dec 4 drop \u2014 line ~40 people",
-   "location": "Mountain View",
-   "status": "spotted",
-   "notes": "Counts rose 10 at ~7 PM to ~40 at 11:58 PM, multiple authors/channels. Strict no-ghost-chair manager. Best Buy opens 7 AM Dec 4. No link.",
-   "link": "",
-   "createdAt": 1796371080000
   }
  ],
  "counts": {
-  "total": 715
+  "total": 727
  }
 }
