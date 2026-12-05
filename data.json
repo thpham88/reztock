@@ -1,13 +1,233 @@
 {
- "generatedAt": 1796485429581,
- "lastSweepAt": 1796481660000,
+ "generatedAt": 1796504180098,
+ "lastSweepAt": 1796502900000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. Costco AH Mini Tins are in transit only (pinned table OH 0 / IT 462), Sunnyvale already had ~30 in line at 6:24 AM with stock unconfirmed until the truck unloads, SSF-ECR said no Pokemon today at 6:00 AM, and SSF Airport had ~10 in line with no confirmation. Target lines (Story 15+ product unclear, Salinas ~10 Pokemon / ~15 NeeDoh, Serra 4 with no Pokemon) have no confirmed stock worth the drive.",
+  "text": "Nothing worth lining up for right now. Morning stock is already out: SSF Airport Costco sold out by 8:50 AM, Target NeeDoh at Silver Creek was down to one shelf by 10:11 AM with security, and most South Bay Targets reported OOS. Costco AH tins are still on order (OH 0 / IT 462 in pinned table), no confirmed new drop or wristband/ticket intel in this window.",
   "where": "",
-  "checkAt": 1796481780000
+  "checkAt": 1796503380000
  },
  "alerts": [
+  {
+   "id": 752,
+   "retailer": "Target",
+   "product": "Pokemon TCG Delta Blisters",
+   "location": "South Napa",
+   "status": "confirmed",
+   "notes": "52766 12:35 PM photo: South Napa Target Delta blisters, stocked shelf. No link in post.",
+   "link": "",
+   "createdAt": 1796502900000
+  },
+  {
+   "id": 760,
+   "retailer": "Target",
+   "product": "Pokemon cards",
+   "location": "Westgate / Plant / Tanforan / Stonestown / Landess / Bayfair / Antioch / Whipple / Coleman",
+   "status": "gone",
+   "notes": "OOS cluster 8:22 AM-12:23 PM: Westgate, Plant (twice), Tanforan, Stonestown at opening, Landess, Bayfair, Antioch, Whipple Hayward, Coleman. No links in posts.",
+   "link": "",
+   "createdAt": 1796502180000
+  },
+  {
+   "id": 757,
+   "retailer": "Walmart",
+   "product": "Pokemon TCG Delta Coin Blisters + Delta Sleeves",
+   "location": "Antioch",
+   "status": "confirmed",
+   "notes": "bloo 11:46 AM: Walmart Antioch has chaos and Delta coin blisters and Delta sleeves. No link in post.",
+   "link": "",
+   "createdAt": 1796499960000
+  },
+  {
+   "id": 750,
+   "retailer": "Target",
+   "product": "NeeDoh Glitter & Glow",
+   "location": "Emeryville",
+   "status": "confirmed",
+   "notes": "orz 11:45 AM: Emeryville Target Pokemon OOS, but lots of Glitter & Glow NeeDoh. No link in post.",
+   "link": "",
+   "createdAt": 1796499900000
+  },
+  {
+   "id": 755,
+   "retailer": "Target",
+   "product": "Pokemon TCG Blisters",
+   "location": "McKee, San Jose",
+   "status": "confirmed",
+   "notes": "nyoneko 11:44 AM photo: ~10 coin blisters on pegs at McKee Target. Set name not legible in image. No link in post.",
+   "link": "",
+   "createdAt": 1796499840000
+  },
+  {
+   "id": 758,
+   "retailer": "Barnes & Noble",
+   "product": "Pokemon TCG PO ETB",
+   "location": "Walnut Creek",
+   "status": "confirmed",
+   "notes": "yellowflash 11:29 AM photo: B&N Walnut Creek has PO ETB. Set not legible in image, as written. No link in post.",
+   "link": "",
+   "createdAt": 1796498940000
+  },
+  {
+   "id": 747,
+   "retailer": "Walmart",
+   "product": "NeeDoh",
+   "location": "Supercenter Fairfield",
+   "status": "confirmed",
+   "notes": "thedeepsays 11:19 AM, 2 photos: NeeDoh in stock at Walmart Supercenter Fairfield. No link in post.",
+   "link": "",
+   "createdAt": 1796498340000
+  },
+  {
+   "id": 761,
+   "retailer": "Walmart",
+   "product": "Pokemon TCG Iono's Bellibolt Boxes",
+   "location": "Delta Shores, Sacramento",
+   "status": "confirmed",
+   "notes": "oolawd 11:14 AM photo: Delta Shores Walmart Bellibolt Boxes in stock. No link in post.",
+   "link": "",
+   "createdAt": 1796498040000
+  },
+  {
+   "id": 763,
+   "retailer": "Barnes & Noble",
+   "product": "Pokemon cards",
+   "location": "Hillsdale",
+   "status": "gone",
+   "notes": "Yuto 10:31 AM: OOS Hillsdale Barnes & Noble, photo. No link in post.",
+   "link": "",
+   "createdAt": 1796495460000
+  },
+  {
+   "id": 753,
+   "retailer": "Costco",
+   "product": "Pokemon TCG 30th Anniversary UPC \u2014 online orders shipping / cancellations",
+   "location": "Costco.com",
+   "status": "spotted",
+   "notes": "Multiple 10:18 AM-12:39 PM: 2nd-wave UPC orders shipping. Also many cancellations 9:03 AM onward, oversold + membership/CC billing mismatch, $10 gift card comp in one case. No link in posts \u2014 no link in the Discord post.",
+   "link": "",
+   "createdAt": 1796494680000
+  },
+  {
+   "id": 746,
+   "retailer": "Target",
+   "product": "NeeDoh Glow",
+   "location": "Silver Creek, San Jose",
+   "status": "spotted",
+   "notes": "PSYduck 10:09-10:11 AM: got Glows; only one shelf left at Silver Creek, security preventing looping. Low stock. No link in post.",
+   "link": "",
+   "createdAt": 1796494260000
+  },
+  {
+   "id": 744,
+   "retailer": "Target",
+   "product": "NeeDoh",
+   "location": "San Ramon",
+   "status": "confirmed",
+   "notes": "Julia forwarded 9:56 AM: SR Target no Pokemon but hella NeeDohs, going fast. Clarified San Ramon 11:13 AM. No link in post.",
+   "link": "",
+   "createdAt": 1796493360000
+  },
+  {
+   "id": 762,
+   "retailer": "Walmart",
+   "product": "One Piece preorders \u2014 shipping",
+   "location": "Walmart.com",
+   "status": "spotted",
+   "notes": "TRAINWRECK 9:35 AM: Walmart One Piece preorders finally shipping, Oct 14 order arriving by Fri Dec 11, 3 items, product not named. Others 9:37/11:28 AM still delayed. No link in post \u2014 no link in the Discord post.",
+   "link": "",
+   "createdAt": 1796492100000
+  },
+  {
+   "id": 754,
+   "retailer": "Target",
+   "product": "Pokemon TCG Delta Reign Booster Bundles",
+   "location": "Cupertino",
+   "status": "confirmed",
+   "notes": "Dioscuri 9:33 AM photo: Cupertino Target has Delta Reign booster bundles. No link in post.",
+   "link": "",
+   "createdAt": 1796491980000
+  },
+  {
+   "id": 759,
+   "retailer": "Walmart",
+   "product": "Pokemon TCG Iono's Bellibolt $35 \u2014 listing not confirmed",
+   "location": "Walmart.com",
+   "status": "gone",
+   "notes": "orz 9:21 AM link $35, then 9:22 AM can't ATC, buggy; in-store pickup check 10:16 AM: store said they haven't had any. NOT confirmed stock.",
+   "link": "https://www.walmart.com/ip/20747052660",
+   "createdAt": 1796491260000
+  },
+  {
+   "id": 742,
+   "retailer": "Target",
+   "product": "NeeDoh",
+   "location": "Silver Creek, San Jose",
+   "status": "confirmed",
+   "notes": "pnayctwmn23 9:04 AM photo: NeeDoh in stock now (later arrival, after 6:57 AM no-stock report). No link in post.",
+   "link": "",
+   "createdAt": 1796490240000
+  },
+  {
+   "id": 749,
+   "retailer": "Costco",
+   "product": "Pokemon cards",
+   "location": "SSF Airport",
+   "status": "gone",
+   "notes": "mdizzle415 8:43 AM about to be done; K 8:50 AM SSF Airport is done; Rafureshia 9:14 AM OOS image. Multiple mentions. No link in post.",
+   "link": "",
+   "createdAt": 1796489400000
+  },
+  {
+   "id": 743,
+   "retailer": "Target",
+   "product": "NeeDoh Squeezy",
+   "location": "Pacific Commons, Fremont",
+   "status": "confirmed",
+   "notes": "Iamdavis 8:45 AM photo of NeeDoh Squeezy display in stock. No link in post.",
+   "link": "",
+   "createdAt": 1796489100000
+  },
+  {
+   "id": 748,
+   "retailer": "Target",
+   "product": "NeeDoh Wow Flakes",
+   "location": "Cottle, San Jose",
+   "status": "confirmed",
+   "notes": "pnayctwmn23 8:38 AM at customer service desk: no more swirl but still some wow flakes. Photos. No link in post.",
+   "link": "",
+   "createdAt": 1796488680000
+  },
+  {
+   "id": 751,
+   "retailer": "Costco",
+   "product": "Pokemon TCG Ascended Heroes Mini Tins \u2014 on order",
+   "location": "NorCal Costco locations (pinned table)",
+   "status": "upcoming",
+   "notes": "Rafureshia 8:34 AM: part 2 of last AH tin wave on order since last Wednesday. Pins UNCHANGED: AYoung1K Dec 4 11:53 PM table OH 0 / IT 462 / OO 4,235. No link in post.",
+   "link": "",
+   "createdAt": 1796488440000
+  },
+  {
+   "id": 756,
+   "retailer": "Online",
+   "product": "Pokemon TCG Delta Reign ETB / Booster Bundles / Binder Collection / Darkrai Tin \u2014 Target drawing winners",
+   "location": "Target.com",
+   "status": "confirmed",
+   "notes": "8:13 AM onward many winners: Delta ETB ($59.99 in BAPR screenshot), Delta bundles, Binder Collection, Darkrai tin. Checkout errors reported, binder limit effectively 1. No link in posts \u2014 no link in the Discord post.",
+   "link": "",
+   "createdAt": 1796487180000
+  },
+  {
+   "id": 745,
+   "retailer": "Target",
+   "product": "NeeDoh",
+   "location": "Silver Creek, San Jose",
+   "status": "gone",
+   "notes": "pnayctwmn23 6:57 AM: security said no NeeDohs today. Contradicted later \u2014 stock arrived by 9:04 AM. No link in post.",
+   "link": "",
+   "createdAt": 1796482620000
+  },
   {
    "id": 740,
    "retailer": "Target",
@@ -7381,6 +7601,66 @@
  ],
  "southBay": [
   {
+   "id": 755,
+   "retailer": "Target",
+   "product": "Pokemon TCG Blisters",
+   "location": "McKee, San Jose",
+   "status": "confirmed",
+   "notes": "nyoneko 11:44 AM photo: ~10 coin blisters on pegs at McKee Target. Set name not legible in image. No link in post.",
+   "link": "",
+   "createdAt": 1796499840000
+  },
+  {
+   "id": 746,
+   "retailer": "Target",
+   "product": "NeeDoh Glow",
+   "location": "Silver Creek, San Jose",
+   "status": "spotted",
+   "notes": "PSYduck 10:09-10:11 AM: got Glows; only one shelf left at Silver Creek, security preventing looping. Low stock. No link in post.",
+   "link": "",
+   "createdAt": 1796494260000
+  },
+  {
+   "id": 754,
+   "retailer": "Target",
+   "product": "Pokemon TCG Delta Reign Booster Bundles",
+   "location": "Cupertino",
+   "status": "confirmed",
+   "notes": "Dioscuri 9:33 AM photo: Cupertino Target has Delta Reign booster bundles. No link in post.",
+   "link": "",
+   "createdAt": 1796491980000
+  },
+  {
+   "id": 742,
+   "retailer": "Target",
+   "product": "NeeDoh",
+   "location": "Silver Creek, San Jose",
+   "status": "confirmed",
+   "notes": "pnayctwmn23 9:04 AM photo: NeeDoh in stock now (later arrival, after 6:57 AM no-stock report). No link in post.",
+   "link": "",
+   "createdAt": 1796490240000
+  },
+  {
+   "id": 748,
+   "retailer": "Target",
+   "product": "NeeDoh Wow Flakes",
+   "location": "Cottle, San Jose",
+   "status": "confirmed",
+   "notes": "pnayctwmn23 8:38 AM at customer service desk: no more swirl but still some wow flakes. Photos. No link in post.",
+   "link": "",
+   "createdAt": 1796488680000
+  },
+  {
+   "id": 745,
+   "retailer": "Target",
+   "product": "NeeDoh",
+   "location": "Silver Creek, San Jose",
+   "status": "gone",
+   "notes": "pnayctwmn23 6:57 AM: security said no NeeDohs today. Contradicted later \u2014 stock arrived by 9:04 AM. No link in post.",
+   "link": "",
+   "createdAt": 1796482620000
+  },
+  {
    "id": 739,
    "retailer": "Target",
    "product": "Pokemon cards (product not named) \u2014 line report 15+",
@@ -7469,69 +7749,9 @@
    "notes": "Full NeeDoh Nice Cube display photo at Santa Clara Target ~3 PM, posted 3:16 PM Dec 4. No link.",
    "link": "",
    "createdAt": 1796426160000
-  },
-  {
-   "id": 701,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon (unspecified, OOS report)",
-   "location": "Santa Clara",
-   "status": "gone",
-   "notes": "Santa Clara target oos 2:55 PM Dec 4, reported in both servers. No link.",
-   "link": "",
-   "createdAt": 1796424900000
-  },
-  {
-   "id": 706,
-   "retailer": "Walmart",
-   "product": "Pok\u00e9mon (unspecified, OOS report)",
-   "location": "Mountain View",
-   "status": "gone",
-   "notes": "MTV Walmart OoS 1:44 PM Dec 4. No link.",
-   "link": "",
-   "createdAt": 1796420640000
-  },
-  {
-   "id": 681,
-   "retailer": "Barnes & Noble",
-   "product": "Pok\u00e9mon 30th Poster Collection (11) + tins (18)",
-   "location": "Dublin / Hillsdale / Stevens Creek / Los Gatos / Cupertino / Walnut Creek",
-   "status": "confirmed",
-   "notes": "Dublin ~20 line 9:12 AM, allocation announced. Hillsdale ~7 line 8:16 AM. Stevens Creek in stock 9:15 AM, Los Gatos 10:03 AM, Cupertino 10:04 AM. Walnut Creek cards received 11:09 AM, may go out 3 PM. No link.",
-   "link": "",
-   "createdAt": 1796411340000
-  },
-  {
-   "id": 684,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon 30th Anniversary items",
-   "location": "Sunnyvale / Westgate / The Plant / Santa Clara / Oakridge, San Jose area",
-   "status": "confirmed",
-   "notes": "Sunnyvale in stock 8:53 AM (~30 Pokemon line 6:59 AM), Westgate 8:11 AM, Plant 8:37 AM, Santa Clara 10:49 AM limit 1, Oakridge 9:58 AM. Cupertino OOS 9:21 AM, Morgan Hill OOS 9:39 AM. RWC leftovers ~7:51 AM after 12-13 line at 5:45 AM. No link.",
-   "link": "",
-   "createdAt": 1796410140000
-  },
-  {
-   "id": 674,
-   "retailer": "Target",
-   "product": "NeeDoh Nice Cube",
-   "location": "Cupertino",
-   "status": "confirmed",
-   "notes": "Dozens on shelf 10:35 AM PST Dec 4, photo. Wow Flake down to last one ~11:07 AM. No link.",
-   "link": "",
-   "createdAt": 1796409300000
-  },
-  {
-   "id": 672,
-   "retailer": "Target",
-   "product": "NeeDoh Squeezy display",
-   "location": "Santa Clara",
-   "status": "confirmed",
-   "notes": "Multiple variants in stock 8:41 AM PST Dec 4, photo. No link.",
-   "link": "",
-   "createdAt": 1796402460000
   }
  ],
  "counts": {
-  "total": 737
+  "total": 759
  }
 }
