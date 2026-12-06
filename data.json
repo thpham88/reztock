@@ -1,13 +1,93 @@
 {
- "generatedAt": 1796504180098,
- "lastSweepAt": 1796502900000,
+ "generatedAt": 1796525610533,
+ "lastSweepAt": 1796524920000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. Morning stock is already out: SSF Airport Costco sold out by 8:50 AM, Target NeeDoh at Silver Creek was down to one shelf by 10:11 AM with security, and most South Bay Targets reported OOS. Costco AH tins are still on order (OH 0 / IT 462 in pinned table), no confirmed new drop or wristband/ticket intel in this window.",
+  "text": "Nothing worth lining up for right now. No line counts, chairs, people waiting, or wristband/ticket reports in this window in either server. Costco.com 30th UPC had two online rounds (~noon and ~4:40 PM) with shipping confirmations by 6 PM, but no post said stock was still live after round 2, and Wave 2 cancellations were also reported. CA Costco in-store UPC arrivals (~200/store) are second-hand and name no store. SF Bandai OP-18 sold out by ~4:55 PM and Target Silver Creek reported no Pokemon / no OP. Signals are thin \u2014 not worth the drive.",
   "where": "",
-  "checkAt": 1796503380000
+  "checkAt": 1796524980000
  },
  "alerts": [
+  {
+   "id": 765,
+   "retailer": "Costco",
+   "product": "Pokemon TCG 30th Celebration UPC Bundle \u2014 online order cancellations",
+   "location": "Costco.com",
+   "status": "spotted",
+   "notes": "Renomus 6:42 PM: brother's Wave 2 UPC order cancelled (~7 AM Dec 5). SAP 1:50 PM shared X/PokeTCGAlerts update: reps citing mismatched membership info for cancellation wave. Item 2007501, $287.99. Cancellations only, not new stock.",
+   "link": "",
+   "createdAt": 1796524920000
+  },
+  {
+   "id": 764,
+   "retailer": "Costco",
+   "product": "Pokemon TCG 30th Celebration UPC \u2014 $287.99 online restock (2 rounds)",
+   "location": "Costco.com",
+   "status": "confirmed",
+   "notes": "Two online rounds Dec 5: ~noon and ~4:40 PM. Item 2007501, limit 1 per membership / 7 days. Shipping confirmations 6:00-6:26 PM (postal007, Renomus, Cakez). No post said stock still live after round 2. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1796523480000
+  },
+  {
+   "id": 771,
+   "retailer": "Online",
+   "product": "One Piece OP-18 \u2014 P-Bandai lottery (ends tonight 8:59 PM PT)",
+   "location": "P-Bandai (online)",
+   "status": "upcoming",
+   "notes": "Linda 6:15 PM: P-Bandai OP18 lottery, ships April 2027, entries end tonight Dec 5 at 8:59 PM PST. Price not stated in post, MSRP check not possible. Link copied exactly from Discord post.",
+   "link": "https://p-bandai.com/us/item/N9065182001",
+   "createdAt": 1796523300000
+  },
+  {
+   "id": 769,
+   "retailer": "Target",
+   "product": "One Piece \u2014 sold out",
+   "location": "Silver Creek, San Jose",
+   "status": "gone",
+   "notes": "DrummerTurtwig 5:39 PM in Silver Creek Target OOS thread: 'no Pokemon, no OP' \u2014 One Piece sold out at this counted Target. No link in post.",
+   "link": "",
+   "createdAt": 1796521140000
+  },
+  {
+   "id": 768,
+   "retailer": "Target",
+   "product": "Pokemon cards \u2014 sold out",
+   "location": "Silver Creek, San Jose",
+   "status": "gone",
+   "notes": "DrummerTurtwig 5:39 PM in Silver Creek Target OOS thread: 'no Pokemon, no OP'. No link in post.",
+   "link": "",
+   "createdAt": 1796521140000
+  },
+  {
+   "id": 770,
+   "retailer": "Online",
+   "product": "One Piece OP-18 packs \u2014 SF Bandai (in stock afternoon, sold out by ~4:55 PM)",
+   "location": "SF Bandai, San Francisco",
+   "status": "gone",
+   "notes": "Thread updates 1:15-5:00 PM: 'still plenty' 1:15 PM, tons of boxes 1:48 PM, running low ~3 boxes 3:04/4:02 PM, OOS sign ~4:55 PM. EB3 packs for heroine tournament players 3:38 PM. No price stated, so MSRP check not possible. Non-counted retailer, filed per prior SF Bandai pattern.",
+   "link": "",
+   "createdAt": 1796518500000
+  },
+  {
+   "id": 767,
+   "retailer": "Target",
+   "product": "Pokemon trading cards \u2014 shelves largely empty (photo)",
+   "location": "Oakridge, San Jose",
+   "status": "gone",
+   "notes": "dillhaus 1:22 PM photo: trading-card shelves mostly empty/sparse at Oakridge Target. No explicit OOS wording; photo only. No link in post.",
+   "link": "",
+   "createdAt": 1796505720000
+  },
+  {
+   "id": 766,
+   "retailer": "Costco",
+   "product": "Pokemon TCG 30th Celebration UPC \u2014 in transit / arriving in-store (CA, unconfirmed)",
+   "location": "California (store not named)",
+   "status": "spotted",
+   "notes": "Musics 1:18-1:45 PM: CA Costco in-store getting hundreds of UPCs, ~200 per store claimed (second-hand Instagram screenshot, unverified, no store named). Hotcheetos 2:05 PM '154 pack of 2 here'. Lead only, not confirmed named-store stock. No link in post.",
+   "link": "",
+   "createdAt": 1796505480000
+  },
   {
    "id": 752,
    "retailer": "Target",
@@ -7601,6 +7681,36 @@
  ],
  "southBay": [
   {
+   "id": 769,
+   "retailer": "Target",
+   "product": "One Piece \u2014 sold out",
+   "location": "Silver Creek, San Jose",
+   "status": "gone",
+   "notes": "DrummerTurtwig 5:39 PM in Silver Creek Target OOS thread: 'no Pokemon, no OP' \u2014 One Piece sold out at this counted Target. No link in post.",
+   "link": "",
+   "createdAt": 1796521140000
+  },
+  {
+   "id": 768,
+   "retailer": "Target",
+   "product": "Pokemon cards \u2014 sold out",
+   "location": "Silver Creek, San Jose",
+   "status": "gone",
+   "notes": "DrummerTurtwig 5:39 PM in Silver Creek Target OOS thread: 'no Pokemon, no OP'. No link in post.",
+   "link": "",
+   "createdAt": 1796521140000
+  },
+  {
+   "id": 767,
+   "retailer": "Target",
+   "product": "Pokemon trading cards \u2014 shelves largely empty (photo)",
+   "location": "Oakridge, San Jose",
+   "status": "gone",
+   "notes": "dillhaus 1:22 PM photo: trading-card shelves mostly empty/sparse at Oakridge Target. No explicit OOS wording; photo only. No link in post.",
+   "link": "",
+   "createdAt": 1796505720000
+  },
+  {
    "id": 755,
    "retailer": "Target",
    "product": "Pokemon TCG Blisters",
@@ -7719,39 +7829,9 @@
    "notes": "Holger target oos 6:14 PM Dec 4, photo of empty shelves. No link.",
    "link": "",
    "createdAt": 1796436840000
-  },
-  {
-   "id": 702,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon (unspecified, OOS report)",
-   "location": "Santa Clara",
-   "status": "gone",
-   "notes": "Second report: Santa Clara target OOS 5:19 PM Dec 4. No link.",
-   "link": "",
-   "createdAt": 1796433540000
-  },
-  {
-   "id": 703,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon (unspecified, OOS report)",
-   "location": "The Plant, San Jose",
-   "status": "gone",
-   "notes": "The Plant Target OOS 3:37 PM Dec 4. No link.",
-   "link": "",
-   "createdAt": 1796427420000
-  },
-  {
-   "id": 714,
-   "retailer": "Target",
-   "product": "NeeDoh Nice Cube",
-   "location": "Santa Clara",
-   "status": "confirmed",
-   "notes": "Full NeeDoh Nice Cube display photo at Santa Clara Target ~3 PM, posted 3:16 PM Dec 4. No link.",
-   "link": "",
-   "createdAt": 1796426160000
   }
  ],
  "counts": {
-  "total": 759
+  "total": 767
  }
 }
