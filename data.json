@@ -1,13 +1,83 @@
 {
- "generatedAt": 1796547457386,
- "lastSweepAt": 1796545620000,
+ "generatedAt": 1796568754522,
+ "lastSweepAt": 1796568180000,
  "verdict": {
   "lineUp": true,
-  "text": "LINE UP Sun Dec 6 for Costco AH tins only \u2014 El Camino expected 154 (Leonard Shelby 9:52 PM, single source, did not drop Dec 5), Santa Clara now in transit (Manny 9:09 PM, qty disputed 77 vs 154), Sunnyvale back-to-back drops reported. Multiple people planning to camp; Dec 5 morning Sunnyvale was full by 8 AM and Mountain View by 8:30 AM, and posters say 8:30 is too late \u2014 go early. No store-confirmed drop time, quantities unconfirmed, so signals are promising but not guaranteed.",
-  "where": "Costco El Camino Real, Santa Clara, and Sunnyvale \u2014 Pok\u00e9mon Ascended Heroes 2-Pack Tins, Sun Dec 6",
-  "checkAt": 1796546580000
+  "text": "LINE UP at El Camino Real Costco only for Ascended Heroes Tins \u2014 confirmed drop, 154 units expected, line was 25-30 at 6:25 AM and ~44-50 by 6:28-6:37 AM, so spots likely remain. Santa Clara Costco list is already 79 by 6:43 AM (81 at 6:48 AM) and posters say near capacity, with no lining up until 8 AM \u2014 likely too late there. Sunnyvale line reported but secondhand word is it had no stock; Redwood City will NOT have cards today. Small Target lines (Westlake 3, Pacific Commons 6) have no named/confirmed product.",
+  "where": "Costco El Camino Real, Santa Clara \u2014 Pok\u00e9mon Ascended Heroes 2-Pack Tins, Sun Dec 6",
+  "checkAt": 1796568180000
  },
  "alerts": [
+  {
+   "id": 780,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon Ascended Heroes 2-Pack Tins \u2014 Sun Dec 6 drop, list forming",
+   "location": "Santa Clara",
+   "status": "confirmed",
+   "notes": "List grew 40 (6:17 AM, secondhand) to 58 (6:31 AM), 72, then 79 by 6:43 AM; 81 at 6:48 AM post-window. No lining up until 8 AM \u2014 people on a list, waiting in cars/parking lot. Posters said near capacity. Manny 6:34 AM: Santa Clara had 154 on order (tracker dispute: blinky said tracker 77). Sunnyvale reportedly had no stock, people rushed to Santa Clara.",
+   "link": "",
+   "createdAt": 1796568180000
+  },
+  {
+   "id": 784,
+   "retailer": "Target",
+   "product": "Target line forming \u2014 product not named (staff mentioned 'HH', unconfirmed)",
+   "location": "Westlake",
+   "status": "spotted",
+   "notes": "labrat6512 6:28 AM: 3 people at Westlake Target. 6:40 AM: staff said they have 'HH' at the back but nothing guaranteed \u2014 product not expanded in post, unconfirmed. Opens 8 AM, no holiday hours (6:44 AM).",
+   "link": "",
+   "createdAt": 1796568000000
+  },
+  {
+   "id": 782,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon Ascended Heroes 2-Pack Tins \u2014 line, reported no stock",
+   "location": "Sunnyvale",
+   "status": "spotted",
+   "notes": "Manny 6:30 AM: line at Sunnyvale too (no count). Pokeguz 6:40 AM: Sunnyvale didn't have stock, people rushed to Santa Clara and filled its list. Secondhand no-stock report, not store-confirmed.",
+   "link": "",
+   "createdAt": 1796568000000
+  },
+  {
+   "id": 781,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon Ascended Heroes 2-Pack Tins \u2014 confirmed Sun Dec 6 drop",
+   "location": "El Camino Real, Santa Clara",
+   "status": "confirmed",
+   "notes": "Elco/ECR CONFIRMED: thanos snap 6:25 AM 25-30 in line, Renomus 6:28 AM ~50 and 6:37 AM ~44 in line (counts differ, same store), Lopmon 6:42 AM 154 units expected. Julia 6:40 AM confirmed. No link in posts.",
+   "link": "",
+   "createdAt": 1796568000000
+  },
+  {
+   "id": 786,
+   "retailer": "Walmart",
+   "product": "Walmart Collectibles \u2014 Limited Time Drawing (online)",
+   "location": "Online",
+   "status": "spotted",
+   "notes": "StickyBot 6:36 AM stickied: Walmart > Departments > Collectibles > Limited Time Drawing. Product assortment not named in post. Link copied exactly from Discord post.",
+   "link": "https://www.walmart.com/shop/collectibles/draw",
+   "createdAt": 1796567760000
+  },
+  {
+   "id": 783,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon cards \u2014 will NOT have cards today (Dec 6)",
+   "location": "Redwood City",
+   "status": "gone",
+   "notes": "Pokemommy 6:30 AM: called RWC Costco, they said they will NOT have cards today. No link in post.",
+   "link": "",
+   "createdAt": 1796567400000
+  },
+  {
+   "id": 785,
+   "retailer": "Target",
+   "product": "Target line forming \u2014 product not named",
+   "location": "Pacific Commons, Fremont",
+   "status": "spotted",
+   "notes": "jlodream 6:12 AM: 6 people at Pacific Commons Target. Product not named in post or thread. No link in post.",
+   "link": "",
+   "createdAt": 1796566320000
+  },
   {
    "id": 779,
    "retailer": "Online",
@@ -7761,6 +7831,36 @@
  ],
  "southBay": [
   {
+   "id": 780,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon Ascended Heroes 2-Pack Tins \u2014 Sun Dec 6 drop, list forming",
+   "location": "Santa Clara",
+   "status": "confirmed",
+   "notes": "List grew 40 (6:17 AM, secondhand) to 58 (6:31 AM), 72, then 79 by 6:43 AM; 81 at 6:48 AM post-window. No lining up until 8 AM \u2014 people on a list, waiting in cars/parking lot. Posters said near capacity. Manny 6:34 AM: Santa Clara had 154 on order (tracker dispute: blinky said tracker 77). Sunnyvale reportedly had no stock, people rushed to Santa Clara.",
+   "link": "",
+   "createdAt": 1796568180000
+  },
+  {
+   "id": 782,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon Ascended Heroes 2-Pack Tins \u2014 line, reported no stock",
+   "location": "Sunnyvale",
+   "status": "spotted",
+   "notes": "Manny 6:30 AM: line at Sunnyvale too (no count). Pokeguz 6:40 AM: Sunnyvale didn't have stock, people rushed to Santa Clara and filled its list. Secondhand no-stock report, not store-confirmed.",
+   "link": "",
+   "createdAt": 1796568000000
+  },
+  {
+   "id": 781,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon Ascended Heroes 2-Pack Tins \u2014 confirmed Sun Dec 6 drop",
+   "location": "El Camino Real, Santa Clara",
+   "status": "confirmed",
+   "notes": "Elco/ECR CONFIRMED: thanos snap 6:25 AM 25-30 in line, Renomus 6:28 AM ~50 and 6:37 AM ~44 in line (counts differ, same store), Lopmon 6:42 AM 154 units expected. Julia 6:40 AM confirmed. No link in posts.",
+   "link": "",
+   "createdAt": 1796568000000
+  },
+  {
    "id": 772,
    "retailer": "Costco",
    "product": "Pok\u00e9mon Ascended Heroes 2-Pack Tins \u2014 expected Sun Dec 6 drop",
@@ -7879,39 +7979,9 @@
    "notes": "pnayctwmn23 8:38 AM at customer service desk: no more swirl but still some wow flakes. Photos. No link in post.",
    "link": "",
    "createdAt": 1796488680000
-  },
-  {
-   "id": 745,
-   "retailer": "Target",
-   "product": "NeeDoh",
-   "location": "Silver Creek, San Jose",
-   "status": "gone",
-   "notes": "pnayctwmn23 6:57 AM: security said no NeeDohs today. Contradicted later \u2014 stock arrived by 9:04 AM. No link in post.",
-   "link": "",
-   "createdAt": 1796482620000
-  },
-  {
-   "id": 739,
-   "retailer": "Target",
-   "product": "Pokemon cards (product not named) \u2014 line report 15+",
-   "location": "Story Road, San Jose",
-   "status": "spotted",
-   "notes": "Marry009 6:35 AM: '15+ at Story Target'. Product/ reason unclear; poster later said just driving by, not sure. Speculation about NeeDoh/OP18 not confirmed \u2014 filed as line report only. No link in post.",
-   "link": "",
-   "createdAt": 1796481300000
-  },
-  {
-   "id": 735,
-   "retailer": "Costco",
-   "product": "Pokemon cards \u2014 line forming, stock unconfirmed",
-   "location": "Sunnyvale",
-   "status": "spotted",
-   "notes": "jlodream 6:24-6:27 AM: line at Sunnyvale around 30 people. Leonard 6:29 AM: not confirmed yet until truck unloaded. No link in post.",
-   "link": "",
-   "createdAt": 1796480640000
   }
  ],
  "counts": {
-  "total": 775
+  "total": 782
  }
 }
