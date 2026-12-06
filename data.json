@@ -1,13 +1,93 @@
 {
- "generatedAt": 1796525610533,
- "lastSweepAt": 1796524920000,
+ "generatedAt": 1796547457386,
+ "lastSweepAt": 1796545620000,
  "verdict": {
-  "lineUp": false,
-  "text": "Nothing worth lining up for right now. No line counts, chairs, people waiting, or wristband/ticket reports in this window in either server. Costco.com 30th UPC had two online rounds (~noon and ~4:40 PM) with shipping confirmations by 6 PM, but no post said stock was still live after round 2, and Wave 2 cancellations were also reported. CA Costco in-store UPC arrivals (~200/store) are second-hand and name no store. SF Bandai OP-18 sold out by ~4:55 PM and Target Silver Creek reported no Pokemon / no OP. Signals are thin \u2014 not worth the drive.",
-  "where": "",
-  "checkAt": 1796524980000
+  "lineUp": true,
+  "text": "LINE UP Sun Dec 6 for Costco AH tins only \u2014 El Camino expected 154 (Leonard Shelby 9:52 PM, single source, did not drop Dec 5), Santa Clara now in transit (Manny 9:09 PM, qty disputed 77 vs 154), Sunnyvale back-to-back drops reported. Multiple people planning to camp; Dec 5 morning Sunnyvale was full by 8 AM and Mountain View by 8:30 AM, and posters say 8:30 is too late \u2014 go early. No store-confirmed drop time, quantities unconfirmed, so signals are promising but not guaranteed.",
+  "where": "Costco El Camino Real, Santa Clara, and Sunnyvale \u2014 Pok\u00e9mon Ascended Heroes 2-Pack Tins, Sun Dec 6",
+  "checkAt": 1796546580000
  },
  "alerts": [
+  {
+   "id": 779,
+   "retailer": "Online",
+   "product": "Costco.com Pok\u00e9mon 30th UPC \u2014 cancelled orders update",
+   "location": "Costco.com",
+   "status": "spotted",
+   "notes": "StickyBot 12:27 AM Dec 6: cancelled Costco UPC orders will be overridden / manually re-created; do not reply to email unless you do not want it. Many cancellations reported in window; no link in the Discord post.",
+   "link": "",
+   "createdAt": 1796545620000
+  },
+  {
+   "id": 778,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign $59.99 \u2014 Target app high-demand cart delay",
+   "location": "Online / Clackamas (not sold in stores per app screenshot)",
+   "status": "spotted",
+   "notes": "Elite_Z 12:10 AM Dec 6: Target app high-demand item in cart delay for Delta Reign $59.99. Not confirmed live stock; no link in the Discord post.",
+   "link": "",
+   "createdAt": 1796544600000
+  },
+  {
+   "id": 774,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon TCG 30th Celebration Mew & Mewtwo Figure Collection Bundle",
+   "location": "In-store, warehouses",
+   "status": "upcoming",
+   "notes": "Manny pin 10:41 PM: depots as early Dec 10, select warehouses as early Dec 11. $48.99, SKU 2007498, combined MSRP $59.98, limit not yet confirmed.",
+   "link": "",
+   "createdAt": 1796539260000
+  },
+  {
+   "id": 772,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon Ascended Heroes 2-Pack Tins \u2014 expected Sun Dec 6 drop",
+   "location": "El Camino Real, Santa Clara",
+   "status": "upcoming",
+   "notes": "Leonard Shelby 9:52 PM: El Camino should drop 154 tomorrow (Dec 6); did not drop Dec 5 morning. Single source, unconfirmed by store.",
+   "link": "",
+   "createdAt": 1796536320000
+  },
+  {
+   "id": 775,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon Ascended Heroes 2-Pack Tins \u2014 inventory table refreshed Dec 5 8:58 PM",
+   "location": "South Bay / NorCal",
+   "status": "spotted",
+   "notes": "AYoung1K pin: OH 0, IT 462, OO 4,235, 56 warehouses. South Bay IT 154. Sunnyvale back-to-back drops reported; check Sunnyvale in morning.",
+   "link": "",
+   "createdAt": 1796534940000
+  },
+  {
+   "id": 773,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon Ascended Heroes 2-Pack Tins",
+   "location": "Santa Clara",
+   "status": "confirmed",
+   "notes": "Manny 9:09 PM: Santa Clara AH tins now in transit. Qty disputed 77 vs 154 (Manny 9:37 PM).",
+   "link": "",
+   "createdAt": 1796533740000
+  },
+  {
+   "id": 777,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon \u2014 out of stock",
+   "location": "Cupertino",
+   "status": "gone",
+   "notes": "minikai30 7:52 PM: B+N Cupertino OOS for Pokemon; Naruto and one Star Trek Collector booster present (not counted).",
+   "link": "",
+   "createdAt": 1796529120000
+  },
+  {
+   "id": 776,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon \u2014 out of stock reports",
+   "location": "Sunnyvale / Cupertino / Pinole / Metreon (SF)",
+   "status": "gone",
+   "notes": "Sunnyvale OOS 7:16 PM, Cupertino OOS 7:57 PM, Metreon OOS 7:07 PM, Pinole OOS 9:19 PM Dec 5.",
+   "link": "",
+   "createdAt": 1796527140000
+  },
   {
    "id": 765,
    "retailer": "Costco",
@@ -7681,6 +7761,46 @@
  ],
  "southBay": [
   {
+   "id": 772,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon Ascended Heroes 2-Pack Tins \u2014 expected Sun Dec 6 drop",
+   "location": "El Camino Real, Santa Clara",
+   "status": "upcoming",
+   "notes": "Leonard Shelby 9:52 PM: El Camino should drop 154 tomorrow (Dec 6); did not drop Dec 5 morning. Single source, unconfirmed by store.",
+   "link": "",
+   "createdAt": 1796536320000
+  },
+  {
+   "id": 773,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon Ascended Heroes 2-Pack Tins",
+   "location": "Santa Clara",
+   "status": "confirmed",
+   "notes": "Manny 9:09 PM: Santa Clara AH tins now in transit. Qty disputed 77 vs 154 (Manny 9:37 PM).",
+   "link": "",
+   "createdAt": 1796533740000
+  },
+  {
+   "id": 777,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon \u2014 out of stock",
+   "location": "Cupertino",
+   "status": "gone",
+   "notes": "minikai30 7:52 PM: B+N Cupertino OOS for Pokemon; Naruto and one Star Trek Collector booster present (not counted).",
+   "link": "",
+   "createdAt": 1796529120000
+  },
+  {
+   "id": 776,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon \u2014 out of stock reports",
+   "location": "Sunnyvale / Cupertino / Pinole / Metreon (SF)",
+   "status": "gone",
+   "notes": "Sunnyvale OOS 7:16 PM, Cupertino OOS 7:57 PM, Metreon OOS 7:07 PM, Pinole OOS 9:19 PM Dec 5.",
+   "link": "",
+   "createdAt": 1796527140000
+  },
+  {
    "id": 769,
    "retailer": "Target",
    "product": "One Piece \u2014 sold out",
@@ -7789,49 +7909,9 @@
    "notes": "jlodream 6:24-6:27 AM: line at Sunnyvale around 30 people. Leonard 6:29 AM: not confirmed yet until truck unloaded. No link in post.",
    "link": "",
    "createdAt": 1796480640000
-  },
-  {
-   "id": 734,
-   "retailer": "Target",
-   "product": "Pokemon cards (product not named) \u2014 count report",
-   "location": "Cupertino",
-   "status": "spotted",
-   "notes": "CheNsTa 6:10 AM: '2 at Cupertino target'; thread 6:35 AM: 'Nvm all bailed'. Product not named. No link in post.",
-   "link": "",
-   "createdAt": 1796479800000
-  },
-  {
-   "id": 721,
-   "retailer": "Costco",
-   "product": "Pok\u00e9mon TCG Ascended Heroes 2-Pack Mini Tins",
-   "location": "Sunnyvale / Mountain View / El Camino",
-   "status": "spotted",
-   "notes": "In transit: Manny 10:17 PM Dec 4 \u2014 77 in transit Sunnyvale and Mountain View; El Camino 154 in transit per same post (conflicts with pinned table, see separate alert).",
-   "link": "",
-   "createdAt": 1796451420000
-  },
-  {
-   "id": 726,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG (product not named; photo 2 black boxes)",
-   "location": "The Plant, San Jose",
-   "status": "confirmed",
-   "notes": "blinky 8:43 PM Dec 4: 2 left. No link.",
-   "link": "",
-   "createdAt": 1796445780000
-  },
-  {
-   "id": 705,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon (unspecified, OOS report)",
-   "location": "Holger Way, San Jose",
-   "status": "gone",
-   "notes": "Holger target oos 6:14 PM Dec 4, photo of empty shelves. No link.",
-   "link": "",
-   "createdAt": 1796436840000
   }
  ],
  "counts": {
-  "total": 767
+  "total": 775
  }
 }
