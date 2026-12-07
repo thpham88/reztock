@@ -1,13 +1,23 @@
 {
- "generatedAt": 1796634060854,
- "lastSweepAt": 1796631840000,
+ "generatedAt": 1796655846088,
+ "lastSweepAt": 1796654340000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. The only line intel in this 6:43 PM-12:43 AM window is a name LIST (not a physical line) forming at Santa Clara Costco for Ascended Heroes tins (3 posts, 10:16-10:19 PM) and talk of an unofficial list at Sunnyvale Costco Monday morning \u2014 but the pinned NorCal table (updated 6:30 PM, pinned 10:58 PM) shows AH tins On Hand 0 / In Transit 0 / On Order 4,235, so there is no confirmed stock to line up for, and no drop date. Costco UPC is delayed everywhere (ETAs pushed toward January); wave 2 online orders are just shipping (ETAs Dec 7-8). Every Target checked tonight reported OOS (McKee, Sunnyvale, Westgate, A Street, Shattuck, Fallon, Bishop Ranch, Stonestown). No wristband/ticket intel. Next dated chances stay Wed Dec 9 Walmart online drawing and Thu Dec 11 Target replenishment \u2014 not tonight.",
+  "text": "Nothing worth lining up for right now. Only signal in window: RWC Target, 4 people on line at 6:39 AM Dec 7, but no product named and no confirmed stock, wristband, or ticket intel \u2014 single thin mention, not worth the drive. No other lines, drops, or confirmed stock at counted retailers in window; Costco AH tins pin unchanged (OH 0 / IT 0 / OO 4,235).",
   "where": "",
-  "checkAt": 1796632980000
+  "checkAt": 1796654580000
  },
  "alerts": [
+  {
+   "id": 827,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 product not specified in post",
+   "location": "Redwood City",
+   "status": "spotted",
+   "notes": "Line forming: 4 ppl on line at RWC Target, 6:39 AM Dec 7 (Franco). No product named, no link, no wristband/ticket intel in post.",
+   "link": "",
+   "createdAt": 1796654340000
+  },
   {
    "id": 825,
    "retailer": "Costco",
@@ -8382,6 +8392,6 @@
   }
  ],
  "counts": {
-  "total": 822
+  "total": 823
  }
 }
