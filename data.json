@@ -1,13 +1,183 @@
 {
- "generatedAt": 1796590536647,
- "lastSweepAt": 1796589180000,
+ "generatedAt": 1796612322656,
+ "lastSweepAt": 1796609760000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. This morning's Costco Ascended Heroes drops are cooked \u2014 El Camino Real hit ~70+ in line for 154 units and Santa Clara's list was near capacity, both already sold through the morning. Bridgepoint Target Delta Reign was stocked at open (26 in line at 6:59 AM). Every other South Bay / East Bay / Peninsula Target checked is OOS. Next dated chance is Thu Dec 11: Target in-store Delta Reign/30th replenishment (7 AM holiday opening) and possible Costco Figure Bundle warehouse arrivals Dec 11 \u2014 not today.",
+  "text": "Nothing worth lining up for right now. No line counts, chairs, or wristband/ticket reports at counted retailers in this 12:43-6:43 PM window \u2014 the only line intel was SF Bandai PRB02 'no line' (not a counted store). This morning's Costco Ascended Heroes drops are cooked, Bridgepoint Target Delta Reign (~5 blisters at 1:05 PM) was OOS by 2:58 PM, and most South Bay/East Bay/Peninsula Targets plus Hesperian/Almaden Walmart and Emeryville B&N reported OOS. Costco intel says UPC ETAs are pushed to January. Next dated chances are Wed Dec 9 Walmart online drawing and Thu Dec 11 Target replenishment / possible Costco Figure Bundle arrivals \u2014 not tonight.",
   "where": "",
-  "checkAt": 1796589780000
+  "checkAt": 1796611380000
  },
  "alerts": [
+  {
+   "id": 814,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon \u2014 out of stock reports (East Bay)",
+   "location": "A Street / Whipple / Alameda / Albany / Bayfair",
+   "status": "gone",
+   "notes": "In window: A Street 1:13 PM, Whipple 3:30 PM, Alameda still OOS 4:21 PM, Albany 6:16 PM, Bayfair 2:10 PM (Bay Area server only).",
+   "link": "",
+   "createdAt": 1796609760000
+  },
+  {
+   "id": 813,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon Center bundles \u2014 NOT live yet, expected next week",
+   "location": "PokemonCenter.com",
+   "status": "upcoming",
+   "notes": "Julia 5:40 PM: Eyes on Pokemon Center next week for bundles, NOT live yet, do not click until drop announced. 12 bundles listed BUNDLE1232-1250, $87.97-$811.63. Link is BUNDLE1232 ($187.37). No link shortage \u2014 links were in post but product not live, filed as upcoming only.",
+   "link": "https://www.pokemoncenter.com/en-us/product/BUNDLE1232",
+   "createdAt": 1796607600000
+  },
+  {
+   "id": 817,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon 30th Celebration Figure Collection 2-Pack $48.99 \u2014 pinned price sign (Utah, not Bay Area)",
+   "location": "Utah (pinned in #costco)",
+   "status": "spotted",
+   "notes": "Manny 5:23 PM photos pinned 6:03 PM, AYoung1K 6:01 PM photo pinned 6:02 PM \u2014 both confirmed Utah, not Bay Area. SKU 2007498, 1 unit limit, 10 packs, 2 promos, 2 figures, $48.99. New Costco pins Dec 6 also: Manny 9:44 AM UPC $139.99 / Figure Bundle depot arrivals Dec 10-11 not confirmed drops; Manny 10:21 AM possible in-store sales ending, online-only future.",
+   "link": "",
+   "createdAt": 1796606580000
+  },
+  {
+   "id": 815,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon 30th Celebration UPC (2nd wave) \u2014 shipment email confirmed",
+   "location": "Costco.com / Online",
+   "status": "spotted",
+   "notes": "pnayctwmn23 5:06 PM: finally got shipment email confirmation from Costco for the UPC (2nd wave). itzPete 5:09 PM: Costco shipped.",
+   "link": "",
+   "createdAt": 1796605560000
+  },
+  {
+   "id": 808,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon Ascended Heroes Mini Tins \u2014 30-40 packs left this morning, last of stock",
+   "location": "Automation Pkwy, San Jose",
+   "status": "spotted",
+   "notes": "huapayoff 5:03 PM: went to Automation Pkwy this morning, guy said what he had out was last of what they had, about 30-40 packs left.",
+   "link": "",
+   "createdAt": 1796605380000
+  },
+  {
+   "id": 811,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon \u2014 out of stock reports (South Bay / Peninsula)",
+   "location": "Westgate / Cottle / Cupertino / Plant / RWC / Colma / Metreon",
+   "status": "gone",
+   "notes": "In window: Westgate 2:29 PM, Cottle 3:24 PM, Cupertino 4:12 PM, Plant 4:40 PM, RWC 2:05 PM, Colma 3:43 PM, Metreon 4:41 PM \u2014 all OOS.",
+   "link": "",
+   "createdAt": 1796604060000
+  },
+  {
+   "id": 812,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon 30th UPC \u2014 ETAs pushed to January, system lockdown intel",
+   "location": "Nationwide / warehouses",
+   "status": "upcoming",
+   "notes": "KingsOrder 4:33 PM collectify post: Costco limiting employee SKU scans, TX locations told to send back UPC inventory received Dec 5, ETAs pushed back about a month to January.",
+   "link": "",
+   "createdAt": 1796603580000
+  },
+  {
+   "id": 816,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon \u2014 out of stock",
+   "location": "Hesperian / Almaden / Osgood",
+   "status": "gone",
+   "notes": "Hesperian 1:13 PM OOS, Almaden 4:06 PM OOS, Osgood 2:24 PM Pokemon OOS (NeeDoh dumplings present there).",
+   "link": "",
+   "createdAt": 1796601960000
+  },
+  {
+   "id": 801,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign sleeves \u2014 whole case",
+   "location": "Berkeley University",
+   "status": "confirmed",
+   "notes": "Aznsrawesume 3:37 PM: Target Berkeley University has whole case of DLR sleeves. Cross-posted in both servers.",
+   "link": "",
+   "createdAt": 1796600220000
+  },
+  {
+   "id": 810,
+   "retailer": "Barnes & Noble",
+   "product": "One Piece / Pok\u00e9mon \u2014 out of stock",
+   "location": "Emeryville",
+   "status": "gone",
+   "notes": "DrunkenSocks 2:50 PM: Barnes and Noble Emeryville OOS Pokemon and OP.",
+   "link": "",
+   "createdAt": 1796597400000
+  },
+  {
+   "id": 806,
+   "retailer": "Target",
+   "product": "NeeDoh Glow \u2014 4 left (top shelf)",
+   "location": "Bayfair",
+   "status": "confirmed",
+   "notes": "Eian 2:45 PM: Bayfair Target 4 glow Needohs left (top shelf).",
+   "link": "",
+   "createdAt": 1796597100000
+  },
+  {
+   "id": 809,
+   "retailer": "Walmart",
+   "product": "NeeDoh Squishy Dumplings \u2014 in stock, Pok\u00e9mon OOS",
+   "location": "Osgood, Fremont",
+   "status": "confirmed",
+   "notes": "Lendurzz 2:24 PM: Only squishy dumplings and Yu-Gi-Oh cards at Osgood Walmart.",
+   "link": "",
+   "createdAt": 1796595840000
+  },
+  {
+   "id": 807,
+   "retailer": "Online",
+   "product": "NeeDoh Minecraft Jelly Cube \u2014 $5 online",
+   "location": "Walmart.com",
+   "status": "confirmed",
+   "notes": "LinkReaper 2:16 PM #needoh posted Walmart listing; orz 2:18 PM: you can just order it online from Walmart for $5 too. Confirmed online.",
+   "link": "https://www.walmart.com/ip/17008574029",
+   "createdAt": 1796595480000
+  },
+  {
+   "id": 804,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon \u2014 small DROPS wall restock, gone by 2:19 PM",
+   "location": "A Street, Hayward",
+   "status": "gone",
+   "notes": "Xunee 2:09 PM photo of DROPS wall; 2:19 PM: all gone, very little; only 2 more booster bundles noted.",
+   "link": "",
+   "createdAt": 1796594940000
+  },
+  {
+   "id": 803,
+   "retailer": "Online",
+   "product": "Target drawing winners \u2014 Delta Reign ETBs, binder, Mew Collection; UPC order cancelled",
+   "location": "Target.com drawing",
+   "status": "confirmed",
+   "notes": "dukestie 1:15 PM won 2 DLR ETBs + 1 binder, purchase by Dec 7 9am PST. OPoke 3:19 PM won Mew Collection $40. _x0jimmy0x_ 5:54 PM won 30th UPC $249.99 but order cancelled, technical issue.",
+   "link": "",
+   "createdAt": 1796591700000
+  },
+  {
+   "id": 802,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign blisters \u2014 ~5 left, then OOS",
+   "location": "Bridgepoint",
+   "status": "gone",
+   "notes": "michmit 1:05 PM: a few Delta Reign blisters left (about 5). Bringbacketb 2:58 PM: BP Target OOS.",
+   "link": "",
+   "createdAt": 1796591100000
+  },
+  {
+   "id": 805,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon Destined Rivals Blister 12-Pack \u2014 $105+tax, no queue",
+   "location": "Walmart.com",
+   "status": "confirmed",
+   "notes": "Teim 1:00 PM #online-restocks-english: 12 pack of DRI checklanes, same price as last Wed ($105+tax), no queue. Confirmed live online.",
+   "link": "https://www.walmart.com/ip/21429207472",
+   "createdAt": 1796590800000
+  },
   {
    "id": 800,
    "retailer": "Target",
@@ -7971,6 +8141,26 @@
  ],
  "southBay": [
   {
+   "id": 808,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon Ascended Heroes Mini Tins \u2014 30-40 packs left this morning, last of stock",
+   "location": "Automation Pkwy, San Jose",
+   "status": "spotted",
+   "notes": "huapayoff 5:03 PM: went to Automation Pkwy this morning, guy said what he had out was last of what they had, about 30-40 packs left.",
+   "link": "",
+   "createdAt": 1796605380000
+  },
+  {
+   "id": 811,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon \u2014 out of stock reports (South Bay / Peninsula)",
+   "location": "Westgate / Cottle / Cupertino / Plant / RWC / Colma / Metreon",
+   "status": "gone",
+   "notes": "In window: Westgate 2:29 PM, Cottle 3:24 PM, Cupertino 4:12 PM, Plant 4:40 PM, RWC 2:05 PM, Colma 3:43 PM, Metreon 4:41 PM \u2014 all OOS.",
+   "link": "",
+   "createdAt": 1796604060000
+  },
+  {
    "id": 793,
    "retailer": "Target",
    "product": "Pok\u00e9mon \u2014 out of stock reports (South Bay)",
@@ -8099,29 +8289,9 @@
    "notes": "nyoneko 11:44 AM photo: ~10 coin blisters on pegs at McKee Target. Set name not legible in image. No link in post.",
    "link": "",
    "createdAt": 1796499840000
-  },
-  {
-   "id": 746,
-   "retailer": "Target",
-   "product": "NeeDoh Glow",
-   "location": "Silver Creek, San Jose",
-   "status": "spotted",
-   "notes": "PSYduck 10:09-10:11 AM: got Glows; only one shelf left at Silver Creek, security preventing looping. Low stock. No link in post.",
-   "link": "",
-   "createdAt": 1796494260000
-  },
-  {
-   "id": 754,
-   "retailer": "Target",
-   "product": "Pokemon TCG Delta Reign Booster Bundles",
-   "location": "Cupertino",
-   "status": "confirmed",
-   "notes": "Dioscuri 9:33 AM photo: Cupertino Target has Delta Reign booster bundles. No link in post.",
-   "link": "",
-   "createdAt": 1796491980000
   }
  ],
  "counts": {
-  "total": 796
+  "total": 813
  }
 }
