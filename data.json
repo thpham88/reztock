@@ -1,13 +1,103 @@
 {
- "generatedAt": 1796612322656,
- "lastSweepAt": 1796609760000,
+ "generatedAt": 1796634060854,
+ "lastSweepAt": 1796631840000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. No line counts, chairs, or wristband/ticket reports at counted retailers in this 12:43-6:43 PM window \u2014 the only line intel was SF Bandai PRB02 'no line' (not a counted store). This morning's Costco Ascended Heroes drops are cooked, Bridgepoint Target Delta Reign (~5 blisters at 1:05 PM) was OOS by 2:58 PM, and most South Bay/East Bay/Peninsula Targets plus Hesperian/Almaden Walmart and Emeryville B&N reported OOS. Costco intel says UPC ETAs are pushed to January. Next dated chances are Wed Dec 9 Walmart online drawing and Thu Dec 11 Target replenishment / possible Costco Figure Bundle arrivals \u2014 not tonight.",
+  "text": "Nothing worth lining up for right now. The only line intel in this 6:43 PM-12:43 AM window is a name LIST (not a physical line) forming at Santa Clara Costco for Ascended Heroes tins (3 posts, 10:16-10:19 PM) and talk of an unofficial list at Sunnyvale Costco Monday morning \u2014 but the pinned NorCal table (updated 6:30 PM, pinned 10:58 PM) shows AH tins On Hand 0 / In Transit 0 / On Order 4,235, so there is no confirmed stock to line up for, and no drop date. Costco UPC is delayed everywhere (ETAs pushed toward January); wave 2 online orders are just shipping (ETAs Dec 7-8). Every Target checked tonight reported OOS (McKee, Sunnyvale, Westgate, A Street, Shattuck, Fallon, Bishop Ranch, Stonestown). No wristband/ticket intel. Next dated chances stay Wed Dec 9 Walmart online drawing and Thu Dec 11 Target replenishment \u2014 not tonight.",
   "where": "",
-  "checkAt": 1796611380000
+  "checkAt": 1796632980000
  },
  "alerts": [
+  {
+   "id": 825,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon 30th Celebration UPC (wave 2) \u2014 shipping now, ETAs Dec 7-8",
+   "location": "Costco.com / Online",
+   "status": "spotted",
+   "notes": "Scubamike 8:43 PM: wave two is shipping now, got my email. mikey 9:01 PM: Dec 8 delivery ETA for UPC order placed afternoon Dec 4. Green.Girl747 12:24 AM Dec 7: mine is arriving tomorrow (Dec 7). No link in posts.",
+   "link": "",
+   "createdAt": 1796631840000
+  },
+  {
+   "id": 821,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon Ascended Heroes 2-Pack Tins \u2014 NorCal table: OH 0 / IT 0 / OO 4,235 (pinned)",
+   "location": "NorCal (56 warehouses)",
+   "status": "upcoming",
+   "notes": "NEW PIN Dec 6 10:58 PM, AYoung1K: AH 2-Pack Tins table updated Dec 6 6:30 PM PT \u2014 On Hand 0, In Transit 0, On Order 4,235 across 56 NorCal warehouses (77 on order per store). Change vs Dec 5 table: in-transit fell 462 to 0, on-order unchanged. AYoung1K 8:05 PM and Handylion 10:15 PM also confirmed everything still on order, nothing in transit. No link in post.",
+   "link": "",
+   "createdAt": 1796626680000
+  },
+  {
+   "id": 822,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon 30th Celebration UPC (wave 1) \u2014 customer service placing replacement orders for cancelled orders",
+   "location": "Costco.com / Online",
+   "status": "spotted",
+   "notes": "Hanniballs 10:22 PM: several people contacted Costco CS today and CS placed replacement orders for their cancelled wave 1 UPC orders. AYoung1K 11:51/11:54 PM: no reorders seen from the second wave; support has not helped second-wave orders. Not a new drop. No link in post.",
+   "link": "",
+   "createdAt": 1796624520000
+  },
+  {
+   "id": 818,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon Ascended Heroes 2-Pack Tins \u2014 name list forming for a drop",
+   "location": "Santa Clara",
+   "status": "spotted",
+   "notes": "zalis 10:16 PM: a name list for AH tins was being taken at Santa Clara Costco by a non-employee at the manager's request (manager didn't want people lined up). PSYduck 10:17 PM: people who had been at Sunnyvale moved to Santa Clara and made a list. zalis 10:19 PM: manager had people create their own list instead of sitting in line. No line count given. No link in post.",
+   "link": "",
+   "createdAt": 1796624160000
+  },
+  {
+   "id": 824,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon Ascended Heroes Tins \u2014 no drop Dec 6, morning list expected Dec 7",
+   "location": "Sunnyvale",
+   "status": "upcoming",
+   "notes": "PSYduck 10:01 PM: Sunnyvale did not drop AH tins today (Dec 6); people expected there tomorrow morning (Dec 7) for an unofficial 'official list'. AYoung1K 10:52 PM added the prior day's Sunnyvale showing was an error or late system update. No link in post.",
+   "link": "",
+   "createdAt": 1796623260000
+  },
+  {
+   "id": 820,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon \u2014 out of stock reports (East Bay / Peninsula)",
+   "location": "A Street / Shattuck Berkeley / Fallon / Bishop Ranch / Stonestown",
+   "status": "gone",
+   "notes": "In window: A Street 7:25 PM, Shattuck Ave Berkeley 7:51 PM (also in Bay Area server), Fallon 8:07 PM, Bishop Ranch San Ramon 9:21 PM (Bay Area server only, NivlaMa, shelf photos), Stonestown 9:36 PM \u2014 all OOS for Pok\u00e9mon, product unspecified. No links in posts.",
+   "link": "",
+   "createdAt": 1796621760000
+  },
+  {
+   "id": 826,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon \u2014 out of stock reports (South Bay)",
+   "location": "McKee / Sunnyvale / Westgate",
+   "status": "gone",
+   "notes": "In window: McKee 6:48 PM (MattyO, also forwarded to Bay Area server), Sunnyvale 7:12 PM (mewpewsquad), Westgate 9:24 PM (nellie) \u2014 all OOS for Pok\u00e9mon, product unspecified. No links in posts.",
+   "link": "",
+   "createdAt": 1796621040000
+  },
+  {
+   "id": 823,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon 30th Celebration UPC \u2014 delayed everywhere",
+   "location": "Costco (NorCal)",
+   "status": "upcoming",
+   "notes": "AYoung1K 8:17 PM: UPC is delayed everywhere, but Costco might still proceed with the tins and figures for now. Consistent with earlier intel that UPC ETAs pushed to January. No link in post.",
+   "link": "",
+   "createdAt": 1796617020000
+  },
+  {
+   "id": 819,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon Mew & Mewtwo Figure Bundle \u2014 line anticipated, security guard in place",
+   "location": "Hayward",
+   "status": "upcoming",
+   "notes": "dukestie 7:15 PM: Hayward Costco has a security guard who can handle people acting up in line for the Mew/Mewtwo boxes; manager gets at least one new upgrade on drops. No line count, no price, no confirmed drop date in post. No link in post.",
+   "link": "",
+   "createdAt": 1796613300000
+  },
   {
    "id": 814,
    "retailer": "Target",
@@ -8141,6 +8231,36 @@
  ],
  "southBay": [
   {
+   "id": 818,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon Ascended Heroes 2-Pack Tins \u2014 name list forming for a drop",
+   "location": "Santa Clara",
+   "status": "spotted",
+   "notes": "zalis 10:16 PM: a name list for AH tins was being taken at Santa Clara Costco by a non-employee at the manager's request (manager didn't want people lined up). PSYduck 10:17 PM: people who had been at Sunnyvale moved to Santa Clara and made a list. zalis 10:19 PM: manager had people create their own list instead of sitting in line. No line count given. No link in post.",
+   "link": "",
+   "createdAt": 1796624160000
+  },
+  {
+   "id": 824,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon Ascended Heroes Tins \u2014 no drop Dec 6, morning list expected Dec 7",
+   "location": "Sunnyvale",
+   "status": "upcoming",
+   "notes": "PSYduck 10:01 PM: Sunnyvale did not drop AH tins today (Dec 6); people expected there tomorrow morning (Dec 7) for an unofficial 'official list'. AYoung1K 10:52 PM added the prior day's Sunnyvale showing was an error or late system update. No link in post.",
+   "link": "",
+   "createdAt": 1796623260000
+  },
+  {
+   "id": 826,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon \u2014 out of stock reports (South Bay)",
+   "location": "McKee / Sunnyvale / Westgate",
+   "status": "gone",
+   "notes": "In window: McKee 6:48 PM (MattyO, also forwarded to Bay Area server), Sunnyvale 7:12 PM (mewpewsquad), Westgate 9:24 PM (nellie) \u2014 all OOS for Pok\u00e9mon, product unspecified. No links in posts.",
+   "link": "",
+   "createdAt": 1796621040000
+  },
+  {
    "id": 808,
    "retailer": "Costco",
    "product": "Pok\u00e9mon Ascended Heroes Mini Tins \u2014 30-40 packs left this morning, last of stock",
@@ -8259,39 +8379,9 @@
    "notes": "DrummerTurtwig 5:39 PM in Silver Creek Target OOS thread: 'no Pokemon, no OP' \u2014 One Piece sold out at this counted Target. No link in post.",
    "link": "",
    "createdAt": 1796521140000
-  },
-  {
-   "id": 768,
-   "retailer": "Target",
-   "product": "Pokemon cards \u2014 sold out",
-   "location": "Silver Creek, San Jose",
-   "status": "gone",
-   "notes": "DrummerTurtwig 5:39 PM in Silver Creek Target OOS thread: 'no Pokemon, no OP'. No link in post.",
-   "link": "",
-   "createdAt": 1796521140000
-  },
-  {
-   "id": 767,
-   "retailer": "Target",
-   "product": "Pokemon trading cards \u2014 shelves largely empty (photo)",
-   "location": "Oakridge, San Jose",
-   "status": "gone",
-   "notes": "dillhaus 1:22 PM photo: trading-card shelves mostly empty/sparse at Oakridge Target. No explicit OOS wording; photo only. No link in post.",
-   "link": "",
-   "createdAt": 1796505720000
-  },
-  {
-   "id": 755,
-   "retailer": "Target",
-   "product": "Pokemon TCG Blisters",
-   "location": "McKee, San Jose",
-   "status": "confirmed",
-   "notes": "nyoneko 11:44 AM photo: ~10 coin blisters on pegs at McKee Target. Set name not legible in image. No link in post.",
-   "link": "",
-   "createdAt": 1796499840000
   }
  ],
  "counts": {
-  "total": 813
+  "total": 822
  }
 }
