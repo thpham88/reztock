@@ -1,13 +1,123 @@
 {
- "generatedAt": 1796698974766,
- "lastSweepAt": 1796694060000,
+ "generatedAt": 1796720310887,
+ "lastSweepAt": 1796710680000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. Afternoon stock was small and in-store only: Target Pinole Delta Reign bundles (2:25 PM), Barnes & Noble Walnut Creek battle decks/sleeves (3:16 PM), Best Buy Union City/Emeryville mini binders/folios, and SF Bandai OP-18 Double Packs still left at 6:14 PM (no line needed). An overnight camp for the Costco 30th Figure Collection (Mew) was discussed, with Richmond named in posts that no longer render on re-check \u2014 location unverified, signals thin and conflicting, so not worth a drive/line-up on that evidence. Costco Vallejo Ascended Heroes ETB in-transit post was also uncertain (may have been this morning's drop).",
+  "text": "Nothing worth lining up for right now. No line counts, people waiting, or wristband posts in the Dec 7 6:43 PM - Dec 8 12:43 AM window in either server. Evening stock was small/in-store only (Walmart Hesperian blisters, Barnes Walnut Creek packs, SF Bandai OP-18 still in stock at 7:53 PM) and most Targets were OOS. Costco Ascended Heroes ETBs were only added to PokeNotify - a hint at a drop soon, not confirmed stock. The only dated action is online: Walmart Collectibles drawing entry Dec 9, 2:00-3:00 PM PST for One Piece Illustration Boxes, Pokemon, and NeeDoh - no physical line needed.",
   "where": "",
-  "checkAt": 1796698800000
+  "checkAt": 1796719380000
  },
  "alerts": [
+  {
+   "id": 877,
+   "retailer": "Online",
+   "product": "NeeDoh Nice Cube, Color Change, Nice-icle, Sploosh Splat, Super Ripples - Walmart drawing",
+   "location": "Online - Walmart",
+   "status": "upcoming",
+   "notes": "Walmart Collectibles drawing entry Dec 9, 2:00-3:00 PM PST. Nice Cube $5.97, Color Change $4.47, Nice-icle $5.97, Sploosh Splat $5.97, Super Ripples $12.97. No in-store NeeDoh in window.",
+   "link": "https://www.walmart.com/shop/collectibles/draw",
+   "createdAt": 1796710680000
+  },
+  {
+   "id": 876,
+   "retailer": "Online",
+   "product": "One Piece TCG Illustration Box Vol. 9 and Vol. 10 - Walmart drawing",
+   "location": "Online - Walmart",
+   "status": "upcoming",
+   "notes": "Walmart Collectibles drawing entry Dec 9, 2:00-3:00 PM PST. $24.99 each. Also in Bay Area server #online-restocks 10:53 PM.",
+   "link": "https://www.walmart.com/shop/collectibles/draw",
+   "createdAt": 1796710680000
+  },
+  {
+   "id": 874,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon Delta Reign Booster Bundle, Ascended Heroes Mega Tin, 30th Mini Tin, Mystery Power Box, Charizard Ex Collection - Walmart drawing",
+   "location": "Online - Walmart",
+   "status": "upcoming",
+   "notes": "Walmart Collectibles drawing entry Dec 9, 2:00-3:00 PM PST. Delta Reign bundle $34.99, AH Mega Tin $29.98, 30th Mini Tin $12.97, Mystery Power Box $99.97, Charizard Ex $49.98.",
+   "link": "https://www.walmart.com/shop/collectibles/draw",
+   "createdAt": 1796710680000
+  },
+  {
+   "id": 870,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon",
+   "location": "Multiple Bay Area Targets",
+   "status": "gone",
+   "notes": "OOS Dec 7 evening: Cupertino 9:58 PM, Pleasant Hill 7:42 PM, A Street 9:03 PM, Pinole 9:45 PM (also Bay Area server), Bayfair 9:49 PM, Stonestown 8:39 PM. No links.",
+   "link": "",
+   "createdAt": 1796709480000
+  },
+  {
+   "id": 868,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon TCG blister packs",
+   "location": "Hesperian",
+   "status": "confirmed",
+   "notes": "In stock 9:42 PM Dec 7, photo post. Same store had no Pokemon that morning. No link in post.",
+   "link": "",
+   "createdAt": 1796708520000
+  },
+  {
+   "id": 872,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon Ascended Heroes ETB",
+   "location": "Vallejo",
+   "status": "spotted",
+   "notes": "Retrospective 9:09/9:38 PM: Vallejo ETB drop earlier Dec 7 was confirmed (morning: 11 in line 8 AM, limit 2, tickets ran out, last ticket #155). Not a live evening drop. No link in post.",
+   "link": "",
+   "createdAt": 1796706540000
+  },
+  {
+   "id": 869,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon Mew / Mewtwo Figure Collection boxes",
+   "location": "Online / on-order list",
+   "status": "gone",
+   "notes": "Mew figures removed from PokeNotify 7:55-8:02 PM, back to 0; Mew/Mewtwo boxes gone from on-order 9:08 PM, confirmed by Manny. Possibly hinting at transit/online drop - ambiguous. No link in post.",
+   "link": "",
+   "createdAt": 1796706480000
+  },
+  {
+   "id": 867,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon Ascended Heroes ETB",
+   "location": "",
+   "status": "upcoming",
+   "notes": "Added to PokeNotify 9:04 PM Dec 7 (Manny) - hint at a drop soon, not confirmed in stock. No link in post.",
+   "link": "",
+   "createdAt": 1796706240000
+  },
+  {
+   "id": 871,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon",
+   "location": "Mountain View",
+   "status": "gone",
+   "notes": "OOS 8:55 PM Dec 7. No link in post.",
+   "link": "",
+   "createdAt": 1796705700000
+  },
+  {
+   "id": 875,
+   "retailer": "Online",
+   "product": "One Piece OP-18 Double Pack and Heroine Gift Collection",
+   "location": "SF Bandai, San Francisco",
+   "status": "confirmed",
+   "notes": "Still in stock as of 7:53 PM Dec 7 at SF Bandai (non-counted store, filed per prior Bandai pattern). Photo of OP-18 shelf, tons of OP-13 red boxes in back. Price not stated. No link in post.",
+   "link": "",
+   "createdAt": 1796701980000
+  },
+  {
+   "id": 873,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon TCG packs",
+   "location": "Walnut Creek",
+   "status": "confirmed",
+   "notes": "In stock 7:36 PM Dec 7, photo of full pack shelves. No link in post.",
+   "link": "",
+   "createdAt": 1796700960000
+  },
   {
    "id": 856,
    "retailer": "Target",
@@ -8631,6 +8741,16 @@
  ],
  "southBay": [
   {
+   "id": 871,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon",
+   "location": "Mountain View",
+   "status": "gone",
+   "notes": "OOS 8:55 PM Dec 7. No link in post.",
+   "link": "",
+   "createdAt": 1796705700000
+  },
+  {
    "id": 849,
    "retailer": "Target",
    "product": "NeeDoh",
@@ -8769,19 +8889,9 @@
    "notes": "Manny 6:30 AM: line at Sunnyvale too (no count). Pokeguz 6:40 AM: Sunnyvale didn't have stock, people rushed to Santa Clara and filled its list. Secondhand no-stock report, not store-confirmed.",
    "link": "",
    "createdAt": 1796568000000
-  },
-  {
-   "id": 781,
-   "retailer": "Costco",
-   "product": "Pok\u00e9mon Ascended Heroes 2-Pack Tins \u2014 confirmed Sun Dec 6 drop",
-   "location": "El Camino Real, Santa Clara",
-   "status": "confirmed",
-   "notes": "Elco/ECR CONFIRMED: thanos snap 6:25 AM 25-30 in line, Renomus 6:28 AM ~50 and 6:37 AM ~44 in line (counts differ, same store), Lopmon 6:42 AM 154 units expected. Julia 6:40 AM confirmed. No link in posts.",
-   "link": "",
-   "createdAt": 1796568000000
   }
  ],
  "counts": {
-  "total": 862
+  "total": 873
  }
 }
