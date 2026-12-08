@@ -1,13 +1,23 @@
 {
- "generatedAt": 1796720310887,
- "lastSweepAt": 1796710680000,
+ "generatedAt": 1796741755643,
+ "lastSweepAt": 1796738580000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. No line counts, people waiting, or wristband posts in the Dec 7 6:43 PM - Dec 8 12:43 AM window in either server. Evening stock was small/in-store only (Walmart Hesperian blisters, Barnes Walnut Creek packs, SF Bandai OP-18 still in stock at 7:53 PM) and most Targets were OOS. Costco Ascended Heroes ETBs were only added to PokeNotify - a hint at a drop soon, not confirmed stock. The only dated action is online: Walmart Collectibles drawing entry Dec 9, 2:00-3:00 PM PST for One Piece Illustration Boxes, Pokemon, and NeeDoh - no physical line needed.",
+  "text": "Nothing worth lining up for right now. Overnight window 12:43-6:43 AM was quiet: no line counts, no people waiting, no chairs, no wristband/ticket intel in either server. Only counted finding was Walmart Almaden out of stock at 6:03 AM. No One Piece or NeeDoh at counted retailers, no confirmed online restock. Note for next sweep: a 6:52 AM post (just after this window) said Costco depots show 7,200 30th UPCs on hand each, possibly moving in transit soon \u2014 unconfirmed, no Bay Area store stock yet.",
   "where": "",
-  "checkAt": 1796719380000
+  "checkAt": 1796740980000
  },
  "alerts": [
+  {
+   "id": 878,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon cards",
+   "location": "Almaden",
+   "status": "gone",
+   "notes": "AhoyBeaches posted Walmart Almaden OOS 6:03 AM Dec 8 \u2014 thread starter, no product detail added. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1796738580000
+  },
   {
    "id": 877,
    "retailer": "Online",
@@ -8892,6 +8902,6 @@
   }
  ],
  "counts": {
-  "total": 873
+  "total": 874
  }
 }
