@@ -1,13 +1,123 @@
 {
- "generatedAt": 1796677245093,
- "lastSweepAt": 1796675520000,
+ "generatedAt": 1796698974766,
+ "lastSweepAt": 1796694060000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. This morning's drops are done: Costco Vallejo Ascended Heroes ETBs (line 11 at 8 AM, 155 tickets, limit 2, ~10 left at 10:04 AM) and Barnes & Noble 11 AM sales (Hillsdale OOS by 11:32 AM; Cupertino/Los Gatos/Stevens Creek had only a handful). Costco 30th Figure Collection is on order only (OH 0 / IT 0 / OO 3,500), no drop date. No line, wristband or confirmed stock signal remains for a new line-up.",
+  "text": "Nothing worth lining up for right now. Afternoon stock was small and in-store only: Target Pinole Delta Reign bundles (2:25 PM), Barnes & Noble Walnut Creek battle decks/sleeves (3:16 PM), Best Buy Union City/Emeryville mini binders/folios, and SF Bandai OP-18 Double Packs still left at 6:14 PM (no line needed). An overnight camp for the Costco 30th Figure Collection (Mew) was discussed, with Richmond named in posts that no longer render on re-check \u2014 location unverified, signals thin and conflicting, so not worth a drive/line-up on that evidence. Costco Vallejo Ascended Heroes ETB in-transit post was also uncertain (may have been this morning's drop).",
   "where": "",
-  "checkAt": 1796676180000
+  "checkAt": 1796698800000
  },
  "alerts": [
+  {
+   "id": 856,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon",
+   "location": "Multiple Bay Area Targets",
+   "status": "gone",
+   "notes": "OOS Dec 7 afternoon: Colma 1:20 PM, Serra 2:19 PM, Westlake 4:23 PM, Whipple 2:30 PM, Amador 2:33 PM, Morgan Hill 3:47 PM, Sunnyvale 5:40 PM, Cupertino 5:41 PM (Bay Area server). Probable Target OOS: Silver Creek 1:38 PM, Story 2:15 PM (store not named in text). No links.",
+   "link": "",
+   "createdAt": 1796694060000
+  },
+  {
+   "id": 863,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon PBL mini folios",
+   "location": "Emeryville",
+   "status": "confirmed",
+   "notes": "In stock 5:14 PM, photo post. No link in post.",
+   "link": "",
+   "createdAt": 1796692440000
+  },
+  {
+   "id": 866,
+   "retailer": "Online",
+   "product": "One Piece OP-18 Double Pack and Heroine Gift Collection",
+   "location": "SF Bandai, San Francisco",
+   "status": "confirmed",
+   "notes": "In stock 5:00 PM at SF Bandai (non-counted store, filed per prior Bandai pattern). Heroine Gift Collection sold out by 6:14 PM; OP-18 DP still in stock, a lot left, 2 full boxes on bottom shelf, limit appears 2 sets, price not stated. No link in post.",
+   "link": "",
+   "createdAt": 1796691600000
+  },
+  {
+   "id": 861,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon mini binder / Pitch Black single packs",
+   "location": "Union City",
+   "status": "confirmed",
+   "notes": "In stock 4:16 PM, being unpacked, ask at front. No link in post.",
+   "link": "",
+   "createdAt": 1796688960000
+  },
+  {
+   "id": 859,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon Delta Reign bundles - Target drawing",
+   "location": "Online",
+   "status": "confirmed",
+   "notes": "Target drawing/raffle win reported 3:45 PM for delta bundles. no link in the Discord post",
+   "link": "",
+   "createdAt": 1796687100000
+  },
+  {
+   "id": 865,
+   "retailer": "Walmart",
+   "product": "Walmart binders",
+   "location": "Online",
+   "status": "spotted",
+   "notes": "In transit 3:42 PM: binders on the way now, no longer delayed; second poster 6:09 PM also on the way. No link in post.",
+   "link": "",
+   "createdAt": 1796686920000
+  },
+  {
+   "id": 864,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon battle decks and Delta Reign sleeves",
+   "location": "Walnut Creek",
+   "status": "confirmed",
+   "notes": "In stock 3:16 PM. Limit 10 sleeves per person, another case of sleeves behind the counter. No link in post.",
+   "link": "",
+   "createdAt": 1796685360000
+  },
+  {
+   "id": 857,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign Booster Bundles",
+   "location": "Pinole",
+   "status": "confirmed",
+   "notes": "Still in stock 2:25 PM, photo; Julia 2:41 PM confirmed Pinole still had them. No link in post.",
+   "link": "",
+   "createdAt": 1796682300000
+  },
+  {
+   "id": 858,
+   "retailer": "Costco",
+   "product": "Ascended Heroes ETB",
+   "location": "Vallejo",
+   "status": "spotted",
+   "notes": "In transit per Poke Notify 2:15 PM \u2014 UNCERTAIN: poster questioned whether it is for tomorrow or was this morning's drop (updated 10:56 AM). Not a confirmed Dec 8 drop. No link in post.",
+   "link": "",
+   "createdAt": 1796681700000
+  },
+  {
+   "id": 860,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon 30th Celebration 2-Pack (Figure Collections)",
+   "location": "Utah (out of area)",
+   "status": "spotted",
+   "notes": "Drop / in stock at a Utah Costco 1:58 PM, photo post, not my personal pic per poster. No link in post.",
+   "link": "",
+   "createdAt": 1796680680000
+  },
+  {
+   "id": 862,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon",
+   "location": "Dixon",
+   "status": "gone",
+   "notes": "OOS 1:08 PM, some Magic in stock. No link in post.",
+   "link": "",
+   "createdAt": 1796677680000
+  },
   {
    "id": 855,
    "retailer": "Target",
@@ -8672,6 +8782,6 @@
   }
  ],
  "counts": {
-  "total": 851
+  "total": 862
  }
 }
