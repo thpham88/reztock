@@ -1,13 +1,183 @@
 {
- "generatedAt": 1796763574285,
- "lastSweepAt": 1796760720000,
+ "generatedAt": 1796784960052,
+ "lastSweepAt": 1796781840000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. Evidence Dec 8 6:43 AM-12:43 PM: Masonic Target had 8 in line at 6:51 AM but was OOS Pokemon+OP by 7:03 AM; RWC Target 0 in line; B&N Hillsdale only 4 in line for its 11 AM drop (already happened); San Carlos Best Buy no line, drop unconfirmed. The one real line is SF Bandai OP-18 double packs (~12 at 11:51 AM growing to ~30 by 12:01 PM, already moving in) \u2014 and SJ Bandai has OP-18 with tons left and NO line, so no lining up needed. Costco UPCs/figures are still at depots (Tracy: UPC 33,800 on order, figures 5,000 on hand exp 12/11) \u2014 not in stores yet.",
+  "text": "Nothing worth lining up for right now. Only line in window was Target Cottle ~5 people at 5:33 PM growing to ~10 at 5:40 PM for a restock already underway \u2014 binders sold out by 5:58 PM. No chairs, tents, wristbands or tickets reported. Tomorrow's plays are online, not lines: Costco Ascended Heroes Mini Tins page is live but OOS ($86.99, link pinned) with a drop expected Wed Dec 9, and the Walmart Collectibles Drawing runs Wed Dec 9, 2\u20133 PM PST. In-store stock tonight is small leftovers (B&N Hillsdale/Dublin sleeves, Walmart Almaden EX tins, Target Westgate/Pinole) \u2014 go-now only, not a line-up.",
   "where": "",
-  "checkAt": 1796762580000
+  "checkAt": 1796784180000
  },
  "alerts": [
+  {
+   "id": 916,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 out of stock cluster",
+   "location": "Silver Creek / Coleman / Morrill / Bayfair / Fallon Dublin / University Ave / Tanforan",
+   "status": "gone",
+   "notes": "Grouped OOS in window: Silver Creek 3:59 PM, Coleman 1:13 PM, Morrill 2:28 PM, Bayfair 5:30 PM (Pok\u00e9mon only), Fallon Dublin 5:35 PM, University Ave 6:04 PM, Tanforan 2:25 PM (Pok\u00e9mon; NeeDoh still there). No links in posts.",
+   "link": "",
+   "createdAt": 1796781840000
+  },
+  {
+   "id": 912,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon TCG Pitch Black / Delta Reign sleeves + blister packs",
+   "location": "Dublin",
+   "status": "confirmed",
+   "notes": "6:02 PM yellowflash photo: Pitch Black sleeves, Delta Reign sleeves, and blister packs in stock. No link in post.",
+   "link": "",
+   "createdAt": 1796781720000
+  },
+  {
+   "id": 914,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon TCG Delta Reign Sleeved Booster Packs $4.99",
+   "location": "Hillsdale, San Mateo",
+   "status": "confirmed",
+   "notes": "5:46 PM djbell72: 'still a lot of DR sleeves' $4.99+tax each; still a lot ~6:26 PM. No link in post.",
+   "link": "",
+   "createdAt": 1796780760000
+  },
+  {
+   "id": 908,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon Sylveon and Greninja EX Tins",
+   "location": "Almaden, San Jose",
+   "status": "confirmed",
+   "notes": "5:40 PM Gemhime03 photo, many in stock; 6:01 PM 'ton left'; limit 5 usual, no enforcement watched 6:16 PM. No link in post.",
+   "link": "",
+   "createdAt": 1796780400000
+  },
+  {
+   "id": 906,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG Delta Reign leftovers (small restock)",
+   "location": "Pinole",
+   "status": "confirmed",
+   "notes": "OOS 3:58 PM, then small restock 5:33 PM bobagabe; Julia 5:35 PM 'delta leftovers'. No link in post.",
+   "link": "",
+   "createdAt": 1796779980000
+  },
+  {
+   "id": 904,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG binders $40 / Cynthia Garchomp ex $44.99 / Mega Forces tins",
+   "location": "Cottle, San Jose",
+   "status": "confirmed",
+   "notes": "5:25 PM restock, vendor on site. Binders 30 in photo, sold out 5:58 PM; Garchomp ex boxes, Mega Forces tins stocked 5:42 PM; Unova Heavy Hitters OOS 5:49 PM; no One Piece (5:46 PM). Line ~5 at 5:33 PM, close to 10 at 5:40 PM, manager watching. No link in post.",
+   "link": "",
+   "createdAt": 1796779500000
+  },
+  {
+   "id": 905,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG (stocked shelves, product not named)",
+   "location": "McKee, San Jose",
+   "status": "spotted",
+   "notes": "5:15 PM Bistre: photos show stocked trading-card shelves; products not named in post. No link in post.",
+   "link": "",
+   "createdAt": 1796778900000
+  },
+  {
+   "id": 909,
+   "retailer": "Online",
+   "product": "Walmart Collectibles Drawing Dec 9 \u2014 One Piece / Pok\u00e9mon / NeeDoh",
+   "location": "Walmart.com",
+   "status": "upcoming",
+   "notes": "Julia 5:04 PM: new drawing tomorrow Wed Dec 9, 2-3 PM PST, flagged especially for One Piece. Assortment images show Pok\u00e9mon illustration/Mega items and NeeDoh items; products not listed in text. Corroborated Server 2 Dec 7 10:53 PM.",
+   "link": "https://www.walmart.com/shop/collectibles/draw",
+   "createdAt": 1796778240000
+  },
+  {
+   "id": 900,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon TCG Ascended Heroes Mini Tins (5 Mini Tins + 5 Promo Cards) $86.99",
+   "location": "Costco.com",
+   "status": "upcoming",
+   "notes": "New Costco pins 4:33/4:37 PM: page live but OOS, no queue yet. Members expect online drop tomorrow Wed Dec 9; queue goes live at drop time. In-store price $76.49 mentioned (price only). Source: Pokemon by the Bay 3.0 #costco pins / #online-restocks-english",
+   "link": "https://www.costco.com/p/-/2007495",
+   "createdAt": 1796776620000
+  },
+  {
+   "id": 910,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Union City",
+   "status": "gone",
+   "notes": "4:11 PM Jenn: Best Buy Union City OOS. No link in post.",
+   "link": "",
+   "createdAt": 1796775060000
+  },
+  {
+   "id": 901,
+   "retailer": "Target",
+   "product": "One Piece Heroines Gift Collection + Delta Reign promo packs",
+   "location": "Westgate Saratoga",
+   "status": "confirmed",
+   "notes": "4:05 PM Brian: OP Heroines Gift Collection in stock, '10 op full shelf of promos'; DLR promos still left 4:40 PM, photo 5:58 PM shows remainder. Retailer not named in text \u2014 photo shows Target-style red shelving, filed as Target with caveat. No link in post.",
+   "link": "",
+   "createdAt": 1796774700000
+  },
+  {
+   "id": 903,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG Starter Kits (15 units)",
+   "location": "Serramonte",
+   "status": "confirmed",
+   "notes": "3:51 PM AsianInvasion: starter kits available, 15 units; photo shows red starter-kit boxes, product name not stated. No link in post.",
+   "link": "",
+   "createdAt": 1796773860000
+  },
+  {
+   "id": 915,
+   "retailer": "Target",
+   "product": "One Piece Illustration Boxes \u2014 Fri Dec 11 release",
+   "location": "Target (release day)",
+   "status": "upcoming",
+   "notes": "Julia #target 3:48 PM: Fri Dec 11 is One Piece illustration boxes release day; another Pok\u00e9mon battle deck due that day; Target in-store drop Fri unconfirmed. No link in post.",
+   "link": "",
+   "createdAt": 1796773680000
+  },
+  {
+   "id": 911,
+   "retailer": "Target",
+   "product": "NeeDoh Nice Cube Glow / Wow Flake / Glitter / Swirl",
+   "location": "Silver Creek, San Jose",
+   "status": "confirmed",
+   "notes": "pnayctwmn23 #needoh: Wow Flake, Nice Cube Glow, Glitter, Swirl, plus Hello Kitty Dumplings and Squeezy's. Posted 7:25 AM pre-window, EDITED 3:31 PM in-window \u2014 timing flagged.",
+   "link": "",
+   "createdAt": 1796772660000
+  },
+  {
+   "id": 902,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon TCG 30th UPC",
+   "location": "Costco.com",
+   "status": "gone",
+   "notes": "OOS 3:02 PM, no new orders except replacements for declined wave-1 orders where name didn't match. UPC delayed, LA depot no ETA. Source: Pokemon by the Bay 3.0 #costco",
+   "link": "",
+   "createdAt": 1796770920000
+  },
+  {
+   "id": 913,
+   "retailer": "Target",
+   "product": "NeeDoh Dumplings",
+   "location": "Tanforan",
+   "status": "confirmed",
+   "notes": "2:25 PM Meow: Pok\u00e9mon OOS at Tanforan, but NeeDoh Dumplings 'just a few' in stock. No link in post.",
+   "link": "",
+   "createdAt": 1796768700000
+  },
+  {
+   "id": 907,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG 30th Anniversary drawing win",
+   "location": "Online / Target.com drawing",
+   "status": "confirmed",
+   "notes": "1:04 PM DrummerTurtwig: selected in drawing for a 30th Anniversary item (Mew/Mewtwo-related per discussion, exact product not legible); purchase window until Dec 9 10am CT. No link in post.",
+   "link": "",
+   "createdAt": 1796763840000
+  },
   {
    "id": 882,
    "retailer": "Costco",
@@ -8961,6 +9131,56 @@
  ],
  "southBay": [
   {
+   "id": 908,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon Sylveon and Greninja EX Tins",
+   "location": "Almaden, San Jose",
+   "status": "confirmed",
+   "notes": "5:40 PM Gemhime03 photo, many in stock; 6:01 PM 'ton left'; limit 5 usual, no enforcement watched 6:16 PM. No link in post.",
+   "link": "",
+   "createdAt": 1796780400000
+  },
+  {
+   "id": 904,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG binders $40 / Cynthia Garchomp ex $44.99 / Mega Forces tins",
+   "location": "Cottle, San Jose",
+   "status": "confirmed",
+   "notes": "5:25 PM restock, vendor on site. Binders 30 in photo, sold out 5:58 PM; Garchomp ex boxes, Mega Forces tins stocked 5:42 PM; Unova Heavy Hitters OOS 5:49 PM; no One Piece (5:46 PM). Line ~5 at 5:33 PM, close to 10 at 5:40 PM, manager watching. No link in post.",
+   "link": "",
+   "createdAt": 1796779500000
+  },
+  {
+   "id": 905,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG (stocked shelves, product not named)",
+   "location": "McKee, San Jose",
+   "status": "spotted",
+   "notes": "5:15 PM Bistre: photos show stocked trading-card shelves; products not named in post. No link in post.",
+   "link": "",
+   "createdAt": 1796778900000
+  },
+  {
+   "id": 901,
+   "retailer": "Target",
+   "product": "One Piece Heroines Gift Collection + Delta Reign promo packs",
+   "location": "Westgate Saratoga",
+   "status": "confirmed",
+   "notes": "4:05 PM Brian: OP Heroines Gift Collection in stock, '10 op full shelf of promos'; DLR promos still left 4:40 PM, photo 5:58 PM shows remainder. Retailer not named in text \u2014 photo shows Target-style red shelving, filed as Target with caveat. No link in post.",
+   "link": "",
+   "createdAt": 1796774700000
+  },
+  {
+   "id": 911,
+   "retailer": "Target",
+   "product": "NeeDoh Nice Cube Glow / Wow Flake / Glitter / Swirl",
+   "location": "Silver Creek, San Jose",
+   "status": "confirmed",
+   "notes": "pnayctwmn23 #needoh: Wow Flake, Nice Cube Glow, Glitter, Swirl, plus Hello Kitty Dumplings and Squeezy's. Posted 7:25 AM pre-window, EDITED 3:31 PM in-window \u2014 timing flagged.",
+   "link": "",
+   "createdAt": 1796772660000
+  },
+  {
    "id": 890,
    "retailer": "Online",
    "product": "One Piece OP-18 booster boxes",
@@ -9059,59 +9279,9 @@
    "notes": "zalis 10:16 PM: a name list for AH tins was being taken at Santa Clara Costco by a non-employee at the manager's request (manager didn't want people lined up). PSYduck 10:17 PM: people who had been at Sunnyvale moved to Santa Clara and made a list. zalis 10:19 PM: manager had people create their own list instead of sitting in line. No line count given. No link in post.",
    "link": "",
    "createdAt": 1796624160000
-  },
-  {
-   "id": 824,
-   "retailer": "Costco",
-   "product": "Pok\u00e9mon Ascended Heroes Tins \u2014 no drop Dec 6, morning list expected Dec 7",
-   "location": "Sunnyvale",
-   "status": "upcoming",
-   "notes": "PSYduck 10:01 PM: Sunnyvale did not drop AH tins today (Dec 6); people expected there tomorrow morning (Dec 7) for an unofficial 'official list'. AYoung1K 10:52 PM added the prior day's Sunnyvale showing was an error or late system update. No link in post.",
-   "link": "",
-   "createdAt": 1796623260000
-  },
-  {
-   "id": 826,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon \u2014 out of stock reports (South Bay)",
-   "location": "McKee / Sunnyvale / Westgate",
-   "status": "gone",
-   "notes": "In window: McKee 6:48 PM (MattyO, also forwarded to Bay Area server), Sunnyvale 7:12 PM (mewpewsquad), Westgate 9:24 PM (nellie) \u2014 all OOS for Pok\u00e9mon, product unspecified. No links in posts.",
-   "link": "",
-   "createdAt": 1796621040000
-  },
-  {
-   "id": 808,
-   "retailer": "Costco",
-   "product": "Pok\u00e9mon Ascended Heroes Mini Tins \u2014 30-40 packs left this morning, last of stock",
-   "location": "Automation Pkwy, San Jose",
-   "status": "spotted",
-   "notes": "huapayoff 5:03 PM: went to Automation Pkwy this morning, guy said what he had out was last of what they had, about 30-40 packs left.",
-   "link": "",
-   "createdAt": 1796605380000
-  },
-  {
-   "id": 811,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon \u2014 out of stock reports (South Bay / Peninsula)",
-   "location": "Westgate / Cottle / Cupertino / Plant / RWC / Colma / Metreon",
-   "status": "gone",
-   "notes": "In window: Westgate 2:29 PM, Cottle 3:24 PM, Cupertino 4:12 PM, Plant 4:40 PM, RWC 2:05 PM, Colma 3:43 PM, Metreon 4:41 PM \u2014 all OOS.",
-   "link": "",
-   "createdAt": 1796604060000
-  },
-  {
-   "id": 793,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon \u2014 out of stock reports (South Bay)",
-   "location": "Coleman / Sunnyvale / Westgate / Hillsdale / Cupertino / Silver Creek / Santa Clara",
-   "status": "gone",
-   "notes": "Coleman 7:57 AM, Sunnyvale 8:50 AM, Westgate 9:40 AM, Hillsdale 9:57 AM, Cupertino 11:37 AM, Silver Creek 12:22 PM, Santa Clara SC 7:19 AM \u2014 all OOS. No link in posts.",
-   "link": "",
-   "createdAt": 1796588520000
   }
  ],
  "counts": {
-  "total": 895
+  "total": 912
  }
 }
