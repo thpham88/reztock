@@ -1,13 +1,83 @@
 {
- "generatedAt": 1796806714148,
- "lastSweepAt": 1796801820000,
+ "generatedAt": 1796828301769,
+ "lastSweepAt": 1796827320000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. Dec 8 evening window (6:43 PM\u201312:43 AM): no wristbands, tickets, or line counts at counted stores \u2014 only one vague post about lining up at an unnamed Target, no store/product. Target Cottle restock was wiped by 7:36 PM, most other Targets OOS; Pacific Commons had ~10 battle decks left. Costco Ascended Heroes Mini Tins still on order (pins unchanged, online drop expected Wed Dec 9 \u2014 online, not a line-up).",
+  "text": "Nothing worth lining up for right now. Overnight window 12:43-6:43 AM Dec 9: small Target lines only with no product specified and no confirmed stock \u2014 Hub ~12 (5:44 AM), Cupertino 6 growing to 8 (6:24-6:42 AM), BP 4 growing to 6, Colma 6 for NeeDoh (6:37 AM, Friday restock is unconfirmed chatter). No chairs, wristbands, or tickets. Tanforan had no line at 5:15 AM. Costco Ascended Heroes Mini Tins expected today Dec 9 had NO confirmed drop in window (pins unchanged, page live OOS, only speculation at 6:39 AM); Pokemon Center drop is rumor only, not confirmed. Walmart Almaden, American Canyon, and Richmond all hard OOS at opening.",
   "where": "",
-  "checkAt": 1796805780000
+  "checkAt": 1796827380000
  },
  "alerts": [
+  {
+   "id": 928,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 line forming (product not specified)",
+   "location": "Cupertino",
+   "status": "spotted",
+   "notes": "Tatsu 6:24 AM Dec 9: 6 in line at Cupertino Target; CheNsTa 6:42 AM: 8 now (also #south-bay-chat 6:41 AM). Product not specified. No link in post.",
+   "link": "",
+   "createdAt": 1796827320000
+  },
+  {
+   "id": 929,
+   "retailer": "Target",
+   "product": "NeeDoh \u2014 line forming (6 in line)",
+   "location": "Colma",
+   "status": "spotted",
+   "notes": "have a bug 6:37 AM Dec 9: '6 at Colma for needoh' \u2014 NeeDoh line of 6. Thread just after window mentioned a Friday restock \u2014 unconfirmed chatter, not confirmed stock. No link in post.",
+   "link": "",
+   "createdAt": 1796827020000
+  },
+  {
+   "id": 926,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon TCG \u2014 out of stock",
+   "location": "Richmond",
+   "status": "gone",
+   "notes": "Aznsrawesume 6:33 AM Dec 9, same post in both servers: 'Richmond Wally oos' \u2014 hard OOS. No link in post.",
+   "link": "",
+   "createdAt": 1796826780000
+  },
+  {
+   "id": 930,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 line forming (product not specified)",
+   "location": "BP (unidentified)",
+   "status": "spotted",
+   "notes": "hbbkinko 5:56 AM Dec 9: 4 at BP; PotatoKween 6:22 AM: 6 now; 9 at 6:46 AM just after window. Location/product not identified in posts. No link in post.",
+   "link": "",
+   "createdAt": 1796826120000
+  },
+  {
+   "id": 925,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon TCG \u2014 out of stock",
+   "location": "American Canyon",
+   "status": "gone",
+   "notes": "Raton 6:19 AM Dec 9: 'American Canyon Walmart oos' \u2014 hard OOS. No link in post.",
+   "link": "",
+   "createdAt": 1796825940000
+  },
+  {
+   "id": 924,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon TCG \u2014 out of stock",
+   "location": "Almaden, San Jose",
+   "status": "gone",
+   "notes": "AhoyBeaches 6:03 AM Dec 9: 'Walmart Almaden oos' \u2014 hard OOS at opening. No link in post.",
+   "link": "",
+   "createdAt": 1796824980000
+  },
+  {
+   "id": 927,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 line forming (product not specified)",
+   "location": "Hub (unidentified)",
+   "status": "spotted",
+   "notes": "jlodream 5:44 AM Dec 9: 'Maybe like 12 at hub' \u2014 line ~12 at a Hub Target, product not specified, location not fully identified. No link in post.",
+   "link": "",
+   "createdAt": 1796823840000
+  },
   {
    "id": 919,
    "retailer": "Costco",
@@ -9201,6 +9271,26 @@
  ],
  "southBay": [
   {
+   "id": 928,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 line forming (product not specified)",
+   "location": "Cupertino",
+   "status": "spotted",
+   "notes": "Tatsu 6:24 AM Dec 9: 6 in line at Cupertino Target; CheNsTa 6:42 AM: 8 now (also #south-bay-chat 6:41 AM). Product not specified. No link in post.",
+   "link": "",
+   "createdAt": 1796827320000
+  },
+  {
+   "id": 924,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon TCG \u2014 out of stock",
+   "location": "Almaden, San Jose",
+   "status": "gone",
+   "notes": "AhoyBeaches 6:03 AM Dec 9: 'Walmart Almaden oos' \u2014 hard OOS at opening. No link in post.",
+   "link": "",
+   "createdAt": 1796824980000
+  },
+  {
    "id": 923,
    "retailer": "Target",
    "product": "Pok\u00e9mon TCG \u2014 out of stock cluster",
@@ -9329,29 +9419,9 @@
    "notes": "NeeDoh / Pok\u00e9mon in stock at open. No link in post.",
    "link": "",
    "createdAt": 1796671080000
-  },
-  {
-   "id": 843,
-   "retailer": "Barnes & Noble",
-   "product": "Pok\u00e9mon",
-   "location": "Gilroy",
-   "status": "spotted",
-   "notes": "Line forming, maybe 10 in line at 11:03 AM. No link in post.",
-   "link": "",
-   "createdAt": 1796670180000
-  },
-  {
-   "id": 839,
-   "retailer": "Barnes & Noble",
-   "product": "Pok\u00e9mon TCG",
-   "location": "Los Gatos",
-   "status": "confirmed",
-   "notes": "Some Pok\u00e9mon TCG today; line starts 10, product sold at 11. No link in post.",
-   "link": "",
-   "createdAt": 1796665740000
   }
  ],
  "counts": {
-  "total": 919
+  "total": 926
  }
 }
