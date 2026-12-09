@@ -1,13 +1,83 @@
 {
- "generatedAt": 1796784960052,
- "lastSweepAt": 1796781840000,
+ "generatedAt": 1796806714148,
+ "lastSweepAt": 1796801820000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. Only line in window was Target Cottle ~5 people at 5:33 PM growing to ~10 at 5:40 PM for a restock already underway \u2014 binders sold out by 5:58 PM. No chairs, tents, wristbands or tickets reported. Tomorrow's plays are online, not lines: Costco Ascended Heroes Mini Tins page is live but OOS ($86.99, link pinned) with a drop expected Wed Dec 9, and the Walmart Collectibles Drawing runs Wed Dec 9, 2\u20133 PM PST. In-store stock tonight is small leftovers (B&N Hillsdale/Dublin sleeves, Walmart Almaden EX tins, Target Westgate/Pinole) \u2014 go-now only, not a line-up.",
+  "text": "Nothing worth lining up for right now. Dec 8 evening window (6:43 PM\u201312:43 AM): no wristbands, tickets, or line counts at counted stores \u2014 only one vague post about lining up at an unnamed Target, no store/product. Target Cottle restock was wiped by 7:36 PM, most other Targets OOS; Pacific Commons had ~10 battle decks left. Costco Ascended Heroes Mini Tins still on order (pins unchanged, online drop expected Wed Dec 9 \u2014 online, not a line-up).",
   "where": "",
-  "checkAt": 1796784180000
+  "checkAt": 1796805780000
  },
  "alerts": [
+  {
+   "id": 919,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon TCG Ascended Heroes Mini Tins \u2014 still on order, no changes",
+   "location": "Costco.com",
+   "status": "upcoming",
+   "notes": "AYoun1K 11:37 PM Dec 8: 'Tins still on order no changes.' Costco pins unchanged (yanyan 4:33 PM + Julia 4:37 PM Dec 8, $86.99, page live OOS, drop expected Wed Dec 9). Link is the pinned Costco product page.",
+   "link": "https://www.costco.com/p/-/2007495",
+   "createdAt": 1796801820000
+  },
+  {
+   "id": 923,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 out of stock cluster",
+   "location": "Santa Clara / Silver Creek / Albany / Shattuck / Whipple / Stonestown / Colma",
+   "status": "gone",
+   "notes": "Grouped OOS Dec 8 evening: Santa Clara 7:51 PM, Silver Creek 9:35 PM (no Pokemon), Albany 8:39 PM, Shattuck 9:02 PM, Whipple 7:13 PM and 10:19 PM, Stonestown 7:53 PM, Colma (posted as Colmar) 8:12 PM. No links in posts.",
+   "link": "",
+   "createdAt": 1796797140000
+  },
+  {
+   "id": 921,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG Battle Decks \u2014 about 10 left",
+   "location": "Pacific Commons, Fremont",
+   "status": "confirmed",
+   "notes": "Ghost 8:54 PM 'A few Battle decks at PAC'; ivysaur 9:48 PM photo, about 10 battle decks left at Pacific Commons Target; specific deck names not stated. No One Piece reported there in window except Cottle note. No link in posts.",
+   "link": "",
+   "createdAt": 1796795280000
+  },
+  {
+   "id": 917,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon TCG 30th Celebration UPC \u2014 orders shipping / in transit / arriving (Wave 1 + Wave 2)",
+   "location": "Costco.com / online orders",
+   "status": "spotted",
+   "notes": "Multiple members reporting UPC orders shipped/in transit/arriving Dec 8 evening (Delta G 7:21 PM, DrummerTurtwig 8:30 PM, neslie 8:34 PM, Eljefe88 8:35 PM, ILikeRed40 8:42 PM, enter 9:21 PM delayed, Hellz_Odin 9:33 PM, Ethnarg 9:39 PM delivery expected Dec 9, annakin arrived 7:12 PM). Also ABSK 7:36 PM Wave 2 order canceled, Ramen 7:57 PM order damaged in transit. Personal online orders, not in-store stock. No link in posts.",
+   "link": "",
+   "createdAt": 1796794740000
+  },
+  {
+   "id": 918,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Cynthia's Garchomp ex Premium Collection \u2014 1 found",
+   "location": "Cottle, San Jose",
+   "status": "confirmed",
+   "notes": "Fallen 8:05 PM Dec 8: found 1 Cynthia's Garchomp ex Premium Collection hiding at Cottle Target, $12.99 shelf tag visible in photo. Single unit only. No link in post.",
+   "link": "",
+   "createdAt": 1796789100000
+  },
+  {
+   "id": 920,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 all out of stock (Cottle restock wiped)",
+   "location": "Cottle, San Jose",
+   "status": "gone",
+   "notes": "diego 7:36 PM 'All pokemon oos now'; Fallen 7:51 PM photo of empty shelves at Cottle Target after the 5:25 PM vendor restock. No link in posts.",
+   "link": "",
+   "createdAt": 1796788260000
+  },
+  {
+   "id": 922,
+   "retailer": "Target",
+   "product": "NeeDoh Dumplings",
+   "location": "Tanforan, San Bruno (aisle 15)",
+   "status": "confirmed",
+   "notes": "Kitkat7 7:36 PM Dec 8: 'Tons of dumplings in Tanforan aisle 15' with photo \u2014 tons in stock. Post named only Tanforan aisle 15; Tanforan Target location. Price not legible. No link in post.",
+   "link": "",
+   "createdAt": 1796787360000
+  },
   {
    "id": 916,
    "retailer": "Target",
@@ -9131,6 +9201,36 @@
  ],
  "southBay": [
   {
+   "id": 923,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 out of stock cluster",
+   "location": "Santa Clara / Silver Creek / Albany / Shattuck / Whipple / Stonestown / Colma",
+   "status": "gone",
+   "notes": "Grouped OOS Dec 8 evening: Santa Clara 7:51 PM, Silver Creek 9:35 PM (no Pokemon), Albany 8:39 PM, Shattuck 9:02 PM, Whipple 7:13 PM and 10:19 PM, Stonestown 7:53 PM, Colma (posted as Colmar) 8:12 PM. No links in posts.",
+   "link": "",
+   "createdAt": 1796797140000
+  },
+  {
+   "id": 918,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Cynthia's Garchomp ex Premium Collection \u2014 1 found",
+   "location": "Cottle, San Jose",
+   "status": "confirmed",
+   "notes": "Fallen 8:05 PM Dec 8: found 1 Cynthia's Garchomp ex Premium Collection hiding at Cottle Target, $12.99 shelf tag visible in photo. Single unit only. No link in post.",
+   "link": "",
+   "createdAt": 1796789100000
+  },
+  {
+   "id": 920,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 all out of stock (Cottle restock wiped)",
+   "location": "Cottle, San Jose",
+   "status": "gone",
+   "notes": "diego 7:36 PM 'All pokemon oos now'; Fallen 7:51 PM photo of empty shelves at Cottle Target after the 5:25 PM vendor restock. No link in posts.",
+   "link": "",
+   "createdAt": 1796788260000
+  },
+  {
    "id": 908,
    "retailer": "Walmart",
    "product": "Pok\u00e9mon Sylveon and Greninja EX Tins",
@@ -9249,39 +9349,9 @@
    "notes": "Some Pok\u00e9mon TCG today; line starts 10, product sold at 11. No link in post.",
    "link": "",
    "createdAt": 1796665740000
-  },
-  {
-   "id": 838,
-   "retailer": "Barnes & Noble",
-   "product": "Pok\u00e9mon 30th",
-   "location": "Cupertino",
-   "status": "confirmed",
-   "notes": "Handful of Pok\u00e9mon 30th today; line from 10 AM, cards out 11 AM. Other South Bay Barnes had binder and tins per Julia. No link in post.",
-   "link": "",
-   "createdAt": 1796665200000
-  },
-  {
-   "id": 848,
-   "retailer": "Target",
-   "product": "NeeDoh (Fuzz Ball, Glitter cube, swirl cube, wow flake, Hello Kitty)",
-   "location": "Silver Creek, San Jose",
-   "status": "confirmed",
-   "notes": "NeeDoh in stock photo; limit 2 total enforced. No link in post.",
-   "link": "",
-   "createdAt": 1796656560000
-  },
-  {
-   "id": 818,
-   "retailer": "Costco",
-   "product": "Pok\u00e9mon Ascended Heroes 2-Pack Tins \u2014 name list forming for a drop",
-   "location": "Santa Clara",
-   "status": "spotted",
-   "notes": "zalis 10:16 PM: a name list for AH tins was being taken at Santa Clara Costco by a non-employee at the manager's request (manager didn't want people lined up). PSYduck 10:17 PM: people who had been at Sunnyvale moved to Santa Clara and made a list. zalis 10:19 PM: manager had people create their own list instead of sitting in line. No line count given. No link in post.",
-   "link": "",
-   "createdAt": 1796624160000
   }
  ],
  "counts": {
-  "total": 912
+  "total": 919
  }
 }
