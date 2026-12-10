@@ -1,13 +1,123 @@
 {
- "generatedAt": 1796871763610,
- "lastSweepAt": 1796869620000,
+ "generatedAt": 1796893341376,
+ "lastSweepAt": 1796888940000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. Afternoon window 12:43-6:43 PM Dec 9: no lines, chairs, wristbands or tickets reported for any counted store today. Bayfair Target restocked 1:33 PM and was still stocked at 5:12 PM \u2014 walk in, no line needed. SF Bandai OP18 had stock with no line at 1:09 PM (not a counted retailer). The next line-up opportunity is Target on Fri Dec 11: Manny (4:25 PM, confirmed with Excell) says Delta Reign sleeved boosters, 3-pack blisters and ETBs restock at opening (most stores 7 AM holiday hours, limits 1-2 per SKU), with a second drop Sun Dec 13 \u2014 plan for Dec 11, not tomorrow. Most other Targets reported OOS this afternoon (Mountain View, Cupertino, Coleman, Sunnyvale, Redwood City, Emeryville and more).",
+  "text": "Nothing worth lining up for right now. No line counts, people waiting, or wristband/ticket intel in the Dec 9 6:43 PM\u2013Dec 10 12:43 AM window. Only stock: Best Buy OP-18 boosters 1 per store at 7 stores (single stock-checker source), Best Buy Colma 30th battle decks at cashier, and online Costco/Pok\u00e9mon Center shipping/orders \u2014 none justify a line-up. Next known opportunity remains the Target Dec 11 Delta Reign drop (from the prior sweep, no new Dec 11 posts tonight).",
   "where": "",
-  "checkAt": 1796870580000
+  "checkAt": 1796892180000
  },
  "alerts": [
+  {
+   "id": 977,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG Delta Reign Elite Trainer Box",
+   "location": "Online / Target app",
+   "status": "confirmed",
+   "notes": "Drawing selected/won, $59.99, complete purchase by 9:00 AM PST Dec 10. apersiandude post Dec 9 11:49 PM. No link in post.",
+   "link": "",
+   "createdAt": 1796888940000
+  },
+  {
+   "id": 978,
+   "retailer": "Best Buy",
+   "product": "One Piece Card Game: The Dominance of God Booster Pack OP-18 (single booster, SKU 6693601)",
+   "location": "Colma, El Camino Real, San Rafael, Union City, Emeryville, Pinole + others",
+   "status": "confirmed",
+   "notes": "In stock 1 per store at Colma, El Camino Real, San Rafael, Slatten Ranch, Union City, Emeryville, Pinole. 0 at SF 13th & Harrison, Dublin, Blossom Hill, Vallejo, San Carlos, Milpitas, The Plant, Pleasant Hill, Soquel. Julia stock-checker scanned Dec 9 11:05 PM. Price not stated. No link in post.",
+   "link": "",
+   "createdAt": 1796887260000
+  },
+  {
+   "id": 979,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon TCG: Mega Evolution\u2013Phantasmal Flames Pok\u00e9mon Center Elite Trainer Box Bundle (BUNDLE1299)",
+   "location": "Pok\u00e9mon Center Online",
+   "status": "confirmed",
+   "notes": "In stock / ordered. Green.Girl747 Dec 9 10:39 PM order summary: $87.97 + $8.68 tax = $96.65, free shipping. Includes 30th Celebration Stemless Glasses, Card Sleeves & PF ETB Bundle. Note: some PKC items that day were phantom/no stock loaded. No link in Discord post.",
+   "link": "",
+   "createdAt": 1796884740000
+  },
+  {
+   "id": 983,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Cupertino",
+   "status": "gone",
+   "notes": "Sold out. minikai30 Dec 9 8:53 PM.",
+   "link": "",
+   "createdAt": 1796878380000
+  },
+  {
+   "id": 980,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon TCG UPC, Wave 1",
+   "location": "Costco Online",
+   "status": "confirmed",
+   "notes": "Shipped. chaoszcauser Dec 9 8:23 PM 'my upc wave 1 decline also shipped'. Which UPC not named. No link in Discord post.",
+   "link": "",
+   "createdAt": 1796876580000
+  },
+  {
+   "id": 976,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon TCG Ascended Heroes tins",
+   "location": "Costco Online",
+   "status": "confirmed",
+   "notes": "In transit / shipping. hbbkinko Dec 9 8:21 PM 'AH tins already shipping', corroborated daiane8p 8:50 PM and AYoung1K Dec 10 12:26 AM 'tins still on order'. No link in Discord post.",
+   "link": "",
+   "createdAt": 1796876460000
+  },
+  {
+   "id": 982,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG 30th Celebration Battle Deck (Umbreon ex)",
+   "location": "Colma",
+   "status": "confirmed",
+   "notes": "In stock, held at cashier - ask the cashier; thread confirms only battle decks. InkByPush Dec 9 7:50 PM. Price not stated.",
+   "link": "",
+   "createdAt": 1796874600000
+  },
+  {
+   "id": 981,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Hillsdale, San Mateo",
+   "status": "gone",
+   "notes": "Sold out. Fallen Dec 9 7:48 PM.",
+   "link": "",
+   "createdAt": 1796874480000
+  },
+  {
+   "id": 985,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Colma",
+   "status": "gone",
+   "notes": "Sold out. FriedChicken Dec 9 7:25 PM (photo).",
+   "link": "",
+   "createdAt": 1796873100000
+  },
+  {
+   "id": 986,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Cottle, San Jose",
+   "status": "gone",
+   "notes": "Sold out. diego Dec 9 6:57 PM, photo of empty shelves; product not named in text.",
+   "link": "",
+   "createdAt": 1796871420000
+  },
+  {
+   "id": 984,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Hesperian, San Lorenzo",
+   "status": "gone",
+   "notes": "No stock / sold out. uN_faD3 Dec 9 6:49 PM (photo; product not named in text).",
+   "link": "",
+   "createdAt": 1796870940000
+  },
   {
    "id": 966,
    "retailer": "Target",
@@ -9721,6 +9831,26 @@
  ],
  "southBay": [
   {
+   "id": 983,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Cupertino",
+   "status": "gone",
+   "notes": "Sold out. minikai30 Dec 9 8:53 PM.",
+   "link": "",
+   "createdAt": 1796878380000
+  },
+  {
+   "id": 986,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Cottle, San Jose",
+   "status": "gone",
+   "notes": "Sold out. diego Dec 9 6:57 PM, photo of empty shelves; product not named in text.",
+   "link": "",
+   "createdAt": 1796871420000
+  },
+  {
    "id": 971,
    "retailer": "Target",
    "product": "Pok\u00e9mon TCG \u2014 out of stock",
@@ -9849,29 +9979,9 @@
    "notes": "Aaron 7:11 AM Dec 9. No price/link in post.",
    "link": "",
    "createdAt": 1796829060000
-  },
-  {
-   "id": 943,
-   "retailer": "Target",
-   "product": "One Piece EB05 Gift Sets \u2014 lots at opening, later OOS; Delta Reign ETBs/bundles also at opening",
-   "location": "Cupertino",
-   "status": "confirmed",
-   "notes": "Lilaznkid567 7:05 AM Dec 9 (server 2): lots of OP EB05 Gift Sets, few DLR ETBs/bundles at opening, thread later said OOS. CheNsTa 7:08 AM: 6 in line at Cupertino for One Piece. No price stated, no link in post.",
-   "link": "",
-   "createdAt": 1796828700000
-  },
-  {
-   "id": 928,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 line forming (product not specified)",
-   "location": "Cupertino",
-   "status": "spotted",
-   "notes": "Tatsu 6:24 AM Dec 9: 6 in line at Cupertino Target; CheNsTa 6:42 AM: 8 now (also #south-bay-chat 6:41 AM). Product not specified. No link in post.",
-   "link": "",
-   "createdAt": 1796827320000
   }
  ],
  "counts": {
-  "total": 971
+  "total": 982
  }
 }
