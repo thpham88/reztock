@@ -1,13 +1,53 @@
 {
- "generatedAt": 1796893341376,
- "lastSweepAt": 1796888940000,
+ "generatedAt": 1796914539954,
+ "lastSweepAt": 1796913540000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. No line counts, people waiting, or wristband/ticket intel in the Dec 9 6:43 PM\u2013Dec 10 12:43 AM window. Only stock: Best Buy OP-18 boosters 1 per store at 7 stores (single stock-checker source), Best Buy Colma 30th battle decks at cashier, and online Costco/Pok\u00e9mon Center shipping/orders \u2014 none justify a line-up. Next known opportunity remains the Target Dec 11 Delta Reign drop (from the prior sweep, no new Dec 11 posts tonight).",
+  "text": "Nothing worth lining up for right now. Only line intel in the Dec 10 12:43-6:43 AM window: Vacaville Target 1 (or 2?) in line at 5:45 AM, product not named and no wristband/ticket intel \u2014 too thin to act on. Other findings were Walmart online drawing wins only (Mega Evolution tins, Ascended Heroes tins). No One Piece or NeeDoh stock. Next known: Walmart drawing today Dec 10 2-3 PM (esp. One Piece, per Dec 9 post) and Target Dec 11 drop.",
   "where": "",
-  "checkAt": 1796892180000
+  "checkAt": 1796913780000
  },
  "alerts": [
+  {
+   "id": 990,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon Ascended Heroes Tins \u2014 Walmart drawing win",
+   "location": "Walmart.com (online drawing)",
+   "status": "confirmed",
+   "notes": "Renomus 6:39 AM Dec 10: won Ascended Heroes Tins in Walmart drawing, paid $33 vs $24 MSRP (after tax) per poster. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1796913540000
+  },
+  {
+   "id": 989,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon Tins \u2014 Walmart drawing wins (products not named in text)",
+   "location": "Walmart.com (online drawing)",
+   "status": "confirmed",
+   "notes": "Drawing results out 6:05-6:07 AM Dec 10: postal007 (tin x3, delivery by Dec 22), 21Soup, mdizzle415 all posted order screenshots/wins; products not named in post text. No link in the Discord posts.",
+   "link": "",
+   "createdAt": 1796911500000
+  },
+  {
+   "id": 987,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon \u2014 product not named, line forming",
+   "location": "Vacaville",
+   "status": "spotted",
+   "notes": "Rafureshia 5:45 AM Dec 10: 1 (or 2?) in line at Vacaville Target, photo of storefront. Thread asked 'What for' \u2014 no product, wristband, ticket, or opening time stated. No link in post.",
+   "link": "",
+   "createdAt": 1796910300000
+  },
+  {
+   "id": 988,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon Mega Evolution Tins \u2014 Walmart drawing win",
+   "location": "Walmart.com (online drawing)",
+   "status": "confirmed",
+   "notes": "Green.Girl747 5:41 AM Dec 10: husband got the Mega Evolution tins from Walmart drawing, CC charged. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1796910060000
+  },
   {
    "id": 977,
    "retailer": "Target",
@@ -9982,6 +10022,6 @@
   }
  ],
  "counts": {
-  "total": 982
+  "total": 986
  }
 }
