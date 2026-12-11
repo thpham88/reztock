@@ -1,13 +1,173 @@
 {
- "generatedAt": 1796958042740,
- "lastSweepAt": 1796955780000,
+ "generatedAt": 1796979558199,
+ "lastSweepAt": 1796978040000,
  "verdict": {
-  "lineUp": false,
-  "text": "Nothing worth lining up for right now. No line counts, chairs, wristbands or tickets reported at any counted store in the 12:43\u20136:43 PM window. All South Bay Targets checked were OOS (Cupertino, Westgate, Plant, McKee, Story). Best Buy Tracy had 20+ Perfect Order ETBs at 5:08 PM but that's a long drive with no line intel, and Costco.com Perfect Order 2-pack was still available online at 6:02 PM with no queue \u2014 buy online instead. Target has a vague Dec 11 drop heads-up (products not named), not a confirmed line-up target.",
-  "where": "",
-  "checkAt": 1796956980000
+  "lineUp": true,
+  "text": "LINE UP \u2014 Target Dec 11 in-store drop is worth lining up for. Evidence: Manny's 8:13 PM Dec 10 drop list (30th, Delta Reign, Ascended Heroes, Prismatic ETBs, plus One Piece IB-09/IB-10 at $23.99) based on pallets seen, and lines already forming at two stores \u2014 Plant Target (San Jose) 9 people deep at 11:55 PM, Sunnyvale Target 5 people at 12:34 AM. No wristband/ticket intel. Lines are still short, so arriving early at Plant or Sunnyvale is the play.",
+  "where": "Target Plant, San Jose (9 in line 11:55 PM) and Target Sunnyvale (5 in line 12:34 AM) \u2014 Dec 11 drop",
+  "checkAt": 1796978580000
  },
  "alerts": [
+  {
+   "id": 1068,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Dec 11 drop line forming, 5 people",
+   "location": "Sunnyvale",
+   "status": "spotted",
+   "notes": "KhmerHulk408 12:34 AM Dec 11: 5 people at Sunnyvale Target; Yuenlings 12:40 AM forwarded Manny's Dec 11 drop list into the thread, confirming line is for that drop. No link in post.",
+   "link": "",
+   "createdAt": 1796978040000
+  },
+  {
+   "id": 1073,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Dec 11 drop line forming, 9 people",
+   "location": "Plant, San Jose",
+   "status": "spotted",
+   "notes": "!alo 11:55 PM Dec 10: Plant Target line 9 people deep (secondhand, 'per homie'), for Dec 11 Target drop. No link in post.",
+   "link": "",
+   "createdAt": 1796975700000
+  },
+  {
+   "id": 1064,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 sold out",
+   "location": "Santa Clara",
+   "status": "gone",
+   "notes": "ATA1 11:06 PM Dec 10: Santa Clara OOS, photo only \u2014 second independent Santa Clara OOS report that evening. No link in post.",
+   "link": "",
+   "createdAt": 1796972760000
+  },
+  {
+   "id": 1065,
+   "retailer": "Target",
+   "product": "Cynthia's Garchomp ex Premium Collection \u2014 1 left",
+   "location": "Coleman, San Jose",
+   "status": "spotted",
+   "notes": "Evvee143 10:47 PM Dec 10: 1 left at Coleman. Matches Dec 11 drop list item $44.99. No link in post.",
+   "link": "",
+   "createdAt": 1796971620000
+  },
+  {
+   "id": 1066,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 sold out",
+   "location": "Santa Clara",
+   "status": "gone",
+   "notes": "echung 10:10 PM Dec 10: Santa Clara OOS besides some Olivia Rodrigo cards. No link in post.",
+   "link": "",
+   "createdAt": 1796969400000
+  },
+  {
+   "id": 1071,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon Perfect Order ETBs and Delta Reign checklane blisters",
+   "location": "Martinez",
+   "status": "spotted",
+   "notes": "fiscallymoist 9:09 PM Dec 10: in stock at Martinez, photo only; corroborated by Rafureshia 12:50 PM same store/items (pre-window). No link in post.",
+   "link": "",
+   "createdAt": 1796965740000
+  },
+  {
+   "id": 1074,
+   "retailer": "Best Buy",
+   "product": "One Piece item (name not given \u2014 Nami card/frame in photo)",
+   "location": "Colma",
+   "status": "spotted",
+   "notes": "have a bug 8:31 PM Dec 10 photo at Colma Best Buy shows a One Piece item; exact name and price not posted, members asked what it is. No link in post.",
+   "link": "",
+   "createdAt": 1796963460000
+  },
+  {
+   "id": 1070,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon Perfect Order ETB and battle deck",
+   "location": "Colma",
+   "status": "spotted",
+   "notes": "have a bug 8:31 PM Dec 10: PO ETB and battle deck in stock at Colma, photo only; Julia forwarded 8:32 PM. No price, no link in post.",
+   "link": "",
+   "createdAt": 1796963460000
+  },
+  {
+   "id": 1063,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Dec 11 in-store drop, full expected list (30th, Delta Reign, Ascended Heroes, Prismatic ETBs)",
+   "location": "Bay Area stores",
+   "status": "upcoming",
+   "notes": "Manny 8:13 PM Dec 10 planned drop list: 30th Greninja $29.99, Binder $39.99, Mew/Mewtwo Figure $39.99, Ditto Premium $49.99, Mini Tin $12.99, Delta Reign ETB $59.99, Bundle $31.99, Sleeved $4.99, Garchomp Premium $44.99, FP IC S3 $17.99, AH Tech Sticker $19.99, DR 3-pack $14.99; Prismatic ETBs added 9:36 PM. Based on pallets seen. No link in post.",
+   "link": "",
+   "createdAt": 1796962380000
+  },
+  {
+   "id": 1059,
+   "retailer": "Target",
+   "product": "One Piece Illustration Box IB-10 (Shanks & Benn.Beckman) and IB-09 (Sanji & Pudding) \u2014 Dec 11 drop",
+   "location": "Bay Area stores",
+   "status": "upcoming",
+   "notes": "Manny 8:13 PM Dec 10 drop list: IB-10 and IB-09 at Target $23.99 each (MSRP $22.99, ~4% over \u2014 within report band). No link in post.",
+   "link": "",
+   "createdAt": 1796962380000
+  },
+  {
+   "id": 1060,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 sold out",
+   "location": "Sunnyvale",
+   "status": "gone",
+   "notes": "hozat 7:46 PM Dec 10: Sunnyvale OOS for Pok\u00e9mon; MTG boosters still in stock. No link in post.",
+   "link": "",
+   "createdAt": 1796960760000
+  },
+  {
+   "id": 1061,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 sold out",
+   "location": "Westgate, San Jose",
+   "status": "gone",
+   "notes": "PokeHobby2021 7:39 PM Dec 10: Westgate OOS, photo only. No link in post.",
+   "link": "",
+   "createdAt": 1796960340000
+  },
+  {
+   "id": 1062,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon TCG Elite Trainer Box + Booster Bundle: Mega Evolution \u2014 Perfect Order 2-Pack",
+   "location": "Costco.com (online)",
+   "status": "confirmed",
+   "notes": "Julia 6:56 PM Dec 10: 'PO on Costco still available' $124.99, Item 2007493. Link from tintintin79 reply in same thread. Limit intel #costco: 1 per 7 days per membership (Julia 7:54 PM); repeat orders cancelled (sf911 7:49 PM).",
+   "link": "https://www.costco.com/p/-pokemon-tcg-elite-trainer-box-booster-bundle-mega-evolution---perfect-order-2-pack/4201042378",
+   "createdAt": 1796957760000
+  },
+  {
+   "id": 1067,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 sold out",
+   "location": "Fremont Hub",
+   "status": "gone",
+   "notes": "hzy 6:55 PM Dec 10: Fremont Hub OOS, photo only. No link in post.",
+   "link": "",
+   "createdAt": 1796957700000
+  },
+  {
+   "id": 1072,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon Perfect Order / UPC / Ascended Heroes tins \u2014 wave-2 orders in transit/delivered",
+   "location": "Costco.com (online)",
+   "status": "spotted",
+   "notes": "Multiple members 6:52-9:30 PM Dec 10: PO/UPC/AH tin orders in transit (Lathrop/Oakland/Illinois), delivery due Dec 11; DrummerTurtwig 9:30 PM UPCs arrived. Personal orders, not shelf stock. No link in posts.",
+   "link": "",
+   "createdAt": 1796957520000
+  },
+  {
+   "id": 1069,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 sold out",
+   "location": "BP Target (as posted)",
+   "status": "gone",
+   "notes": "TaiwanPride 6:50 PM Dec 10: 'BP target' OOS, only riftbound and yugioh left, photo only. Store not further identified. No link in post.",
+   "link": "",
+   "createdAt": 1796957400000
+  },
   {
    "id": 1038,
    "retailer": "Walmart",
@@ -10551,6 +10711,76 @@
  ],
  "southBay": [
   {
+   "id": 1068,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Dec 11 drop line forming, 5 people",
+   "location": "Sunnyvale",
+   "status": "spotted",
+   "notes": "KhmerHulk408 12:34 AM Dec 11: 5 people at Sunnyvale Target; Yuenlings 12:40 AM forwarded Manny's Dec 11 drop list into the thread, confirming line is for that drop. No link in post.",
+   "link": "",
+   "createdAt": 1796978040000
+  },
+  {
+   "id": 1073,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Dec 11 drop line forming, 9 people",
+   "location": "Plant, San Jose",
+   "status": "spotted",
+   "notes": "!alo 11:55 PM Dec 10: Plant Target line 9 people deep (secondhand, 'per homie'), for Dec 11 Target drop. No link in post.",
+   "link": "",
+   "createdAt": 1796975700000
+  },
+  {
+   "id": 1064,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 sold out",
+   "location": "Santa Clara",
+   "status": "gone",
+   "notes": "ATA1 11:06 PM Dec 10: Santa Clara OOS, photo only \u2014 second independent Santa Clara OOS report that evening. No link in post.",
+   "link": "",
+   "createdAt": 1796972760000
+  },
+  {
+   "id": 1065,
+   "retailer": "Target",
+   "product": "Cynthia's Garchomp ex Premium Collection \u2014 1 left",
+   "location": "Coleman, San Jose",
+   "status": "spotted",
+   "notes": "Evvee143 10:47 PM Dec 10: 1 left at Coleman. Matches Dec 11 drop list item $44.99. No link in post.",
+   "link": "",
+   "createdAt": 1796971620000
+  },
+  {
+   "id": 1066,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 sold out",
+   "location": "Santa Clara",
+   "status": "gone",
+   "notes": "echung 10:10 PM Dec 10: Santa Clara OOS besides some Olivia Rodrigo cards. No link in post.",
+   "link": "",
+   "createdAt": 1796969400000
+  },
+  {
+   "id": 1060,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 sold out",
+   "location": "Sunnyvale",
+   "status": "gone",
+   "notes": "hozat 7:46 PM Dec 10: Sunnyvale OOS for Pok\u00e9mon; MTG boosters still in stock. No link in post.",
+   "link": "",
+   "createdAt": 1796960760000
+  },
+  {
+   "id": 1061,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 sold out",
+   "location": "Westgate, San Jose",
+   "status": "gone",
+   "notes": "PokeHobby2021 7:39 PM Dec 10: Westgate OOS, photo only. No link in post.",
+   "link": "",
+   "createdAt": 1796960340000
+  },
+  {
    "id": 1054,
    "retailer": "Target",
    "product": "Pok\u00e9mon TCG \u2014 sold out",
@@ -10629,79 +10859,9 @@
    "notes": "Rafureshia 10:13 AM Dec 10 sign: OP in stock, line starts at 10 (9 in line 10:32 AM); CheNsTa 11:25 AM OP18 DP left; josephian98 11:50 AM: 1 box of DP there. No price, no link in post.",
    "link": "",
    "createdAt": 1796926380000
-  },
-  {
-   "id": 1010,
-   "retailer": "Barnes & Noble",
-   "product": "Pok\u00e9mon \u2014 2 Delta Reign ETBs + 9 30th Celebration Booster Bundles",
-   "location": "Cupertino",
-   "status": "confirmed",
-   "notes": "Rafureshia 10:13 AM Dec 10 sign: very limited Pok\u00e9mon, line starts at 10; CheNsTa 10:32 AM '9 here' (9 in line), 11:26 AM: only 2 DLR ETBs and 9 30th booster bundles. No link in post.",
-   "link": "",
-   "createdAt": 1796926380000
-  },
-  {
-   "id": 1019,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon \u2014 sold out",
-   "location": "Santa Clara",
-   "status": "gone",
-   "notes": "Ben_affleck612 10:10 AM Dec 10: 'Pok\u00e9mon OOS, but they have Yu-Gi-Oh & Digimon.' No link in post.",
-   "link": "",
-   "createdAt": 1796926200000
-  },
-  {
-   "id": 1007,
-   "retailer": "Barnes & Noble",
-   "product": "Pok\u00e9mon Cards \u2014 in stock today (product unspecified)",
-   "location": "Gilroy",
-   "status": "confirmed",
-   "notes": "Rafureshia 9:59 AM Dec 10, store sign: 'YES, we have Pokemon Cards today!' Product not specified. No link in post.",
-   "link": "",
-   "createdAt": 1796925540000
-  },
-  {
-   "id": 1013,
-   "retailer": "Barnes & Noble",
-   "product": "Pok\u00e9mon Delta Reign singles \u2014 lots in stock",
-   "location": "Los Gatos",
-   "status": "confirmed",
-   "notes": "Rafureshia 9:53 AM Dec 10, store sign photo: 'a lot of delta reign singles' today. No price, no link in post.",
-   "link": "",
-   "createdAt": 1796925180000
-  },
-  {
-   "id": 1011,
-   "retailer": "Barnes & Noble",
-   "product": "One Piece \u2014 single pack in stock",
-   "location": "Los Gatos",
-   "status": "confirmed",
-   "notes": "Rafureshia 9:53 AM Dec 10, store sign: 'a single pack of one piece' today. No price, no link in post.",
-   "link": "",
-   "createdAt": 1796925180000
-  },
-  {
-   "id": 1025,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon CR sleeves (x4) + CR blister (x1) \u2014 in stock",
-   "location": "Westgate, San Jose",
-   "status": "confirmed",
-   "notes": "7:25 AM Dec 10 #south-bay-restocks: '4 CR sleeves and 1 CR blister' in stock (author not verified in sweep notes). No link in post.",
-   "link": "",
-   "createdAt": 1796916300000
-  },
-  {
-   "id": 1022,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon Delta Reign Bundles and Tins \u2014 in stock, no line",
-   "location": "Landess Ave, San Jose",
-   "status": "confirmed",
-   "notes": "Unc J0nten 7:19 AM Dec 10: 'has delta Reign Bundles and Tins. No line.' No link in post.",
-   "link": "",
-   "createdAt": 1796915940000
   }
  ],
  "counts": {
-  "total": 1054
+  "total": 1070
  }
 }
