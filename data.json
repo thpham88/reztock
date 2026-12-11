@@ -1,13 +1,403 @@
 {
- "generatedAt": 1796979558199,
- "lastSweepAt": 1796978040000,
+ "generatedAt": 1797001810212,
+ "lastSweepAt": 1797000180000,
  "verdict": {
   "lineUp": true,
-  "text": "LINE UP \u2014 Target Dec 11 in-store drop is worth lining up for. Evidence: Manny's 8:13 PM Dec 10 drop list (30th, Delta Reign, Ascended Heroes, Prismatic ETBs, plus One Piece IB-09/IB-10 at $23.99) based on pallets seen, and lines already forming at two stores \u2014 Plant Target (San Jose) 9 people deep at 11:55 PM, Sunnyvale Target 5 people at 12:34 AM. No wristband/ticket intel. Lines are still short, so arriving early at Plant or Sunnyvale is the play.",
-  "where": "Target Plant, San Jose (9 in line 11:55 PM) and Target Sunnyvale (5 in line 12:34 AM) \u2014 Dec 11 drop",
-  "checkAt": 1796978580000
+  "text": "LINE UP \u2014 go now only to the shortest lines for Target's Dec 11 drop (7 AM opening). Evidence: lines formed at 36+ Targets overnight; longest Colma ~50, Tanforan 45, Holger 40, Slatten Ranch 40+, Cupertino 30+, Walnut Creek 30+. Shortest nearby: Story Road 11 (first arrival 1:30 AM), Santa Clara 13, Metreon 15 with employee-confirmed Pokemon + One Piece IB-09/IB-10, Coleman 22 with manager counting the line. Most other South Bay lines are 17-40, so joining those now is likely too late. No wristband/ticket intel; limit 2 per SKU reported at Tanforan.",
+  "where": "Target Story Road, San Jose (11 in line 6:02 AM) and Target Santa Clara (13 at 5:56 AM) \u2014 shortest South Bay lines; Target Metreon SF (15, OP confirmed)",
+  "checkAt": 1797000180000
  },
  "alerts": [
+  {
+   "id": 1077,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Cupertino",
+   "status": "spotted",
+   "notes": "Line forming: 3 at 1:09 AM, growing to 30+ by 6:41 AM. 7 AM opening. No link in post.",
+   "link": "",
+   "createdAt": 1797000180000
+  },
+  {
+   "id": 1093,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Masonic, San Francisco",
+   "status": "spotted",
+   "notes": "Line forming: 10 at 6:41 AM. No link.",
+   "link": "",
+   "createdAt": 1797000060000
+  },
+  {
+   "id": 1097,
+   "retailer": "Target",
+   "product": "One Piece Illustration Box IB-09 / IB-10",
+   "location": "Metreon, San Francisco",
+   "status": "confirmed",
+   "notes": "Line forming: 15 at 6:38 AM, employee confirmed Pokemon and OP. IB-09/IB-10 $23.99 vs $22.99 MSRP, within 10% band.",
+   "link": "",
+   "createdAt": 1796999880000
+  },
+  {
+   "id": 1095,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Metreon, San Francisco",
+   "status": "confirmed",
+   "notes": "Line forming: 2 at 5:29 AM, 15 by 6:38 AM. Employee confirmed Pokemon and One Piece stock. No link.",
+   "link": "",
+   "createdAt": 1796999880000
+  },
+  {
+   "id": 1079,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Mountain View",
+   "status": "spotted",
+   "notes": "Line forming: about 10 at 1:56 AM, 22ish by ~6:38 AM. 7 AM opening. No link in post.",
+   "link": "",
+   "createdAt": 1796999880000
+  },
+  {
+   "id": 1083,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Story Road, San Jose",
+   "status": "spotted",
+   "notes": "Line forming: 11 at 6:02 AM. First person arrived 1:30 AM per 6:37 AM post. No link.",
+   "link": "",
+   "createdAt": 1796999820000
+  },
+  {
+   "id": 1113,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Fairfield",
+   "status": "spotted",
+   "notes": "Line: about 30 at 6:36 AM. No link.",
+   "link": "",
+   "createdAt": 1796999760000
+  },
+  {
+   "id": 1108,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Phill",
+   "status": "spotted",
+   "notes": "Line: about 20 at 6:31 AM at Phill Target (as posted). No link.",
+   "link": "",
+   "createdAt": 1796999460000
+  },
+  {
+   "id": 1078,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Holger, San Jose",
+   "status": "spotted",
+   "notes": "Line forming: 9 at 4:33 AM, 40 by ~6:30 AM. 7 AM opening. No link in post.",
+   "link": "",
+   "createdAt": 1796999400000
+  },
+  {
+   "id": 1109,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Slatten Ranch, Antioch",
+   "status": "spotted",
+   "notes": "Line: around 40+ at 6:24 AM. No link.",
+   "link": "",
+   "createdAt": 1796999040000
+  },
+  {
+   "id": 1089,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Hillsdale, San Jose",
+   "status": "spotted",
+   "notes": "Line forming: about 20 at 6:20 AM. No link.",
+   "link": "",
+   "createdAt": 1796998800000
+  },
+  {
+   "id": 1081,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Silver Creek, San Jose",
+   "status": "spotted",
+   "notes": "Line forming: 12 at 5:52 AM, 20+ by 6:20 AM. No link.",
+   "link": "",
+   "createdAt": 1796998800000
+  },
+  {
+   "id": 1082,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Morgan Hill",
+   "status": "spotted",
+   "notes": "Line forming: 10 at 6:15 AM. No link.",
+   "link": "",
+   "createdAt": 1796998500000
+  },
+  {
+   "id": 1107,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Fremont Hub",
+   "status": "spotted",
+   "notes": "Line: around 13 at 6:14 AM. No link.",
+   "link": "",
+   "createdAt": 1796998440000
+  },
+  {
+   "id": 1086,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Coleman, Santa Clara",
+   "status": "confirmed",
+   "notes": "Line forming: 12 at 5:16 AM, 22 by 6:14 AM. Manager counted line ~6:12 AM, taken as confirmation of stock; Heavy Hitters/UPCs allegedly. No link.",
+   "link": "",
+   "createdAt": 1796998440000
+  },
+  {
+   "id": 1090,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "wl",
+   "status": "spotted",
+   "notes": "Line forming: 3 at 4:39 AM at 'wl' Target (as posted), 15 by ~6:13 AM. No link.",
+   "link": "",
+   "createdAt": 1796998380000
+  },
+  {
+   "id": 1098,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Albany",
+   "status": "spotted",
+   "notes": "Line forming: 11+ at 5:18 AM, 16 by 6:07 AM. No link.",
+   "link": "",
+   "createdAt": 1796998020000
+  },
+  {
+   "id": 1092,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG Delta Reign sleeved booster \u2014 Target Dec 11 drop",
+   "location": "Tanforan",
+   "status": "spotted",
+   "notes": "Line forming: 12 at 3:55 AM, 45 by 6:03 AM. Limit 2 per SKU; Delta Reign sleeved booster named. No link.",
+   "link": "",
+   "createdAt": 1796997780000
+  },
+  {
+   "id": 1112,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Vallejo",
+   "status": "spotted",
+   "notes": "Line: about 15+ at 5:59 AM. No link.",
+   "link": "",
+   "createdAt": 1796997540000
+  },
+  {
+   "id": 1106,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Walnut Creek",
+   "status": "spotted",
+   "notes": "Line: 30+ at 5:56 AM. No link.",
+   "link": "",
+   "createdAt": 1796997360000
+  },
+  {
+   "id": 1084,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Santa Clara",
+   "status": "spotted",
+   "notes": "Line forming: 13 at 5:56 AM. No link.",
+   "link": "",
+   "createdAt": 1796997360000
+  },
+  {
+   "id": 1087,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Colma",
+   "status": "spotted",
+   "notes": "Line forming: 10 at 2:45 AM, 25 at 4:28 AM, close to 50 by ~5:51 AM. No link.",
+   "link": "",
+   "createdAt": 1796997060000
+  },
+  {
+   "id": 1105,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "San Rafael",
+   "status": "spotted",
+   "notes": "Line: about 15 at 5:49 AM. No link.",
+   "link": "",
+   "createdAt": 1796996940000
+  },
+  {
+   "id": 1085,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Westgate, San Jose",
+   "status": "spotted",
+   "notes": "Line forming: 20 at 5:43 AM. 7 AM opening. No link.",
+   "link": "",
+   "createdAt": 1796996580000
+  },
+  {
+   "id": 1110,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Amador",
+   "status": "spotted",
+   "notes": "Line: around 10 at 5:37 AM. No link.",
+   "link": "",
+   "createdAt": 1796996220000
+  },
+  {
+   "id": 1103,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Hesperian",
+   "status": "spotted",
+   "notes": "Line: about 10 at 5:37 AM. No link.",
+   "link": "",
+   "createdAt": 1796996220000
+  },
+  {
+   "id": 1104,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "SR",
+   "status": "spotted",
+   "notes": "Line: 18 at 5:29 AM at SR Target (as posted). No link.",
+   "link": "",
+   "createdAt": 1796995740000
+  },
+  {
+   "id": 1101,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Whipple",
+   "status": "spotted",
+   "notes": "Line: 10 people + 2 ghost chairs at 5:26 AM. No link.",
+   "link": "",
+   "createdAt": 1796995560000
+  },
+  {
+   "id": 1099,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Pac",
+   "status": "spotted",
+   "notes": "Line: 20+ at 5:26 AM at Pac Target (as posted). No link.",
+   "link": "",
+   "createdAt": 1796995560000
+  },
+  {
+   "id": 1100,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "East Dublin",
+   "status": "spotted",
+   "notes": "Line: around 17 at 5:22 AM. No link.",
+   "link": "",
+   "createdAt": 1796995320000
+  },
+  {
+   "id": 1102,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "A Street, Hayward",
+   "status": "spotted",
+   "notes": "Line: 10 at 5:20 AM. No link.",
+   "link": "",
+   "createdAt": 1796995200000
+  },
+  {
+   "id": 1096,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Emeryville",
+   "status": "spotted",
+   "notes": "Line forming: 15+ at 5:20 AM. No link.",
+   "link": "",
+   "createdAt": 1796995200000
+  },
+  {
+   "id": 1094,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Redwood City",
+   "status": "spotted",
+   "notes": "Line forming: 15 at 5:13 AM. No link.",
+   "link": "",
+   "createdAt": 1796994780000
+  },
+  {
+   "id": 1080,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Landess, San Jose",
+   "status": "spotted",
+   "notes": "Line forming: 18 at 4:57 AM, around half ghost chairs. 7 AM opening. No link in post.",
+   "link": "",
+   "createdAt": 1796993820000
+  },
+  {
+   "id": 1075,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Cottle, San Jose",
+   "status": "spotted",
+   "notes": "Line forming: 8 at 1:08 AM, 17 by ~4:49 AM. 7 AM opening. No link in post.",
+   "link": "",
+   "createdAt": 1796993340000
+  },
+  {
+   "id": 1076,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Oakridge, San Jose",
+   "status": "spotted",
+   "notes": "Line forming: 10 ghost chairs at 4:36 AM. 7 AM opening. No link in post.",
+   "link": "",
+   "createdAt": 1796992560000
+  },
+  {
+   "id": 1091,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "BP",
+   "status": "spotted",
+   "notes": "Line forming: 12 at 3:25 AM at BP Target (as posted). No link.",
+   "link": "",
+   "createdAt": 1796988300000
+  },
+  {
+   "id": 1088,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Serra",
+   "status": "spotted",
+   "notes": "Line forming: about 20 at 2:37 AM. No link.",
+   "link": "",
+   "createdAt": 1796985420000
+  },
+  {
+   "id": 1111,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Sisk Rd",
+   "status": "spotted",
+   "notes": "Line: 6 at 2:10 AM \u2014 shortest line in window. No link.",
+   "link": "",
+   "createdAt": 1796983800000
+  },
   {
    "id": 1068,
    "retailer": "Target",
@@ -10711,6 +11101,136 @@
  ],
  "southBay": [
   {
+   "id": 1077,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Cupertino",
+   "status": "spotted",
+   "notes": "Line forming: 3 at 1:09 AM, growing to 30+ by 6:41 AM. 7 AM opening. No link in post.",
+   "link": "",
+   "createdAt": 1797000180000
+  },
+  {
+   "id": 1079,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Mountain View",
+   "status": "spotted",
+   "notes": "Line forming: about 10 at 1:56 AM, 22ish by ~6:38 AM. 7 AM opening. No link in post.",
+   "link": "",
+   "createdAt": 1796999880000
+  },
+  {
+   "id": 1083,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Story Road, San Jose",
+   "status": "spotted",
+   "notes": "Line forming: 11 at 6:02 AM. First person arrived 1:30 AM per 6:37 AM post. No link.",
+   "link": "",
+   "createdAt": 1796999820000
+  },
+  {
+   "id": 1078,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Holger, San Jose",
+   "status": "spotted",
+   "notes": "Line forming: 9 at 4:33 AM, 40 by ~6:30 AM. 7 AM opening. No link in post.",
+   "link": "",
+   "createdAt": 1796999400000
+  },
+  {
+   "id": 1089,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Hillsdale, San Jose",
+   "status": "spotted",
+   "notes": "Line forming: about 20 at 6:20 AM. No link.",
+   "link": "",
+   "createdAt": 1796998800000
+  },
+  {
+   "id": 1081,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Silver Creek, San Jose",
+   "status": "spotted",
+   "notes": "Line forming: 12 at 5:52 AM, 20+ by 6:20 AM. No link.",
+   "link": "",
+   "createdAt": 1796998800000
+  },
+  {
+   "id": 1082,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Morgan Hill",
+   "status": "spotted",
+   "notes": "Line forming: 10 at 6:15 AM. No link.",
+   "link": "",
+   "createdAt": 1796998500000
+  },
+  {
+   "id": 1086,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Coleman, Santa Clara",
+   "status": "confirmed",
+   "notes": "Line forming: 12 at 5:16 AM, 22 by 6:14 AM. Manager counted line ~6:12 AM, taken as confirmation of stock; Heavy Hitters/UPCs allegedly. No link.",
+   "link": "",
+   "createdAt": 1796998440000
+  },
+  {
+   "id": 1084,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Santa Clara",
+   "status": "spotted",
+   "notes": "Line forming: 13 at 5:56 AM. No link.",
+   "link": "",
+   "createdAt": 1796997360000
+  },
+  {
+   "id": 1085,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Westgate, San Jose",
+   "status": "spotted",
+   "notes": "Line forming: 20 at 5:43 AM. 7 AM opening. No link.",
+   "link": "",
+   "createdAt": 1796996580000
+  },
+  {
+   "id": 1080,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Landess, San Jose",
+   "status": "spotted",
+   "notes": "Line forming: 18 at 4:57 AM, around half ghost chairs. 7 AM opening. No link in post.",
+   "link": "",
+   "createdAt": 1796993820000
+  },
+  {
+   "id": 1075,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Cottle, San Jose",
+   "status": "spotted",
+   "notes": "Line forming: 8 at 1:08 AM, 17 by ~4:49 AM. 7 AM opening. No link in post.",
+   "link": "",
+   "createdAt": 1796993340000
+  },
+  {
+   "id": 1076,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "location": "Oakridge, San Jose",
+   "status": "spotted",
+   "notes": "Line forming: 10 ghost chairs at 4:36 AM. 7 AM opening. No link in post.",
+   "link": "",
+   "createdAt": 1796992560000
+  },
+  {
    "id": 1068,
    "retailer": "Target",
    "product": "Pok\u00e9mon TCG \u2014 Dec 11 drop line forming, 5 people",
@@ -10729,139 +11249,9 @@
    "notes": "!alo 11:55 PM Dec 10: Plant Target line 9 people deep (secondhand, 'per homie'), for Dec 11 Target drop. No link in post.",
    "link": "",
    "createdAt": 1796975700000
-  },
-  {
-   "id": 1064,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 sold out",
-   "location": "Santa Clara",
-   "status": "gone",
-   "notes": "ATA1 11:06 PM Dec 10: Santa Clara OOS, photo only \u2014 second independent Santa Clara OOS report that evening. No link in post.",
-   "link": "",
-   "createdAt": 1796972760000
-  },
-  {
-   "id": 1065,
-   "retailer": "Target",
-   "product": "Cynthia's Garchomp ex Premium Collection \u2014 1 left",
-   "location": "Coleman, San Jose",
-   "status": "spotted",
-   "notes": "Evvee143 10:47 PM Dec 10: 1 left at Coleman. Matches Dec 11 drop list item $44.99. No link in post.",
-   "link": "",
-   "createdAt": 1796971620000
-  },
-  {
-   "id": 1066,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 sold out",
-   "location": "Santa Clara",
-   "status": "gone",
-   "notes": "echung 10:10 PM Dec 10: Santa Clara OOS besides some Olivia Rodrigo cards. No link in post.",
-   "link": "",
-   "createdAt": 1796969400000
-  },
-  {
-   "id": 1060,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 sold out",
-   "location": "Sunnyvale",
-   "status": "gone",
-   "notes": "hozat 7:46 PM Dec 10: Sunnyvale OOS for Pok\u00e9mon; MTG boosters still in stock. No link in post.",
-   "link": "",
-   "createdAt": 1796960760000
-  },
-  {
-   "id": 1061,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 sold out",
-   "location": "Westgate, San Jose",
-   "status": "gone",
-   "notes": "PokeHobby2021 7:39 PM Dec 10: Westgate OOS, photo only. No link in post.",
-   "link": "",
-   "createdAt": 1796960340000
-  },
-  {
-   "id": 1054,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 sold out",
-   "location": "Story Road, San Jose",
-   "status": "gone",
-   "notes": "Aeyoulski 5:21 PM Dec 10: 'Story oos'. No link in post.",
-   "link": "",
-   "createdAt": 1796952060000
-  },
-  {
-   "id": 1053,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 sold out",
-   "location": "McKee, San Jose",
-   "status": "gone",
-   "notes": "Aeyoulski 3:48 PM Dec 10: 'Mckee oos'. No link in post.",
-   "link": "",
-   "createdAt": 1796946480000
-  },
-  {
-   "id": 1044,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 sold out",
-   "location": "Plant, San Jose",
-   "status": "gone",
-   "notes": "Pichu 3:43 PM Dec 10: 'Plant target OOS' with photo. No link in post.",
-   "link": "",
-   "createdAt": 1796946180000
-  },
-  {
-   "id": 1045,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 sold out",
-   "location": "Westgate, San Jose",
-   "status": "gone",
-   "notes": "Crustopher 3:15 PM Dec 10: 'Westgate target OOS, a few Lorcana starter decks' remain. No link in post.",
-   "link": "",
-   "createdAt": 1796944500000
-  },
-  {
-   "id": 1049,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 sold out",
-   "location": "Cupertino",
-   "status": "gone",
-   "notes": "BZpanda 2:28 PM Dec 10: 'Cupertino oos' with photo. No link in post.",
-   "link": "",
-   "createdAt": 1796941680000
-  },
-  {
-   "id": 1021,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 sold out",
-   "location": "Sunnyvale",
-   "status": "gone",
-   "notes": "epz 11:06 AM Dec 10: OOS, photo of shelves with other TCGs. No link in post.",
-   "link": "",
-   "createdAt": 1796929560000
-  },
-  {
-   "id": 1023,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 sold out",
-   "location": "Cottle, San Jose",
-   "status": "gone",
-   "notes": "LecherousMonk86 10:20 AM Dec 10: OOS, 2 photos. No link in post.",
-   "link": "",
-   "createdAt": 1796926800000
-  },
-  {
-   "id": 1016,
-   "retailer": "Barnes & Noble",
-   "product": "One Piece OP-18 Double Packs \u2014 1 box left",
-   "location": "Cupertino",
-   "status": "confirmed",
-   "notes": "Rafureshia 10:13 AM Dec 10 sign: OP in stock, line starts at 10 (9 in line 10:32 AM); CheNsTa 11:25 AM OP18 DP left; josephian98 11:50 AM: 1 box of DP there. No price, no link in post.",
-   "link": "",
-   "createdAt": 1796926380000
   }
  ],
  "counts": {
-  "total": 1070
+  "total": 1109
  }
 }
