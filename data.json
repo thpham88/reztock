@@ -1,13 +1,493 @@
 {
- "generatedAt": 1797001810212,
- "lastSweepAt": 1797000180000,
+ "generatedAt": 1797023282514,
+ "lastSweepAt": 1797021720000,
  "verdict": {
-  "lineUp": true,
-  "text": "LINE UP \u2014 go now only to the shortest lines for Target's Dec 11 drop (7 AM opening). Evidence: lines formed at 36+ Targets overnight; longest Colma ~50, Tanforan 45, Holger 40, Slatten Ranch 40+, Cupertino 30+, Walnut Creek 30+. Shortest nearby: Story Road 11 (first arrival 1:30 AM), Santa Clara 13, Metreon 15 with employee-confirmed Pokemon + One Piece IB-09/IB-10, Coleman 22 with manager counting the line. Most other South Bay lines are 17-40, so joining those now is likely too late. No wristband/ticket intel; limit 2 per SKU reported at Tanforan.",
-  "where": "Target Story Road, San Jose (11 in line 6:02 AM) and Target Santa Clara (13 at 5:56 AM) \u2014 shortest South Bay lines; Target Metreon SF (15, OP confirmed)",
-  "checkAt": 1797000180000
+  "lineUp": false,
+  "text": "Nothing worth lining up for right now. Morning Target/B&N drops are mostly gone or leftovers only \u2014 go-now leftovers: Westgate Target Delta Reign sleeves (lots left 11:44 AM), B&N Emeryville OP18 double pack + Illustration Box (still in stock 11:45 AM, limit 1), B&N Corte Madera OP illustration boxes (12:22 PM, limit 1), and Costco.com Perfect Order ETB bundle still live online at 12:11 PM. Costco 30th ETB bundle sold out in under a minute, Colma Target/Best Buy wiped out, wl OP18 gone 8:23 AM, Dublin B&N One Piece OOS.",
+  "where": "",
+  "checkAt": 1797021780000
  },
  "alerts": [
+  {
+   "id": 1121,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG Perfect Order ETB and 30th battle decks",
+   "location": "San Rafael",
+   "status": "spotted",
+   "notes": "Spotted 12:42 PM.",
+   "link": "",
+   "createdAt": 1797021720000
+  },
+  {
+   "id": 1135,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign ETB",
+   "location": "Amador, Dublin",
+   "status": "spotted",
+   "notes": "Photo stocked shelves 10:46 AM; again spotted 12:32 PM.",
+   "link": "",
+   "createdAt": 1797021120000
+  },
+  {
+   "id": 1148,
+   "retailer": "Barnes & Noble",
+   "product": "One Piece Illustration Boxes (both)",
+   "location": "Corte Madera",
+   "status": "spotted",
+   "notes": "Both illustration boxes, limit 1, stock unknown 12:22 PM. Los Gatos OP Illustration spotted 9:38 AM separately in notes.",
+   "link": "",
+   "createdAt": 1797020520000
+  },
+  {
+   "id": 1136,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon booster packs",
+   "location": "Fremont Hub",
+   "status": "spotted",
+   "notes": "Box of packs, limit 2, 12:20 PM; also stock 8:27 AM in Bay Area server.",
+   "link": "",
+   "createdAt": 1797020400000
+  },
+  {
+   "id": 1132,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign \u2014 North Bay leftovers (Vallejo / Rohnert Park / Novato / Petaluma)",
+   "location": "Vallejo / Rohnert Park / Novato / Petaluma",
+   "status": "spotted",
+   "notes": "Only DLR and FP3 left 7:39 AM; Rohnert Park only singles left 9:44 AM; Novato DR ETBs/bundle/Garchomp 11:12 AM; Petaluma DR sleeves 12:16 PM.",
+   "link": "",
+   "createdAt": 1797020160000
+  },
+  {
+   "id": 1122,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Ascended Heroes Focused Fighters Premium Collection",
+   "location": "",
+   "status": "upcoming",
+   "notes": "Internal Excell docs repost: stores that received these instructed to put out; no Bay Area store confirmed in window, nationwide rollout may not happen.",
+   "link": "",
+   "createdAt": 1797020160000
+  },
+  {
+   "id": 1116,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon TCG Perfect Order ETB + Booster Bundle combo",
+   "location": "Costco.com",
+   "status": "confirmed",
+   "notes": "Still live 12:03-12:11 PM, bundles sitting; poster said manager special possible if PO sits.",
+   "link": "https://www.costco.com/p/-/pokmon-tcg-elite-trainer-box--booster-bundle-mega-evolution---perfect-order-2-pack/4201042378",
+   "createdAt": 1797019860000
+  },
+  {
+   "id": 1120,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon TCG UPC (Costco online)",
+   "location": "Costco.com",
+   "status": "gone",
+   "notes": "no link in the Discord post. First wave missed (countdown wrong), second wave errors; drop reportedly cancelled.",
+   "link": "",
+   "createdAt": 1797019500000
+  },
+  {
+   "id": 1149,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon Delta Reign sleeved boosters",
+   "location": "Hillsdale",
+   "status": "spotted",
+   "notes": "Delta rain sleeves left 11:51 AM, 2 per person. Line 11-21 during morning, cards at 11 AM daily.",
+   "link": "",
+   "createdAt": 1797018660000
+  },
+  {
+   "id": 1143,
+   "retailer": "Barnes & Noble",
+   "product": "One Piece OP18 double pack and Illustration Box Vol. 10",
+   "location": "Emeryville",
+   "status": "confirmed",
+   "notes": "Still in stock 11:45 AM, 1 per person for both items.",
+   "link": "",
+   "createdAt": 1797018300000
+  },
+  {
+   "id": 1153,
+   "retailer": "Barnes & Noble",
+   "product": "One Piece",
+   "location": "Hillsdale",
+   "status": "spotted",
+   "notes": "Pudding OOS 11:18 AM, Shanks might sell out; OP still in stock 11:44 AM per reply. Line 20-21 at 10:52 AM.",
+   "link": "",
+   "createdAt": 1797018240000
+  },
+  {
+   "id": 1127,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign sleeved boosters",
+   "location": "Westgate, San Jose",
+   "status": "confirmed",
+   "notes": "Lots of sleeves left 11:44 AM, pegs full in photo.",
+   "link": "",
+   "createdAt": 1797018240000
+  },
+  {
+   "id": 1119,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon TCG 30th Celebration Elite Trainer Box and Booster Bundle 2-pack",
+   "location": "Costco.com",
+   "status": "gone",
+   "notes": "Queue ~11:25 AM, sold out in under 1 min (~10 sec per reports). Queue times 8/30/50 min reported.",
+   "link": "https://www.costco.com/.product.2007497.html",
+   "createdAt": 1797017880000
+  },
+  {
+   "id": 1126,
+   "retailer": "Online",
+   "product": "Target drawing selections \u2014 Pok\u00e9mon 30th / AH ETB / binder",
+   "location": "Target.com drawing",
+   "status": "confirmed",
+   "notes": "no link in the Discord post. Drawing selections reported: 30th, Cynthia's, AH ETB, binder (limit 1), tech stickers (limit 2). Purchase deadline Dec 12 10am CT per screenshots.",
+   "link": "",
+   "createdAt": 1797017160000
+  },
+  {
+   "id": 1124,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign sleeved boosters",
+   "location": "Santa Clara",
+   "status": "spotted",
+   "notes": "Photo of stocked shelf 11:18 AM.",
+   "link": "",
+   "createdAt": 1797016680000
+  },
+  {
+   "id": 1146,
+   "retailer": "Barnes & Noble",
+   "product": "One Piece",
+   "location": "Dublin",
+   "status": "gone",
+   "notes": "One Piece OOS 11:16 AM; 6 in line 10:55 AM.",
+   "link": "",
+   "createdAt": 1797016560000
+  },
+  {
+   "id": 1137,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign single booster packs",
+   "location": "Pinole",
+   "status": "spotted",
+   "notes": "Photo 11:15 AM.",
+   "link": "",
+   "createdAt": 1797016500000
+  },
+  {
+   "id": 1145,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon 30th bundles / Delta Reign bundles and ETBs",
+   "location": "Stevens Creek, San Jose",
+   "status": "spotted",
+   "notes": "Also Delta bundles/ETBs, 30th bundles. Line formed ~10 AM, cutting dispute reported.",
+   "link": "",
+   "createdAt": 1797016320000
+  },
+  {
+   "id": 1144,
+   "retailer": "Barnes & Noble",
+   "product": "One Piece Illustration Vol. 9 and 10, OP-18 sleeves",
+   "location": "Stevens Creek, San Jose",
+   "status": "spotted",
+   "notes": "Limit 1 per sku. Also 30th bundles, Delta bundles, Delta ETBs at same store.",
+   "link": "",
+   "createdAt": 1797016320000
+  },
+  {
+   "id": 1152,
+   "retailer": "Target",
+   "product": "One Piece OP-18 sleeved boosters",
+   "location": "Mountain View",
+   "status": "spotted",
+   "notes": "~20 left 11:10 AM; conflicting empty-shelf photo 11:39 AM reported, unresolved. Line ~15 asked about.",
+   "link": "",
+   "createdAt": 1797016200000
+  },
+  {
+   "id": 1160,
+   "retailer": "Barnes & Noble",
+   "product": "NeeDoh",
+   "location": "Brentwood",
+   "status": "spotted",
+   "notes": "Sign: NeeDoh one per sku per household. Product not named.",
+   "link": "",
+   "createdAt": 1797015840000
+  },
+  {
+   "id": 1147,
+   "retailer": "Barnes & Noble",
+   "product": "One Piece Illustration Box",
+   "location": "Brentwood",
+   "status": "spotted",
+   "notes": "Limit 1 per household for One Piece OR Pok\u00e9mon, cannot have both. Also Pok\u00e9mon Figure Collection at same store.",
+   "link": "",
+   "createdAt": 1797015840000
+  },
+  {
+   "id": 1150,
+   "retailer": "Barnes & Noble",
+   "product": "One Piece / Pok\u00e9mon Delta Reign / very limited 30th",
+   "location": "Cupertino",
+   "status": "spotted",
+   "notes": "Sign: Delta Reign, One Piece, very limited 30th. Line start 10 AM, ~20 in line 10:48 AM.",
+   "link": "",
+   "createdAt": 1797014880000
+  },
+  {
+   "id": 1118,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Colma",
+   "status": "gone",
+   "notes": "Colma BB OOS 10:22 AM; line that morning had nothing.",
+   "link": "",
+   "createdAt": 1797013320000
+  },
+  {
+   "id": 1154,
+   "retailer": "Target",
+   "product": "NeeDoh Glow",
+   "location": "Tanforan",
+   "status": "confirmed",
+   "notes": "Just restocked NeeDoh Glow 10:20 AM; Pokemon OOS there. Earlier 7:48 AM no NeeDohs, superseded by restock.",
+   "link": "",
+   "createdAt": 1797013200000
+  },
+  {
+   "id": 1139,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign",
+   "location": "Redwood City",
+   "status": "confirmed",
+   "notes": "Still available 10:20 AM, photo.",
+   "link": "",
+   "createdAt": 1797013200000
+  },
+  {
+   "id": 1125,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign ETB",
+   "location": "Sunnyvale",
+   "status": "gone",
+   "notes": "Couple DR ETBs 10:08 AM, OOS 10:16 AM; sleeves/BB unconfirmed after.",
+   "link": "",
+   "createdAt": 1797012960000
+  },
+  {
+   "id": 1131,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Geary SF / Colma / Tanforan",
+   "status": "gone",
+   "notes": "Geary OOS 7:53 AM; Colma wiped out 10:01 AM; Tanforan OOS 10:06 AM.",
+   "link": "",
+   "createdAt": 1797012360000
+  },
+  {
+   "id": 1141,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon Perfect Order ETB",
+   "location": "Mountain View",
+   "status": "spotted",
+   "notes": "Photo table of PO ETBs 9:46 AM.",
+   "link": "",
+   "createdAt": 1797011160000
+  },
+  {
+   "id": 1159,
+   "retailer": "Target",
+   "product": "One Piece OP-18 sleeved boosters",
+   "location": "Marin City",
+   "status": "spotted",
+   "notes": "Like 50 OP18 sleeves 9:41 AM.",
+   "link": "",
+   "createdAt": 1797010860000
+  },
+  {
+   "id": 1158,
+   "retailer": "Target",
+   "product": "One Piece OP9-10 boxes / Illustration Boxes",
+   "location": "Hillsdale, San Jose",
+   "status": "spotted",
+   "notes": "OP9-10 boxes 9:41 AM, go at your discretion.",
+   "link": "",
+   "createdAt": 1797010860000
+  },
+  {
+   "id": 1151,
+   "retailer": "Barnes & Noble",
+   "product": "One Piece Illustration",
+   "location": "Los Gatos",
+   "status": "spotted",
+   "notes": "Spotted 9:38 AM, photo.",
+   "link": "",
+   "createdAt": 1797010680000
+  },
+  {
+   "id": 1133,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign ETB / FP3 / sleeves / bundles",
+   "location": "Coleman, San Jose",
+   "status": "spotted",
+   "notes": "Photo 9:28 AM: delta reign etb, fp3, sleeves, dr bundles.",
+   "link": "",
+   "createdAt": 1797010080000
+  },
+  {
+   "id": 1134,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign blisters",
+   "location": "Hillsdale, San Jose",
+   "status": "spotted",
+   "notes": "Spotted 9:20 AM.",
+   "link": "",
+   "createdAt": 1797009600000
+  },
+  {
+   "id": 1156,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG leftovers (image-only posts)",
+   "location": "Gilroy / Landess / Oakridge / Holger / Cupertino / Santa Clara / San Rafael / Santa Rosa / Tracy / Vallejo",
+   "status": "spotted",
+   "notes": "Leftovers/image-only posts: Gilroy 8:02, Landess 8:06, Oakridge 8:19, Holger 8:22, Cupertino 8:31, El Camino Santa Clara 9:10, San Rafael 9:15, Coddington 9:19, Tracy 8:01, Vallejo (2nd server) OP boxes+Pokemon 8:41 line 25+.",
+   "link": "",
+   "createdAt": 1797009540000
+  },
+  {
+   "id": 1138,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign ETBs and stock",
+   "location": "Oakridge Mall, San Jose",
+   "status": "spotted",
+   "notes": "Good amount of ETBs and other Delta Reign stock 9:15 AM.",
+   "link": "",
+   "createdAt": 1797009300000
+  },
+  {
+   "id": 1115,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG Perfect Order ETB",
+   "location": "San Francisco",
+   "status": "confirmed",
+   "notes": "Lots of PO ETB at 9:11 AM. Line 15 at 8:49 AM, opens 9 AM. 30th battle decks all gone there.",
+   "link": "",
+   "createdAt": 1797009060000
+  },
+  {
+   "id": 1128,
+   "retailer": "Online",
+   "product": "One Piece \u2014 Target drawing selection",
+   "location": "Target.com drawing",
+   "status": "confirmed",
+   "notes": "no link in the Discord post. Selected for One Piece in Target drawing 9:08 AM; checkout worked via phone browser.",
+   "link": "",
+   "createdAt": 1797009000000
+  },
+  {
+   "id": 1114,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG Perfect Order ETB",
+   "location": "Pleasant Hill",
+   "status": "spotted",
+   "notes": "Photo of table stacked with many PO ETBs 9:01 AM; regular PO ETB not bundle per discussion.",
+   "link": "",
+   "createdAt": 1797008460000
+  },
+  {
+   "id": 1129,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign ETB",
+   "location": "Cupertino",
+   "status": "spotted",
+   "notes": "5 left 8:54 AM, edited to 1 left 8:59 AM.",
+   "link": "",
+   "createdAt": 1797008340000
+  },
+  {
+   "id": 1140,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon Delta Reign / Chaos single packs with coin",
+   "location": "Rohnert Park / Morgan Hill",
+   "status": "spotted",
+   "notes": "Rohnert Park: bunch of Delta singles w/ coin 8:49 AM. Morgan Hill: Chaos single packs w/ coin 8:12 AM.",
+   "link": "",
+   "createdAt": 1797007740000
+  },
+  {
+   "id": 1142,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign Booster Bundle and sleeved boosters",
+   "location": "Serramonte / Colma",
+   "status": "spotted",
+   "notes": "Photo 8:35 AM delta bb and sleeves.",
+   "link": "",
+   "createdAt": 1797006900000
+  },
+  {
+   "id": 1123,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign ETBs / bundles / blisters / sleeves leftovers",
+   "location": "Sunnyvale",
+   "status": "spotted",
+   "notes": "Leftovers photo 8:34 AM: DLR ETBs, bundles, 3-pack blisters, sleeves, FP3, Mega Forces tins.",
+   "link": "",
+   "createdAt": 1797006840000
+  },
+  {
+   "id": 1155,
+   "retailer": "Target",
+   "product": "One Piece OP-18 sleeved boosters",
+   "location": "wl (as posted)",
+   "status": "gone",
+   "notes": "Good amount OP18 7:39 AM, all OP gone 8:23 AM; some DLR left. Store posted as 'wl'.",
+   "link": "",
+   "createdAt": 1797006180000
+  },
+  {
+   "id": 1161,
+   "retailer": "Target",
+   "product": "One Piece OP-18",
+   "location": "Sunnyvale",
+   "status": "spotted",
+   "notes": "Lots of OP18 still 8:04 AM, line of 5, no loopers.",
+   "link": "",
+   "createdAt": 1797005040000
+  },
+  {
+   "id": 1117,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon TCG Prismatic Evolutions ETB (invite-only)",
+   "location": "Best Buy online",
+   "status": "confirmed",
+   "notes": "Invite-only, email/app invites. Live 8:03 AM, invitees secured. No link in Dec 11 posts.",
+   "link": "",
+   "createdAt": 1797004980000
+  },
+  {
+   "id": 1130,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon 30th Celebration",
+   "location": "The Plant, San Jose",
+   "status": "gone",
+   "notes": "Got last of the 30th 7:57 AM.",
+   "link": "",
+   "createdAt": 1797004620000
+  },
+  {
+   "id": 1157,
+   "retailer": "Target",
+   "product": "NeeDoh",
+   "location": "Westgate, San Jose",
+   "status": "spotted",
+   "notes": "NeeDohs too 7:44 AM, photo; product not named. Line 20 people.",
+   "link": "",
+   "createdAt": 1797003840000
+  },
   {
    "id": 1077,
    "retailer": "Target",
@@ -11101,157 +11581,157 @@
  ],
  "southBay": [
   {
-   "id": 1077,
+   "id": 1127,
    "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
-   "location": "Cupertino",
-   "status": "spotted",
-   "notes": "Line forming: 3 at 1:09 AM, growing to 30+ by 6:41 AM. 7 AM opening. No link in post.",
-   "link": "",
-   "createdAt": 1797000180000
-  },
-  {
-   "id": 1079,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
-   "location": "Mountain View",
-   "status": "spotted",
-   "notes": "Line forming: about 10 at 1:56 AM, 22ish by ~6:38 AM. 7 AM opening. No link in post.",
-   "link": "",
-   "createdAt": 1796999880000
-  },
-  {
-   "id": 1083,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
-   "location": "Story Road, San Jose",
-   "status": "spotted",
-   "notes": "Line forming: 11 at 6:02 AM. First person arrived 1:30 AM per 6:37 AM post. No link.",
-   "link": "",
-   "createdAt": 1796999820000
-  },
-  {
-   "id": 1078,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
-   "location": "Holger, San Jose",
-   "status": "spotted",
-   "notes": "Line forming: 9 at 4:33 AM, 40 by ~6:30 AM. 7 AM opening. No link in post.",
-   "link": "",
-   "createdAt": 1796999400000
-  },
-  {
-   "id": 1089,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
-   "location": "Hillsdale, San Jose",
-   "status": "spotted",
-   "notes": "Line forming: about 20 at 6:20 AM. No link.",
-   "link": "",
-   "createdAt": 1796998800000
-  },
-  {
-   "id": 1081,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
-   "location": "Silver Creek, San Jose",
-   "status": "spotted",
-   "notes": "Line forming: 12 at 5:52 AM, 20+ by 6:20 AM. No link.",
-   "link": "",
-   "createdAt": 1796998800000
-  },
-  {
-   "id": 1082,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
-   "location": "Morgan Hill",
-   "status": "spotted",
-   "notes": "Line forming: 10 at 6:15 AM. No link.",
-   "link": "",
-   "createdAt": 1796998500000
-  },
-  {
-   "id": 1086,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
-   "location": "Coleman, Santa Clara",
+   "product": "Pok\u00e9mon Delta Reign sleeved boosters",
+   "location": "Westgate, San Jose",
    "status": "confirmed",
-   "notes": "Line forming: 12 at 5:16 AM, 22 by 6:14 AM. Manager counted line ~6:12 AM, taken as confirmation of stock; Heavy Hitters/UPCs allegedly. No link.",
+   "notes": "Lots of sleeves left 11:44 AM, pegs full in photo.",
    "link": "",
-   "createdAt": 1796998440000
+   "createdAt": 1797018240000
   },
   {
-   "id": 1084,
+   "id": 1124,
    "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
+   "product": "Pok\u00e9mon Delta Reign sleeved boosters",
    "location": "Santa Clara",
    "status": "spotted",
-   "notes": "Line forming: 13 at 5:56 AM. No link.",
+   "notes": "Photo of stocked shelf 11:18 AM.",
    "link": "",
-   "createdAt": 1796997360000
+   "createdAt": 1797016680000
   },
   {
-   "id": 1085,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
-   "location": "Westgate, San Jose",
+   "id": 1145,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon 30th bundles / Delta Reign bundles and ETBs",
+   "location": "Stevens Creek, San Jose",
    "status": "spotted",
-   "notes": "Line forming: 20 at 5:43 AM. 7 AM opening. No link.",
+   "notes": "Also Delta bundles/ETBs, 30th bundles. Line formed ~10 AM, cutting dispute reported.",
    "link": "",
-   "createdAt": 1796996580000
+   "createdAt": 1797016320000
   },
   {
-   "id": 1080,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
-   "location": "Landess, San Jose",
+   "id": 1144,
+   "retailer": "Barnes & Noble",
+   "product": "One Piece Illustration Vol. 9 and 10, OP-18 sleeves",
+   "location": "Stevens Creek, San Jose",
    "status": "spotted",
-   "notes": "Line forming: 18 at 4:57 AM, around half ghost chairs. 7 AM opening. No link in post.",
+   "notes": "Limit 1 per sku. Also 30th bundles, Delta bundles, Delta ETBs at same store.",
    "link": "",
-   "createdAt": 1796993820000
+   "createdAt": 1797016320000
   },
   {
-   "id": 1075,
+   "id": 1152,
    "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
-   "location": "Cottle, San Jose",
+   "product": "One Piece OP-18 sleeved boosters",
+   "location": "Mountain View",
    "status": "spotted",
-   "notes": "Line forming: 8 at 1:08 AM, 17 by ~4:49 AM. 7 AM opening. No link in post.",
+   "notes": "~20 left 11:10 AM; conflicting empty-shelf photo 11:39 AM reported, unresolved. Line ~15 asked about.",
    "link": "",
-   "createdAt": 1796993340000
+   "createdAt": 1797016200000
   },
   {
-   "id": 1076,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 Target Dec 11 drop",
-   "location": "Oakridge, San Jose",
+   "id": 1150,
+   "retailer": "Barnes & Noble",
+   "product": "One Piece / Pok\u00e9mon Delta Reign / very limited 30th",
+   "location": "Cupertino",
    "status": "spotted",
-   "notes": "Line forming: 10 ghost chairs at 4:36 AM. 7 AM opening. No link in post.",
+   "notes": "Sign: Delta Reign, One Piece, very limited 30th. Line start 10 AM, ~20 in line 10:48 AM.",
    "link": "",
-   "createdAt": 1796992560000
+   "createdAt": 1797014880000
   },
   {
-   "id": 1068,
+   "id": 1125,
    "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 Dec 11 drop line forming, 5 people",
+   "product": "Pok\u00e9mon Delta Reign ETB",
    "location": "Sunnyvale",
-   "status": "spotted",
-   "notes": "KhmerHulk408 12:34 AM Dec 11: 5 people at Sunnyvale Target; Yuenlings 12:40 AM forwarded Manny's Dec 11 drop list into the thread, confirming line is for that drop. No link in post.",
+   "status": "gone",
+   "notes": "Couple DR ETBs 10:08 AM, OOS 10:16 AM; sleeves/BB unconfirmed after.",
    "link": "",
-   "createdAt": 1796978040000
+   "createdAt": 1797012960000
   },
   {
-   "id": 1073,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG \u2014 Dec 11 drop line forming, 9 people",
-   "location": "Plant, San Jose",
+   "id": 1141,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon Perfect Order ETB",
+   "location": "Mountain View",
    "status": "spotted",
-   "notes": "!alo 11:55 PM Dec 10: Plant Target line 9 people deep (secondhand, 'per homie'), for Dec 11 Target drop. No link in post.",
+   "notes": "Photo table of PO ETBs 9:46 AM.",
    "link": "",
-   "createdAt": 1796975700000
+   "createdAt": 1797011160000
+  },
+  {
+   "id": 1158,
+   "retailer": "Target",
+   "product": "One Piece OP9-10 boxes / Illustration Boxes",
+   "location": "Hillsdale, San Jose",
+   "status": "spotted",
+   "notes": "OP9-10 boxes 9:41 AM, go at your discretion.",
+   "link": "",
+   "createdAt": 1797010860000
+  },
+  {
+   "id": 1151,
+   "retailer": "Barnes & Noble",
+   "product": "One Piece Illustration",
+   "location": "Los Gatos",
+   "status": "spotted",
+   "notes": "Spotted 9:38 AM, photo.",
+   "link": "",
+   "createdAt": 1797010680000
+  },
+  {
+   "id": 1133,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign ETB / FP3 / sleeves / bundles",
+   "location": "Coleman, San Jose",
+   "status": "spotted",
+   "notes": "Photo 9:28 AM: delta reign etb, fp3, sleeves, dr bundles.",
+   "link": "",
+   "createdAt": 1797010080000
+  },
+  {
+   "id": 1134,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign blisters",
+   "location": "Hillsdale, San Jose",
+   "status": "spotted",
+   "notes": "Spotted 9:20 AM.",
+   "link": "",
+   "createdAt": 1797009600000
+  },
+  {
+   "id": 1156,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG leftovers (image-only posts)",
+   "location": "Gilroy / Landess / Oakridge / Holger / Cupertino / Santa Clara / San Rafael / Santa Rosa / Tracy / Vallejo",
+   "status": "spotted",
+   "notes": "Leftovers/image-only posts: Gilroy 8:02, Landess 8:06, Oakridge 8:19, Holger 8:22, Cupertino 8:31, El Camino Santa Clara 9:10, San Rafael 9:15, Coddington 9:19, Tracy 8:01, Vallejo (2nd server) OP boxes+Pokemon 8:41 line 25+.",
+   "link": "",
+   "createdAt": 1797009540000
+  },
+  {
+   "id": 1138,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign ETBs and stock",
+   "location": "Oakridge Mall, San Jose",
+   "status": "spotted",
+   "notes": "Good amount of ETBs and other Delta Reign stock 9:15 AM.",
+   "link": "",
+   "createdAt": 1797009300000
+  },
+  {
+   "id": 1129,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign ETB",
+   "location": "Cupertino",
+   "status": "spotted",
+   "notes": "5 left 8:54 AM, edited to 1 left 8:59 AM.",
+   "link": "",
+   "createdAt": 1797008340000
   }
  ],
  "counts": {
-  "total": 1109
+  "total": 1157
  }
 }
