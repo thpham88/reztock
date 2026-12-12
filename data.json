@@ -1,13 +1,103 @@
 {
- "generatedAt": 1797044347699,
- "lastSweepAt": 1797043200000,
+ "generatedAt": 1797065454277,
+ "lastSweepAt": 1797061200000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. No line counts, chairs, or wristband/ticket intel were posted in the 12:43-6:43 PM window \u2014 signals are go-now leftovers only: Walmart Hesperian (San Leandro) Perfect Order confirmed 5:03-5:17 PM, Best Buy Pleasant Hill Perfect Order ETB $50 at 5:23 PM, Target Santa Rosa Ave dozens of Delta Reign sleeves at 3:10 PM, Target The Plant Delta Reign sleeves at 4:36 PM, and Costco.com Perfect Order ETB bundle still live online (re-confirmed 5:26 PM). Costco pins changed: Tracy Depot AH UPC on order 33,840 expected 12/16 \u2014 upcoming, not a line-up yet.",
+  "text": "Nothing worth lining up for right now. No line counts, chairs, or wristband/ticket intel in the 6:43 PM-12:43 AM window. Only signal was a vague Target Sunday-drop camping discussion (9:30-10:00 PM, ~6am suggested, select locations only, no store named, no counts) \u2014 too thin to act on. In-window stock was mostly OOS (Saratoga, Bayfair, Pleasant Hill Targets; Antioch Walmart) plus last Delta Reign sleeves at Target Holger 11:19 PM and two Target drawing wins.",
   "where": "",
-  "checkAt": 1797043380000
+  "checkAt": 1797064980000
  },
  "alerts": [
+  {
+   "id": 1201,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon drawing item $39.99",
+   "location": "",
+   "status": "confirmed",
+   "notes": "Drawing win 11:40 PM Dec 11, $39.99, purchase by 8am PT Dec 12; exact product not readable from photo, not guessed. No link in post.",
+   "link": "",
+   "createdAt": 1797061200000
+  },
+  {
+   "id": 1207,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign sleeves",
+   "location": "Holger, San Jose",
+   "status": "spotted",
+   "notes": "In stock, last ones from what poster saw, 11:19 PM Dec 11, photo. No link in post.",
+   "link": "",
+   "createdAt": 1797059940000
+  },
+  {
+   "id": 1199,
+   "retailer": "Online",
+   "product": "Walmart Collectibles Limited Time Drawing",
+   "location": "",
+   "status": "upcoming",
+   "notes": "Drawing info posted 11:16 PM Dec 11 via StickyBot; product not specified.",
+   "link": "https://www.walmart.com/shop/collectibles/draw",
+   "createdAt": 1797059760000
+  },
+  {
+   "id": 1204,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon Ascended Heroes tins",
+   "location": "",
+   "status": "spotted",
+   "notes": "Costco online order in transit 9:00 PM Dec 11, reported arrived 9:18 PM. No link in post.",
+   "link": "",
+   "createdAt": 1797051600000
+  },
+  {
+   "id": 1202,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Antioch",
+   "status": "gone",
+   "notes": "No Pok\u00e9mon TCG stock 8:18 PM Dec 11, only repackaged cards. No link in post.",
+   "link": "",
+   "createdAt": 1797049080000
+  },
+  {
+   "id": 1206,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Pleasant Hill",
+   "status": "gone",
+   "notes": "OOS 8:17 PM Dec 11. No link in post.",
+   "link": "",
+   "createdAt": 1797049020000
+  },
+  {
+   "id": 1203,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Mega Evolution S2.5 Ascended Heroes drawing",
+   "location": "",
+   "status": "confirmed",
+   "notes": "Drawing win reported 8:02 PM Dec 11; purchase deadline Dec 12 10am CT. No link in post.",
+   "link": "",
+   "createdAt": 1797048120000
+  },
+  {
+   "id": 1200,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Saratoga",
+   "status": "gone",
+   "notes": "OOS 7:21 PM Dec 11, photo only, product not named. No link in post.",
+   "link": "",
+   "createdAt": 1797045660000
+  },
+  {
+   "id": 1205,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Bayfair, San Leandro",
+   "status": "gone",
+   "notes": "OOS 6:53 PM Dec 11. No link in post.",
+   "link": "",
+   "createdAt": 1797043980000
+  },
   {
    "id": 1183,
    "retailer": "Target",
@@ -11951,6 +12041,26 @@
  ],
  "southBay": [
   {
+   "id": 1207,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign sleeves",
+   "location": "Holger, San Jose",
+   "status": "spotted",
+   "notes": "In stock, last ones from what poster saw, 11:19 PM Dec 11, photo. No link in post.",
+   "link": "",
+   "createdAt": 1797059940000
+  },
+  {
+   "id": 1200,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Saratoga",
+   "status": "gone",
+   "notes": "OOS 7:21 PM Dec 11, photo only, product not named. No link in post.",
+   "link": "",
+   "createdAt": 1797045660000
+  },
+  {
    "id": 1172,
    "retailer": "Barnes & Noble",
    "product": "NeeDoh Squeeza / NeeDoh Fuzzballs",
@@ -12079,29 +12189,9 @@
    "notes": "Photo of stocked shelf 11:18 AM.",
    "link": "",
    "createdAt": 1797016680000
-  },
-  {
-   "id": 1145,
-   "retailer": "Barnes & Noble",
-   "product": "Pok\u00e9mon 30th bundles / Delta Reign bundles and ETBs",
-   "location": "Stevens Creek, San Jose",
-   "status": "spotted",
-   "notes": "Also Delta bundles/ETBs, 30th bundles. Line formed ~10 AM, cutting dispute reported.",
-   "link": "",
-   "createdAt": 1797016320000
-  },
-  {
-   "id": 1144,
-   "retailer": "Barnes & Noble",
-   "product": "One Piece Illustration Vol. 9 and 10, OP-18 sleeves",
-   "location": "Stevens Creek, San Jose",
-   "status": "spotted",
-   "notes": "Limit 1 per sku. Also 30th bundles, Delta bundles, Delta ETBs at same store.",
-   "link": "",
-   "createdAt": 1797016320000
   }
  ],
  "counts": {
-  "total": 1194
+  "total": 1203
  }
 }
