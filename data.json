@@ -1,13 +1,273 @@
 {
- "generatedAt": 1797087325763,
- "lastSweepAt": 1797085200000,
+ "generatedAt": 1797108933830,
+ "lastSweepAt": 1797108000000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. Only line intel in window: BP Target 6 people at 6:20 AM with no product named and no wristband/ticket info \u2014 thin, single mention. Five Below lines (Cottle ~36) are a non-counted retailer. No confirmed stock, no line counts at other counted stores, Costco pins unchanged (Tracy Depot: UPC on order 33,840 exp 12/16, OH 0).",
+  "text": "Nothing worth lining up for right now. Evidence is thin: B&N Dublin had 25+ in line at 9:26 AM but product unknown and that line is already underway; Westlake Target line (11 to ~15) emptied and OP-18 sleeves/illustration boxes were found in store at 9:56 AM \u2014 go-now leftovers, not a line-up. No wristband/ticket intel in window. Tomorrow Dec 13 Target drop with UPCs expected is unconfirmed intel only.",
   "where": "",
-  "checkAt": 1797086580000
+  "checkAt": 1797108180000
  },
  "alerts": [
+  {
+   "id": 1234,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG / One Piece",
+   "location": "Pacific Commons / Whipple / Livermore / Alameda / San Leandro / Dublin Fallon",
+   "status": "gone",
+   "notes": "OOS Dec 12: PAC 7:13 AM, Whipple 8:14+8:47 AM, Livermore 8:45 AM, Alameda 11:28-11:30 AM, San Leandro no Pokemon 11:48 AM, Dublin Fallon Pokemon/OP OOS 12:40 PM.",
+   "link": "",
+   "createdAt": 1797108000000
+  },
+  {
+   "id": 1231,
+   "retailer": "Target",
+   "product": "NeeDoh Glow Cube",
+   "location": "Emeryville",
+   "status": "confirmed",
+   "notes": "12:02 PM Dec 12: glow cubes in stock.",
+   "link": "",
+   "createdAt": 1797105720000
+  },
+  {
+   "id": 1233,
+   "retailer": "Barnes & Noble",
+   "product": "NeeDoh Candy Swirl",
+   "location": "Emeryville",
+   "status": "confirmed",
+   "notes": "11:51 AM Dec 12: candy swirl NeeDoh $9.99.",
+   "link": "",
+   "createdAt": 1797105060000
+  },
+  {
+   "id": 1218,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign / NeeDoh Hello Kitty Dumpling",
+   "location": "Albany",
+   "status": "confirmed",
+   "notes": "11:18 AM Dec 12: DLR + 1 Hello Kitty dumpling in stock.",
+   "link": "",
+   "createdAt": 1797103080000
+  },
+  {
+   "id": 1210,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon Perfect Order ETB + Booster Bundle",
+   "location": "Costco.com",
+   "status": "gone",
+   "notes": "Julia 11:08 AM Dec 12: PO still up, no wait. Reported OOS by ~11:11 AM in same thread. No price in post.",
+   "link": "https://www.costco.com/p/-/2007493",
+   "createdAt": 1797102480000
+  },
+  {
+   "id": 1213,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon 30th battle decks",
+   "location": "Milpitas",
+   "status": "confirmed",
+   "notes": "11:02 AM Dec 12 post/image: 30th battle decks in stock. No price.",
+   "link": "",
+   "createdAt": 1797102120000
+  },
+  {
+   "id": 1215,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon Chaos Rising blister",
+   "location": "Milpitas",
+   "status": "confirmed",
+   "notes": "icema17 10:45 AM Dec 12: CRI blister(s) in stock, image. No price.",
+   "link": "",
+   "createdAt": 1797101100000
+  },
+  {
+   "id": 1222,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign",
+   "location": "Oakland / Emeryville",
+   "status": "confirmed",
+   "notes": "10:37 AM Dec 12: Delta Reign in stock.",
+   "link": "",
+   "createdAt": 1797100620000
+  },
+  {
+   "id": 1227,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Bridgepointe / Colma / Redwood City / Metreon / Tanforan / Serra / Mountain View",
+   "status": "gone",
+   "notes": "OOS Dec 12: BP 7:01 AM (6 people), Colma 7:02 AM, RWC 7:17 AM, Metreon 7:22 AM, Tanforan 7:58 AM, Serra 5:18 PM prior context, MTV Target 10:33 AM. Best Buy MTV also OOS 10:07 AM.",
+   "link": "",
+   "createdAt": 1797100380000
+  },
+  {
+   "id": 1212,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon Perfect Order ETB / 30th battle decks",
+   "location": "San Carlos",
+   "status": "confirmed",
+   "notes": "10:18 AM Dec 12: PO ETBs + 30th battle decks in stock. No price.",
+   "link": "",
+   "createdAt": 1797099480000
+  },
+  {
+   "id": 1232,
+   "retailer": "Barnes & Noble",
+   "product": "NeeDoh Ice Cream",
+   "location": "Hillsdale",
+   "status": "confirmed",
+   "notes": "Acemattos 9:32 AM + dbk 10:17 AM Dec 12: ice cream NeeDoh orange/pink/blue in stock, more in stock maybe around 9.",
+   "link": "",
+   "createdAt": 1797099420000
+  },
+  {
+   "id": 1219,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon Delta Reign",
+   "location": "Emeryville",
+   "status": "confirmed",
+   "notes": "10:14 AM Dec 12: Delta Reign in stock.",
+   "link": "",
+   "createdAt": 1797099240000
+  },
+  {
+   "id": 1235,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Mountain View",
+   "status": "gone",
+   "notes": "Kjsf84 10:07 AM Dec 12: Best Buy Mountain View OOS.",
+   "link": "",
+   "createdAt": 1797098820000
+  },
+  {
+   "id": 1211,
+   "retailer": "Target",
+   "product": "One Piece",
+   "location": "Scotts Valley",
+   "status": "confirmed",
+   "notes": "Hinks 10:01 AM Dec 12: 10+ OP left, image. Follow-up ~11:48 AM still plenty. No price stated.",
+   "link": "",
+   "createdAt": 1797098460000
+  },
+  {
+   "id": 1217,
+   "retailer": "Target",
+   "product": "One Piece OP-18 sleeved boosters / Illustration Boxes",
+   "location": "Westlake",
+   "status": "confirmed",
+   "notes": "labrat6512 9:56 AM Dec 12: bunch of illustrator boxes and OP-18 sleeves. Line 11 at 7:23 AM grew to ~15 at 7:36 AM, then empty. No price stated.",
+   "link": "",
+   "createdAt": 1797098160000
+  },
+  {
+   "id": 1229,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Cupertino / The Plant, San Jose / Story Road, San Jose / Hillsdale, San Jose",
+   "status": "gone",
+   "notes": "OOS Dec 12: Cupertino 7:09 AM, Plant 7:31 AM, Story 8:06 AM, Hillsdale Pokemon OOS 9:50 AM.",
+   "link": "",
+   "createdAt": 1797097800000
+  },
+  {
+   "id": 1225,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon (product not named) \u2014 line forming",
+   "location": "Dublin",
+   "status": "spotted",
+   "notes": "Ac! 9:26 AM Dec 12: at least 25 in line at BN Dublin, not sure what's dropping. No wristband/ticket intel.",
+   "link": "",
+   "createdAt": 1797096360000
+  },
+  {
+   "id": 1214,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon Delta Reign singles",
+   "location": "American Canyon",
+   "status": "confirmed",
+   "notes": "natsu_jordan 8:16 AM Dec 12: AC Walmart Delta Reign singles in stock. No price.",
+   "link": "",
+   "createdAt": 1797092160000
+  },
+  {
+   "id": 1228,
+   "retailer": "Target",
+   "product": "NeeDoh Fuzzball",
+   "location": "Tanforan",
+   "status": "confirmed",
+   "notes": "Cakez 8:15 AM Dec 12: Needohs fuzzball still in stock, image. Pokemon OOS there 7:58 AM.",
+   "link": "",
+   "createdAt": 1797092100000
+  },
+  {
+   "id": 1224,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign sleeved boosters",
+   "location": "Pleasant Hill",
+   "status": "confirmed",
+   "notes": "8:12 AM Dec 12: DLR sleeves in stock, no needohs.",
+   "link": "",
+   "createdAt": 1797091920000
+  },
+  {
+   "id": 1216,
+   "retailer": "Target",
+   "product": "One Piece sleeved boosters",
+   "location": "Shattuck",
+   "status": "spotted",
+   "notes": "orz 8:06 AM Dec 12 image-only post, OP sleeves inferred from image/channel. No price.",
+   "link": "",
+   "createdAt": 1797091560000
+  },
+  {
+   "id": 1230,
+   "retailer": "Target",
+   "product": "NeeDoh",
+   "location": "Landess, San Jose",
+   "status": "confirmed",
+   "notes": "Morning Dec 12 NeeDoh post(s) in #needoh channel: NeeDoh in stock at Landess Target.",
+   "link": "",
+   "createdAt": 1797091200000
+  },
+  {
+   "id": 1226,
+   "retailer": "Target",
+   "product": "NeeDoh Glow",
+   "location": "Serra, Daly City",
+   "status": "confirmed",
+   "notes": "Morning Dec 12: 4 boxes glow NeeDoh, 2-per-person limit.",
+   "link": "",
+   "createdAt": 1797091200000
+  },
+  {
+   "id": 1221,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon drop \u2014 tomorrow Dec 13 (UPCs expected)",
+   "location": "",
+   "status": "upcoming",
+   "notes": "Rafureshia 7:44 AM Dec 12 reposted X intel: Target Pokemon drop tomorrow 12/13 at select stores, UPCs expected. Intel/rumor, not confirmed stock today. X link in post, no retailer link.",
+   "link": "",
+   "createdAt": 1797090240000
+  },
+  {
+   "id": 1223,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign sleeved boosters",
+   "location": "Emeryville",
+   "status": "confirmed",
+   "notes": "7:37 AM Dec 12: DLR sleeves + 1 AS tech sticker in stock.",
+   "link": "",
+   "createdAt": 1797089820000
+  },
+  {
+   "id": 1220,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign sleeved boosters / NeeDoh",
+   "location": "Alameda",
+   "status": "confirmed",
+   "notes": "7:15 AM Dec 12: DLR sleeves + NeeDoh in stock. Later 11:28 AM report: Alameda Target OOS front & back (superseding).",
+   "link": "",
+   "createdAt": 1797088500000
+  },
   {
    "id": 1209,
    "retailer": "Target",
@@ -12061,6 +12321,66 @@
  ],
  "southBay": [
   {
+   "id": 1213,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon 30th battle decks",
+   "location": "Milpitas",
+   "status": "confirmed",
+   "notes": "11:02 AM Dec 12 post/image: 30th battle decks in stock. No price.",
+   "link": "",
+   "createdAt": 1797102120000
+  },
+  {
+   "id": 1215,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon Chaos Rising blister",
+   "location": "Milpitas",
+   "status": "confirmed",
+   "notes": "icema17 10:45 AM Dec 12: CRI blister(s) in stock, image. No price.",
+   "link": "",
+   "createdAt": 1797101100000
+  },
+  {
+   "id": 1227,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Bridgepointe / Colma / Redwood City / Metreon / Tanforan / Serra / Mountain View",
+   "status": "gone",
+   "notes": "OOS Dec 12: BP 7:01 AM (6 people), Colma 7:02 AM, RWC 7:17 AM, Metreon 7:22 AM, Tanforan 7:58 AM, Serra 5:18 PM prior context, MTV Target 10:33 AM. Best Buy MTV also OOS 10:07 AM.",
+   "link": "",
+   "createdAt": 1797100380000
+  },
+  {
+   "id": 1235,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Mountain View",
+   "status": "gone",
+   "notes": "Kjsf84 10:07 AM Dec 12: Best Buy Mountain View OOS.",
+   "link": "",
+   "createdAt": 1797098820000
+  },
+  {
+   "id": 1229,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG",
+   "location": "Cupertino / The Plant, San Jose / Story Road, San Jose / Hillsdale, San Jose",
+   "status": "gone",
+   "notes": "OOS Dec 12: Cupertino 7:09 AM, Plant 7:31 AM, Story 8:06 AM, Hillsdale Pokemon OOS 9:50 AM.",
+   "link": "",
+   "createdAt": 1797097800000
+  },
+  {
+   "id": 1230,
+   "retailer": "Target",
+   "product": "NeeDoh",
+   "location": "Landess, San Jose",
+   "status": "confirmed",
+   "notes": "Morning Dec 12 NeeDoh post(s) in #needoh channel: NeeDoh in stock at Landess Target.",
+   "link": "",
+   "createdAt": 1797091200000
+  },
+  {
    "id": 1207,
    "retailer": "Target",
    "product": "Pok\u00e9mon Delta Reign sleeves",
@@ -12149,69 +12469,9 @@
    "notes": "Still has delta sleeves 3:58 PM. No link in post.",
    "link": "",
    "createdAt": 1797033480000
-  },
-  {
-   "id": 1176,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon Delta Reign sleeved boosters",
-   "location": "Coleman, Santa Clara",
-   "status": "confirmed",
-   "notes": "Sleeves only (and sports) 3:10 PM. No link in post.",
-   "link": "",
-   "createdAt": 1797030600000
-  },
-  {
-   "id": 1164,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon Delta Reign sleeved boosters",
-   "location": "Cupertino",
-   "status": "confirmed",
-   "notes": "Sleeves only 3:06 PM. No link in post.",
-   "link": "",
-   "createdAt": 1797030360000
-  },
-  {
-   "id": 1166,
-   "retailer": "Barnes & Noble",
-   "product": "Pok\u00e9mon Delta Reign bundles",
-   "location": "Stevens Creek, San Jose",
-   "status": "confirmed",
-   "notes": "Still has DLR bundles 1:21 PM. No link in post.",
-   "link": "",
-   "createdAt": 1797024060000
-  },
-  {
-   "id": 1163,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon Delta Reign booster packs",
-   "location": "Silver Creek, San Jose",
-   "status": "confirmed",
-   "notes": "Only product left 12:48 PM. No link in post.",
-   "link": "",
-   "createdAt": 1797022080000
-  },
-  {
-   "id": 1127,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon Delta Reign sleeved boosters",
-   "location": "Westgate, San Jose",
-   "status": "confirmed",
-   "notes": "Lots of sleeves left 11:44 AM, pegs full in photo.",
-   "link": "",
-   "createdAt": 1797018240000
-  },
-  {
-   "id": 1124,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon Delta Reign sleeved boosters",
-   "location": "Santa Clara",
-   "status": "spotted",
-   "notes": "Photo of stocked shelf 11:18 AM.",
-   "link": "",
-   "createdAt": 1797016680000
   }
  ],
  "counts": {
-  "total": 1205
+  "total": 1231
  }
 }
