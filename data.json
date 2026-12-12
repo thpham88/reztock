@@ -1,13 +1,33 @@
 {
- "generatedAt": 1797065454277,
- "lastSweepAt": 1797061200000,
+ "generatedAt": 1797087325763,
+ "lastSweepAt": 1797085200000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. No line counts, chairs, or wristband/ticket intel in the 6:43 PM-12:43 AM window. Only signal was a vague Target Sunday-drop camping discussion (9:30-10:00 PM, ~6am suggested, select locations only, no store named, no counts) \u2014 too thin to act on. In-window stock was mostly OOS (Saratoga, Bayfair, Pleasant Hill Targets; Antioch Walmart) plus last Delta Reign sleeves at Target Holger 11:19 PM and two Target drawing wins.",
+  "text": "Nothing worth lining up for right now. Only line intel in window: BP Target 6 people at 6:20 AM with no product named and no wristband/ticket info \u2014 thin, single mention. Five Below lines (Cottle ~36) are a non-counted retailer. No confirmed stock, no line counts at other counted stores, Costco pins unchanged (Tracy Depot: UPC on order 33,840 exp 12/16, OH 0).",
   "where": "",
-  "checkAt": 1797064980000
+  "checkAt": 1797086580000
  },
  "alerts": [
+  {
+   "id": 1209,
+   "retailer": "Target",
+   "product": "Pokemon (product not named) \u2014 line forming",
+   "location": "Bridgepointe (BP)",
+   "status": "spotted",
+   "notes": "6 people in line at BP Target per JjH 6:20 AM Dec 12. No product named, no wristband/ticket intel. Thin signal only \u2014 not a confirmed drop. No link in Discord post.",
+   "link": "",
+   "createdAt": 1797085200000
+  },
+  {
+   "id": 1208,
+   "retailer": "Target",
+   "product": "Delta Sleeves",
+   "location": "Davis",
+   "status": "gone",
+   "notes": "All gone per Froggywalk 1:57 AM Dec 12 \u2014 went around 10-11 PM prior evening. No quantity/price/limit in post. No link in Discord post.",
+   "link": "",
+   "createdAt": 1797069420000
+  },
   {
    "id": 1201,
    "retailer": "Target",
@@ -12192,6 +12212,6 @@
   }
  ],
  "counts": {
-  "total": 1203
+  "total": 1205
  }
 }
