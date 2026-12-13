@@ -1,13 +1,73 @@
 {
- "generatedAt": 1797130664557,
- "lastSweepAt": 1797126300000,
+ "generatedAt": 1797152095551,
+ "lastSweepAt": 1797147780000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. Sweep 12:43-6:43 PM PT Dec 12 found small in-stock sightings (Perfect Order ETBs at Best Buy Emeryville/Dublin, Delta sleeves at Target/Barnes & Noble Emeryville, sleeved boosters at Walmart Hesperian) with no line, wristband, or quantity intel, and widespread Target out-of-stock reports across the South Bay and beyond. No One Piece or NeeDoh at counted stores. Signals are thin and scattered \u2014 not worth Ethan's drive.",
+  "text": "Nothing worth lining up for right now. Sweep 6:43 PM-12:43 AM PT Dec 12-13 found Best Buy tracker stock (Perfect Order ETBs, 30th bundles, battle decks at several stores, scanned 11:07 PM) with no line/wristband intel, and a rumored Target UPC drop Sun Dec 13 at select stores only (~$250+tax, no confirmed store list, no confirmed lines \u2014 speculation only). Dublin Best Buy 30th bundles for Dec 13 are unconfirmed and showing no stock at 12:22 AM. Signals are thin and unconfirmed \u2014 not worth lining up on a rumor.",
   "where": "",
-  "checkAt": 1797129780000
+  "checkAt": 1797151380000
  },
  "alerts": [
+  {
+   "id": 1257,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon UPCs \u2014 Dec 13 drop (select stores, unconfirmed)",
+   "location": "",
+   "status": "upcoming",
+   "notes": "~$250+tax discussed 11:43 PM Dec 12; NOT all Targets (Manny 11:36 PM), no confirmed store list. Possible Ascended Heroes posters too (rumor). Limits discussed: Holger 2/SKU, East Bay 1, Santa Clara 1-2. No link in Discord post.",
+   "link": "",
+   "createdAt": 1797147780000
+  },
+  {
+   "id": 1261,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG 30th Celebration Booster Bundle",
+   "location": "San Francisco (13th & Harrison) / San Rafael / Milpitas / Pinole",
+   "status": "confirmed",
+   "notes": "Julia scan last scanned 11:07 PM Dec 12, posted 11:42 PM: SF 2, San Rafael 3, Milpitas 3, Pinole 3. Zero: San Carlos, Union City, Emeryville, Plant, Colma, El Camino, Dublin, Blossom Hill. SKU 6685573. No link in Discord post.",
+   "link": "",
+   "createdAt": 1797147720000
+  },
+  {
+   "id": 1260,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon Battle Deck (Espeon/Umbreon)",
+   "location": "San Francisco / Emeryville / San Rafael / El Camino Real / Milpitas / Soquel",
+   "status": "confirmed",
+   "notes": "Julia scan 11:07 PM Dec 12: SF 1, Emeryville 1, San Rafael 8, El Camino Real 7, Milpitas 6, Soquel 3. Zero San Carlos/Union City/Colma/Dublin. SKU 6685570. No link in Discord post.",
+   "link": "",
+   "createdAt": 1797147720000
+  },
+  {
+   "id": 1259,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon Perfect Order ETB",
+   "location": "San Carlos / Emeryville / Dublin / San Rafael / Soquel / El Camino Real / Milpitas / The Plant / Vallejo",
+   "status": "confirmed",
+   "notes": "Julia scan 11:07 PM Dec 12: San Carlos 16, Emeryville 5, Dublin 11, San Rafael 12, Soquel 18, El Camino Real 30, Milpitas 30, Plant 11, Vallejo 9. Zero Union City/Colma. SKU 6668618. No link in Discord post.",
+   "link": "",
+   "createdAt": 1797147720000
+  },
+  {
+   "id": 1258,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon 30th Celebration Booster Bundle \u2014 possible Dec 13",
+   "location": "Dublin",
+   "status": "upcoming",
+   "notes": "Manny 10:47 PM Dec 12: Dublin SHOULD have bundles tomorrow, maybe first 10-12 people. Caveat: AYoung1K 12:22 AM Dec 13 'No stock is showing'; Julia scan showed Dublin 0. Unconfirmed. No link in Discord post.",
+   "link": "",
+   "createdAt": 1797144420000
+  },
+  {
+   "id": 1262,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (unspecified)",
+   "location": "Napa / Pleasant Hill / Serra / Fremont Hub / San Rafael",
+   "status": "gone",
+   "notes": "Hard OOS Dec 12: Napa 7:05 PM, Pleasant Hill 7:16 PM, Serra 7:27 PM, Fremont Hub 8:09 PM (both servers), San Rafael 10:17 PM. No links.",
+   "link": "",
+   "createdAt": 1797142620000
+  },
   {
    "id": 1237,
    "retailer": "Online",
@@ -12531,6 +12591,36 @@
  ],
  "southBay": [
   {
+   "id": 1261,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG 30th Celebration Booster Bundle",
+   "location": "San Francisco (13th & Harrison) / San Rafael / Milpitas / Pinole",
+   "status": "confirmed",
+   "notes": "Julia scan last scanned 11:07 PM Dec 12, posted 11:42 PM: SF 2, San Rafael 3, Milpitas 3, Pinole 3. Zero: San Carlos, Union City, Emeryville, Plant, Colma, El Camino, Dublin, Blossom Hill. SKU 6685573. No link in Discord post.",
+   "link": "",
+   "createdAt": 1797147720000
+  },
+  {
+   "id": 1260,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon Battle Deck (Espeon/Umbreon)",
+   "location": "San Francisco / Emeryville / San Rafael / El Camino Real / Milpitas / Soquel",
+   "status": "confirmed",
+   "notes": "Julia scan 11:07 PM Dec 12: SF 1, Emeryville 1, San Rafael 8, El Camino Real 7, Milpitas 6, Soquel 3. Zero San Carlos/Union City/Colma/Dublin. SKU 6685570. No link in Discord post.",
+   "link": "",
+   "createdAt": 1797147720000
+  },
+  {
+   "id": 1259,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon Perfect Order ETB",
+   "location": "San Carlos / Emeryville / Dublin / San Rafael / Soquel / El Camino Real / Milpitas / The Plant / Vallejo",
+   "status": "confirmed",
+   "notes": "Julia scan 11:07 PM Dec 12: San Carlos 16, Emeryville 5, Dublin 11, San Rafael 12, Soquel 18, El Camino Real 30, Milpitas 30, Plant 11, Vallejo 9. Zero Union City/Colma. SKU 6668618. No link in Discord post.",
+   "link": "",
+   "createdAt": 1797147720000
+  },
+  {
    "id": 1253,
    "retailer": "Target",
    "product": "Pok\u00e9mon (unspecified)",
@@ -12649,39 +12739,9 @@
    "notes": "NeeDoh Squeeza full display box and NeeDoh Fuzzballs about half a box, 5:44 PM. No link in post.",
    "link": "",
    "createdAt": 1797039840000
-  },
-  {
-   "id": 1196,
-   "retailer": "Best Buy",
-   "product": "NeeDoh battle ducks / Pok\u00e9mon Perfect Order ETB",
-   "location": "Sc (as posted, likely Santa Clara)",
-   "status": "confirmed",
-   "notes": "NeeDoh battle ducks and 2 black totes of Perfect Order ETBs, 5:25 PM; store abbreviated 'Sc' in post. No link in post.",
-   "link": "",
-   "createdAt": 1797038700000
-  },
-  {
-   "id": 1174,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon packs (product unspecified)",
-   "location": "Coleman, Santa Clara",
-   "status": "spotted",
-   "notes": "Packs at Coleman 4:39 PM; product unspecified in text. No link in post.",
-   "link": "",
-   "createdAt": 1797035940000
-  },
-  {
-   "id": 1173,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon Delta Reign sleeved boosters",
-   "location": "The Plant, San Jose",
-   "status": "confirmed",
-   "notes": "Sleeves 4:03 PM; again 4:36 PM 'hella in this box'. No link in post.",
-   "link": "",
-   "createdAt": 1797035760000
   }
  ],
  "counts": {
-  "total": 1252
+  "total": 1258
  }
 }
