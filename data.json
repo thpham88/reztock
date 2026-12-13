@@ -1,13 +1,113 @@
 {
- "generatedAt": 1797152095551,
- "lastSweepAt": 1797147780000,
+ "generatedAt": 1797173440700,
+ "lastSweepAt": 1797172980000,
  "verdict": {
-  "lineUp": false,
-  "text": "Nothing worth lining up for right now. Sweep 6:43 PM-12:43 AM PT Dec 12-13 found Best Buy tracker stock (Perfect Order ETBs, 30th bundles, battle decks at several stores, scanned 11:07 PM) with no line/wristband intel, and a rumored Target UPC drop Sun Dec 13 at select stores only (~$250+tax, no confirmed store list, no confirmed lines \u2014 speculation only). Dublin Best Buy 30th bundles for Dec 13 are unconfirmed and showing no stock at 12:22 AM. Signals are thin and unconfirmed \u2014 not worth lining up on a rumor.",
-  "where": "",
-  "checkAt": 1797151380000
+  "lineUp": true,
+  "text": "LINE UP \u2014 go now only to the shortest lines for today's Target UPC drop. Sun Dec 13 drop is UPCs only per multiple reports (koiking 5:08 AM, east coast UPC reports 6:32 AM); lines are already long at most stores by 6:43 AM: Cottle 30, Cupertino 30+, Colma 30+, Serra 20, Bridgepointe SM 20, Vallejo 20+, Story ~19. Shortest counted lines: The Plant 3 (6:18 AM), Mountain View 5 (6:01 AM, stock still unconfirmed there at 6:41 AM), Morgan Hill 5 (6:21 AM), Silver Creek 8 (6:13 AM), Pleasant Hill nobody at 5:32 AM. Avoid RWC \u2014 manager said no Pokemon today despite 7 in line; Pac (Pacific Commons) 10-15 in line but was told yesterday it would have nothing, stock uncertain. No wristband/ticket intel anywhere. No other retailer had any in-window stock.",
+  "where": "Target The Plant / Mountain View / Morgan Hill / Silver Creek / Pleasant Hill (shortest lines for UPC drop)",
+  "checkAt": 1797172980000
  },
  "alerts": [
+  {
+   "id": 1272,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon UPCs \u2014 Dec 13 drop lines (South Bay)",
+   "location": "Cottle / Cupertino / Story / McKee / Holger / Westgate + more",
+   "status": "spotted",
+   "notes": "Lines AM Dec 13: Cottle 30 (6:43, was 23 at 6:17, 4 at 4:24), Cupertino 30+ (5:24, 15 at 4:31), Story ~19 (6:32), McKee 14 (5:31), Holger 11 (6:27), Westgate 11 (6:07), Oakridge 10 (6:08), Silver Creek 8 (6:13), MH 5 (6:21), MTV 5 (6:01, confirmation still asked 6:41), Plant 3 (6:18). Sunnyvale no one 2:10 AM, no count later. No wristband/ticket intel. No link.",
+   "link": "",
+   "createdAt": 1797172980000
+  },
+  {
+   "id": 1268,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon UPCs \u2014 Dec 13 drop line",
+   "location": "Vallejo",
+   "status": "spotted",
+   "notes": "Just slightly 20+ in line at 6:42 AM, cross-posted in both servers. No wristband/ticket intel. No link in Discord post.",
+   "link": "",
+   "createdAt": 1797172920000
+  },
+  {
+   "id": 1267,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (none today)",
+   "location": "Redwood City (RWC)",
+   "status": "gone",
+   "notes": "Manager said no Pokemon today (Momo 6:42 AM), despite 7 in line at 5:58 AM. No link in Discord post.",
+   "link": "",
+   "createdAt": 1797172920000
+  },
+  {
+   "id": 1266,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta (leftover stock)",
+   "location": "Walnut Creek",
+   "status": "spotted",
+   "notes": "Scooby-Doo 6:42 AM: Walnut Creek only has Delta stuff left over from Friday event. No line count, no price. No link in Discord post.",
+   "link": "",
+   "createdAt": 1797172920000
+  },
+  {
+   "id": 1265,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (Dec 13 drop, product not named) \u2014 line forming, stock uncertain",
+   "location": "Pac (Pacific Commons)",
+   "status": "spotted",
+   "notes": "Line 10-15 at 6:04 AM; jlodream 6:41 AM: told yesterday they weren't gonna have anything, maybe shipment late. Stock unconfirmed. No link in Discord post.",
+   "link": "",
+   "createdAt": 1797172860000
+  },
+  {
+   "id": 1269,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon UPCs \u2014 Dec 13 drop lines (SF/Peninsula)",
+   "location": "Colma / Serra / Bridgepointe San Mateo / Tanforan / Hillsdale",
+   "status": "spotted",
+   "notes": "Lines AM Dec 13: Colma 30+ (6:35, 20+ at 5:26, 15 at 4:58), Serra 20 (6:39, 12 at 4:50), BP SM 20 (6:13, thread said 14), Tanforan ~15 (6:13), Hillsdale ghost chairs only (2:33 AM thread, no people count). RWC 7 in line but manager said no Pokemon today (separate alert). No wristband/ticket intel. No link.",
+   "link": "",
+   "createdAt": 1797172740000
+  },
+  {
+   "id": 1264,
+   "retailer": "Target",
+   "product": "NeeDoh (specific product not named) \u2014 separate line forming",
+   "location": "Story Road, San Jose",
+   "status": "spotted",
+   "notes": "LiquidSake 6:38-6:39 AM: usually separate lines at Story; possibly 1-2 in NeeDoh line. Main line ~19 at 6:32 AM. NeeDoh stock not confirmed. No link in Discord post.",
+   "link": "",
+   "createdAt": 1797172740000
+  },
+  {
+   "id": 1263,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon UPCs \u2014 Sun Dec 13 drop (only UPCs per reports)",
+   "location": "",
+   "status": "upcoming",
+   "notes": "koiking 5:08 AM: only UPCs this Target drop (per other states); 5:24 AM maybe UPCs for some targets; Teim 6:32 AM: plenty of east coast UPC reports, mostly UPCs, couple stores misc products. Lines forming at 26+ Targets (see line alerts). No price stated. No link in Discord post.",
+   "link": "",
+   "createdAt": 1797172320000
+  },
+  {
+   "id": 1271,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon UPCs \u2014 Dec 13 drop line",
+   "location": "Sisk Road (Modesto)",
+   "status": "spotted",
+   "notes": "10 people in line at 6:26 AM. No wristband/ticket intel. No link in Discord post.",
+   "link": "",
+   "createdAt": 1797171960000
+  },
+  {
+   "id": 1270,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon UPCs \u2014 Dec 13 drop lines (East Bay)",
+   "location": "San Ramon (SR) / A Street Hayward / Albany / Pleasant Hill",
+   "status": "spotted",
+   "notes": "Lines AM Dec 13: SR 13-14 confirmed 6:06 AM (6 at 5:24), A Street Hayward 6 (6:17), Albany 6 (5:26), Pleasant Hill nobody at 5:32 AM \u2014 shortest East Bay line. Pac 10-15 filed separately (stock uncertain). No wristband/ticket intel. No link.",
+   "link": "",
+   "createdAt": 1797171420000
+  },
   {
    "id": 1257,
    "retailer": "Target",
@@ -12591,6 +12691,26 @@
  ],
  "southBay": [
   {
+   "id": 1272,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon UPCs \u2014 Dec 13 drop lines (South Bay)",
+   "location": "Cottle / Cupertino / Story / McKee / Holger / Westgate + more",
+   "status": "spotted",
+   "notes": "Lines AM Dec 13: Cottle 30 (6:43, was 23 at 6:17, 4 at 4:24), Cupertino 30+ (5:24, 15 at 4:31), Story ~19 (6:32), McKee 14 (5:31), Holger 11 (6:27), Westgate 11 (6:07), Oakridge 10 (6:08), Silver Creek 8 (6:13), MH 5 (6:21), MTV 5 (6:01, confirmation still asked 6:41), Plant 3 (6:18). Sunnyvale no one 2:10 AM, no count later. No wristband/ticket intel. No link.",
+   "link": "",
+   "createdAt": 1797172980000
+  },
+  {
+   "id": 1264,
+   "retailer": "Target",
+   "product": "NeeDoh (specific product not named) \u2014 separate line forming",
+   "location": "Story Road, San Jose",
+   "status": "spotted",
+   "notes": "LiquidSake 6:38-6:39 AM: usually separate lines at Story; possibly 1-2 in NeeDoh line. Main line ~19 at 6:32 AM. NeeDoh stock not confirmed. No link in Discord post.",
+   "link": "",
+   "createdAt": 1797172740000
+  },
+  {
    "id": 1261,
    "retailer": "Best Buy",
    "product": "Pok\u00e9mon TCG 30th Celebration Booster Bundle",
@@ -12719,29 +12839,9 @@
    "notes": "In stock, last ones from what poster saw, 11:19 PM Dec 11, photo. No link in post.",
    "link": "",
    "createdAt": 1797059940000
-  },
-  {
-   "id": 1200,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG",
-   "location": "Saratoga",
-   "status": "gone",
-   "notes": "OOS 7:21 PM Dec 11, photo only, product not named. No link in post.",
-   "link": "",
-   "createdAt": 1797045660000
-  },
-  {
-   "id": 1172,
-   "retailer": "Barnes & Noble",
-   "product": "NeeDoh Squeeza / NeeDoh Fuzzballs",
-   "location": "Los Gatos",
-   "status": "confirmed",
-   "notes": "NeeDoh Squeeza full display box and NeeDoh Fuzzballs about half a box, 5:44 PM. No link in post.",
-   "link": "",
-   "createdAt": 1797039840000
   }
  ],
  "counts": {
-  "total": 1258
+  "total": 1268
  }
 }
