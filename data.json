@@ -1,13 +1,283 @@
 {
- "generatedAt": 1797173440700,
- "lastSweepAt": 1797172980000,
+ "generatedAt": 1797195343856,
+ "lastSweepAt": 1797195328148,
  "verdict": {
-  "lineUp": true,
-  "text": "LINE UP \u2014 go now only to the shortest lines for today's Target UPC drop. Sun Dec 13 drop is UPCs only per multiple reports (koiking 5:08 AM, east coast UPC reports 6:32 AM); lines are already long at most stores by 6:43 AM: Cottle 30, Cupertino 30+, Colma 30+, Serra 20, Bridgepointe SM 20, Vallejo 20+, Story ~19. Shortest counted lines: The Plant 3 (6:18 AM), Mountain View 5 (6:01 AM, stock still unconfirmed there at 6:41 AM), Morgan Hill 5 (6:21 AM), Silver Creek 8 (6:13 AM), Pleasant Hill nobody at 5:32 AM. Avoid RWC \u2014 manager said no Pokemon today despite 7 in line; Pac (Pacific Commons) 10-15 in line but was told yesterday it would have nothing, stock uncertain. No wristband/ticket intel anywhere. No other retailer had any in-window stock.",
-  "where": "Target The Plant / Mountain View / Morgan Hill / Silver Creek / Pleasant Hill (shortest lines for UPC drop)",
-  "checkAt": 1797172980000
+  "lineUp": false,
+  "text": "Nothing worth lining up for right now. This morning's Target UPC drop lines already happened and cleared: Story Road ~19 and Silver Creek ~8 at opening, Colma/Serramonte lines formed, but by mid-morning leftover UPCs were sitting with NO line at Sunnyvale (7:12 AM) and Santa Clara (7:39/8:02 AM), and leftovers were also confirmed at Hillsdale, Gilroy, Story Road, Alameda, San Ramon, Coddingtown, Marina, A Street and Oakridge (12:22 PM). No wristband or ticket intel anywhere. Fairfield, Vacaville, Vallejo, Landess and Silver Creek (Pokemon) were OOS. No new drop is announced to line up for; the only dated items are Target drawing purchase deadlines Dec 14 10 AM CT (already-selected winners) and Best Buy Prismatic ETB invites (82% of poll got none). Go-now leftovers, not a line-up.",
+  "where": "",
+  "checkAt": 1797194580000
  },
  "alerts": [
+  {
+   "id": 1299,
+   "retailer": "Target",
+   "product": "NeeDoh Nice Cube",
+   "location": "Hillsdale",
+   "status": "confirmed",
+   "notes": "NeeDoh / Nice Cube reported in stock morning Dec 13. No link in post.",
+   "link": "",
+   "createdAt": 1797195328148
+  },
+  {
+   "id": 1285,
+   "retailer": "Target",
+   "product": "Pokemon TCG 30th Celebration UPC + 30th bundles",
+   "location": "San Ramon",
+   "status": "confirmed",
+   "notes": "UPCs + 30th bundles in stock, morning Dec 13. No link in post.",
+   "link": "",
+   "createdAt": 1797195313557
+  },
+  {
+   "id": 1291,
+   "retailer": "Target",
+   "product": "Pokemon TCG stock (product not named in post)",
+   "location": "Oakridge",
+   "status": "confirmed",
+   "notes": "Photos in stock 12:22 PM (blinky), product not named in text. No link in post.",
+   "link": "",
+   "createdAt": 1797193320000
+  },
+  {
+   "id": 1297,
+   "retailer": "Online",
+   "product": "Target drawing selections - Pokemon TCG box + 30th binder + One Piece Shanks item",
+   "location": "Target drawing (online)",
+   "status": "spotted",
+   "notes": "Multiple drawing selections reported 8:35-10:52 AM: Pokemon TCG box below MSRP (postal007 10:32 AM), 30th binder collection (togepietas 10:46 AM, pnayctwmn23 10:52 AM), One Piece Shanks item via email check (orz 8:35 AM). Purchase deadline Dec 14 10 AM CT. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1797186720000
+  },
+  {
+   "id": 1295,
+   "retailer": "Target",
+   "product": "NeeDoh",
+   "location": "Sunnyvale",
+   "status": "confirmed",
+   "notes": "Photo in stock 9:43 AM (Mikey). Specific product not named beyond NeeDoh. No link in post.",
+   "link": "",
+   "createdAt": 1797183780000
+  },
+  {
+   "id": 1298,
+   "retailer": "Best Buy",
+   "product": "Pokemon TCG Prismatic ETB - invite/drawing",
+   "location": "",
+   "status": "upcoming",
+   "notes": "Julia poll closed 9:40 AM: 'Did you get Prismatic ETB Invite?' 82% No. Invite/drawing intel only, no link in post.",
+   "link": "",
+   "createdAt": 1797183600000
+  },
+  {
+   "id": 1286,
+   "retailer": "Target",
+   "product": "Pokemon TCG 30th Celebration UPC",
+   "location": "Marina",
+   "status": "confirmed",
+   "notes": "UPCs in stock 9:28 AM (KAZ); leftover UPCs photo 9:32 AM (Julia). No link in post.",
+   "link": "",
+   "createdAt": 1797182880000
+  },
+  {
+   "id": 1294,
+   "retailer": "Target",
+   "product": "One Piece sleeved booster packs",
+   "location": "Shattuck",
+   "status": "confirmed",
+   "notes": "Still has One Piece sleeved packs, photo, 9:20 AM (Grim). No price stated, no link in post.",
+   "link": "",
+   "createdAt": 1797182400000
+  },
+  {
+   "id": 1289,
+   "retailer": "Best Buy",
+   "product": "Pokemon TCG Perfect Order ETB",
+   "location": "Emeryville",
+   "status": "confirmed",
+   "notes": "5 Perfect Order (POR) ETBs in stock, morning Dec 13; Manny comment 9:02 AM. No price stated, no link in post.",
+   "link": "",
+   "createdAt": 1797181320000
+  },
+  {
+   "id": 1287,
+   "retailer": "Target",
+   "product": "Pokemon TCG 30th Celebration UPC",
+   "location": "Birdcage / Sunrise (Sacramento)",
+   "status": "confirmed",
+   "notes": "Photo in stock as of 9 AM (Ho-No). No link in post.",
+   "link": "",
+   "createdAt": 1797181320000
+  },
+  {
+   "id": 1284,
+   "retailer": "Target",
+   "product": "Pokemon TCG 30th Celebration UPC - leftovers",
+   "location": "Coddingtown",
+   "status": "confirmed",
+   "notes": "Photo, leftover UPCs in stock 8:40 AM (Jj). No link in post.",
+   "link": "",
+   "createdAt": 1797180000000
+  },
+  {
+   "id": 1290,
+   "retailer": "Target",
+   "product": "Pokemon TCG 30th Celebration UPC",
+   "location": "A Street (Hayward)",
+   "status": "confirmed",
+   "notes": "UPCs in back, ask electronics, in stock 8:25 AM (Oreon). No link in post.",
+   "link": "",
+   "createdAt": 1797179100000
+  },
+  {
+   "id": 1282,
+   "retailer": "Target",
+   "product": "Pokemon TCG 30th Celebration UPC",
+   "location": "Alameda",
+   "status": "confirmed",
+   "notes": "UPC pallet in stock, photo, morning Dec 13. No link in post.",
+   "link": "",
+   "createdAt": 1797177900000
+  },
+  {
+   "id": 1281,
+   "retailer": "Target",
+   "product": "One Piece gift set",
+   "location": "Alameda",
+   "status": "confirmed",
+   "notes": "One Piece gift set in stock alongside UPC pallet, photo, morning Dec 13. No price stated, no link in post.",
+   "link": "",
+   "createdAt": 1797177900000
+  },
+  {
+   "id": 1283,
+   "retailer": "Target",
+   "product": "Pokemon TCG 30th Celebration UPC",
+   "location": "Story Road",
+   "status": "confirmed",
+   "notes": "Photo in stock 7:58 AM (Rafureshia); ~19 people had lined up earlier. Also server 2 photo 8:19 AM. No link in post.",
+   "link": "",
+   "createdAt": 1797177480000
+  },
+  {
+   "id": 1278,
+   "retailer": "Target",
+   "product": "Pokemon TCG 30th Celebration UPC",
+   "location": "Santa Clara",
+   "status": "confirmed",
+   "notes": "Photo in stock 7:39 AM (Tagmelon), no line; also server 2 photo 8:02 AM (Lilaznkid), no line. No link in post.",
+   "link": "",
+   "createdAt": 1797176340000
+  },
+  {
+   "id": 1280,
+   "retailer": "Target",
+   "product": "Pokemon TCG 30th Celebration UPC",
+   "location": "Fairfield",
+   "status": "gone",
+   "notes": "OOS at opening 7:37 AM (Rafureshia). No link in post.",
+   "link": "",
+   "createdAt": 1797176220000
+  },
+  {
+   "id": 1274,
+   "retailer": "Target",
+   "product": "Pokemon TCG 30th Celebration UPC",
+   "location": "Vacaville",
+   "status": "gone",
+   "notes": "OOS at opening 7:37 AM (Rafureshia). No link in post.",
+   "link": "",
+   "createdAt": 1797176220000
+  },
+  {
+   "id": 1296,
+   "retailer": "Target",
+   "product": "NeeDoh Glitter and Glow",
+   "location": "Alameda",
+   "status": "confirmed",
+   "notes": "Glitter and glow NeeDoh in holiday section in stock 7:33 AM (orz). No link in post.",
+   "link": "",
+   "createdAt": 1797175980000
+  },
+  {
+   "id": 1279,
+   "retailer": "Target",
+   "product": "Pokemon TCG 30th Celebration UPC - leftovers",
+   "location": "Hillsdale",
+   "status": "confirmed",
+   "notes": "Still have UPCs 7:24 AM (nstar); leftover UPCs again 8:29 AM (Julia). No link in post.",
+   "link": "",
+   "createdAt": 1797175440000
+  },
+  {
+   "id": 1293,
+   "retailer": "Target",
+   "product": "NeeDoh",
+   "location": "Story Road",
+   "status": "confirmed",
+   "notes": "Photo in stock 7:21 AM (Dela). Specific product not named beyond NeeDoh. No link in post.",
+   "link": "",
+   "createdAt": 1797175260000
+  },
+  {
+   "id": 1288,
+   "retailer": "Target",
+   "product": "Pokemon TCG Delta Reign ETB",
+   "location": "Manteca",
+   "status": "spotted",
+   "notes": "No Pokemon except 1 DLR ETB 7:21 AM (Crodimmu) - effectively OOS otherwise. No link in post.",
+   "link": "",
+   "createdAt": 1797175260000
+  },
+  {
+   "id": 1277,
+   "retailer": "Target",
+   "product": "Pokemon TCG 30th Celebration UPC",
+   "location": "Landess",
+   "status": "gone",
+   "notes": "Reported 'nothing' / OOS 7:15 AM (Selena). No link in post.",
+   "link": "",
+   "createdAt": 1797174900000
+  },
+  {
+   "id": 1276,
+   "retailer": "Target",
+   "product": "Pokemon TCG 30th Celebration UPC - leftovers",
+   "location": "Sunnyvale",
+   "status": "confirmed",
+   "notes": "Leftover UPCs in stock 7:12 AM (Rafureshia), explicitly no line. No link in post.",
+   "link": "",
+   "createdAt": 1797174720000
+  },
+  {
+   "id": 1275,
+   "retailer": "Target",
+   "product": "Pokemon TCG 30th Celebration UPC",
+   "location": "Silver Creek",
+   "status": "gone",
+   "notes": "Reported 'nothing' / OOS 7:12 AM (pnayctwmn23); ~8 people had lined up earlier. No link in post.",
+   "link": "",
+   "createdAt": 1797174720000
+  },
+  {
+   "id": 1273,
+   "retailer": "Target",
+   "product": "Pokemon TCG 30th Celebration UPC",
+   "location": "Gilroy",
+   "status": "confirmed",
+   "notes": "Photo of stock in stock 7:12 AM (Bhangg8); second photo post 7:44 AM (x2daz). No link in post.",
+   "link": "",
+   "createdAt": 1797174720000
+  },
+  {
+   "id": 1292,
+   "retailer": "Target",
+   "product": "Pokemon TCG 30th Celebration UPC",
+   "location": "Vallejo",
+   "status": "gone",
+   "notes": "No Pokemon 6:57 AM thread; no Sunday pallets at Vallejo/Vacaville/Fairfield 7:14 AM (DiiiRT). No link in post.",
+   "link": "",
+   "createdAt": 1797173820000
+  },
   {
    "id": 1272,
    "retailer": "Target",
@@ -12691,6 +12961,46 @@
  ],
  "southBay": [
   {
+   "id": 1295,
+   "retailer": "Target",
+   "product": "NeeDoh",
+   "location": "Sunnyvale",
+   "status": "confirmed",
+   "notes": "Photo in stock 9:43 AM (Mikey). Specific product not named beyond NeeDoh. No link in post.",
+   "link": "",
+   "createdAt": 1797183780000
+  },
+  {
+   "id": 1278,
+   "retailer": "Target",
+   "product": "Pokemon TCG 30th Celebration UPC",
+   "location": "Santa Clara",
+   "status": "confirmed",
+   "notes": "Photo in stock 7:39 AM (Tagmelon), no line; also server 2 photo 8:02 AM (Lilaznkid), no line. No link in post.",
+   "link": "",
+   "createdAt": 1797176340000
+  },
+  {
+   "id": 1276,
+   "retailer": "Target",
+   "product": "Pokemon TCG 30th Celebration UPC - leftovers",
+   "location": "Sunnyvale",
+   "status": "confirmed",
+   "notes": "Leftover UPCs in stock 7:12 AM (Rafureshia), explicitly no line. No link in post.",
+   "link": "",
+   "createdAt": 1797174720000
+  },
+  {
+   "id": 1273,
+   "retailer": "Target",
+   "product": "Pokemon TCG 30th Celebration UPC",
+   "location": "Gilroy",
+   "status": "confirmed",
+   "notes": "Photo of stock in stock 7:12 AM (Bhangg8); second photo post 7:44 AM (x2daz). No link in post.",
+   "link": "",
+   "createdAt": 1797174720000
+  },
+  {
    "id": 1272,
    "retailer": "Target",
    "product": "Pok\u00e9mon UPCs \u2014 Dec 13 drop lines (South Bay)",
@@ -12799,49 +13109,9 @@
    "notes": "OOS Dec 12: BP 7:01 AM (6 people), Colma 7:02 AM, RWC 7:17 AM, Metreon 7:22 AM, Tanforan 7:58 AM, Serra 5:18 PM prior context, MTV Target 10:33 AM. Best Buy MTV also OOS 10:07 AM.",
    "link": "",
    "createdAt": 1797100380000
-  },
-  {
-   "id": 1235,
-   "retailer": "Best Buy",
-   "product": "Pok\u00e9mon TCG",
-   "location": "Mountain View",
-   "status": "gone",
-   "notes": "Kjsf84 10:07 AM Dec 12: Best Buy Mountain View OOS.",
-   "link": "",
-   "createdAt": 1797098820000
-  },
-  {
-   "id": 1229,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG",
-   "location": "Cupertino / The Plant, San Jose / Story Road, San Jose / Hillsdale, San Jose",
-   "status": "gone",
-   "notes": "OOS Dec 12: Cupertino 7:09 AM, Plant 7:31 AM, Story 8:06 AM, Hillsdale Pokemon OOS 9:50 AM.",
-   "link": "",
-   "createdAt": 1797097800000
-  },
-  {
-   "id": 1230,
-   "retailer": "Target",
-   "product": "NeeDoh",
-   "location": "Landess, San Jose",
-   "status": "confirmed",
-   "notes": "Morning Dec 12 NeeDoh post(s) in #needoh channel: NeeDoh in stock at Landess Target.",
-   "link": "",
-   "createdAt": 1797091200000
-  },
-  {
-   "id": 1207,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon Delta Reign sleeves",
-   "location": "Holger, San Jose",
-   "status": "spotted",
-   "notes": "In stock, last ones from what poster saw, 11:19 PM Dec 11, photo. No link in post.",
-   "link": "",
-   "createdAt": 1797059940000
   }
  ],
  "counts": {
-  "total": 1268
+  "total": 1295
  }
 }
