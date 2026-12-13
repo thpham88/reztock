@@ -1,13 +1,223 @@
 {
- "generatedAt": 1797108933830,
- "lastSweepAt": 1797108000000,
+ "generatedAt": 1797130664557,
+ "lastSweepAt": 1797126300000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. Evidence is thin: B&N Dublin had 25+ in line at 9:26 AM but product unknown and that line is already underway; Westlake Target line (11 to ~15) emptied and OP-18 sleeves/illustration boxes were found in store at 9:56 AM \u2014 go-now leftovers, not a line-up. No wristband/ticket intel in window. Tomorrow Dec 13 Target drop with UPCs expected is unconfirmed intel only.",
+  "text": "Nothing worth lining up for right now. Sweep 12:43-6:43 PM PT Dec 12 found small in-stock sightings (Perfect Order ETBs at Best Buy Emeryville/Dublin, Delta sleeves at Target/Barnes & Noble Emeryville, sleeved boosters at Walmart Hesperian) with no line, wristband, or quantity intel, and widespread Target out-of-stock reports across the South Bay and beyond. No One Piece or NeeDoh at counted stores. Signals are thin and scattered \u2014 not worth Ethan's drive.",
   "where": "",
-  "checkAt": 1797108180000
+  "checkAt": 1797129780000
  },
  "alerts": [
+  {
+   "id": 1237,
+   "retailer": "Online",
+   "product": "Walmart collectibles drawing (product not named)",
+   "location": "Walmart online",
+   "status": "spotted",
+   "notes": "Drawing link reposted 5:45 PM; product unconfirmed in post.",
+   "link": "https://www.walmart.com/shop/collectibles/draw",
+   "createdAt": 1797126300000
+  },
+  {
+   "id": 1242,
+   "retailer": "Costco",
+   "product": "Pok\u00e9mon ASC mini tins",
+   "location": "",
+   "status": "spotted",
+   "notes": "Photo, 'came with stop tape' \u2014 arrived/received signal, not confirmed shelf stock. No link in Discord post.",
+   "link": "",
+   "createdAt": 1797125520000
+  },
+  {
+   "id": 1239,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon Perfect Order ETB",
+   "location": "Dublin",
+   "status": "confirmed",
+   "notes": "In stock. No link in Discord post.",
+   "link": "",
+   "createdAt": 1797125100000
+  },
+  {
+   "id": 1238,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon sleeved boosters",
+   "location": "Hesperian",
+   "status": "confirmed",
+   "notes": "In stock. No link in Discord post.",
+   "link": "",
+   "createdAt": 1797125100000
+  },
+  {
+   "id": 1253,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (unspecified)",
+   "location": "Sunnyvale",
+   "status": "gone",
+   "notes": "Hard out-of-stock report. No link.",
+   "link": "",
+   "createdAt": 1797124620000
+  },
+  {
+   "id": 1256,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (unspecified)",
+   "location": "Cupertino",
+   "status": "gone",
+   "notes": "Hard out-of-stock report. No link.",
+   "link": "",
+   "createdAt": 1797122400000
+  },
+  {
+   "id": 1243,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta Reign 3-pack",
+   "location": "",
+   "status": "spotted",
+   "notes": "Drawing/raffle win reported by poster. No link in Discord post.",
+   "link": "",
+   "createdAt": 1797122340000
+  },
+  {
+   "id": 1252,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (unspecified)",
+   "location": "Story Road (SR)",
+   "status": "gone",
+   "notes": "Hard out-of-stock report as 'SR Target'. No link.",
+   "link": "",
+   "createdAt": 1797121200000
+  },
+  {
+   "id": 1251,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (unspecified)",
+   "location": "De Anza",
+   "status": "gone",
+   "notes": "Hard out-of-stock report. No link.",
+   "link": "",
+   "createdAt": 1797120120000
+  },
+  {
+   "id": 1255,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (unspecified) \u2014 other OOS reports",
+   "location": "North Capitol, Bayfair, Alameda, A St.",
+   "status": "gone",
+   "notes": "Additional hard OOS in window: North Capitol 1:49 PM (retailer not named), Bayfair 3:42 PM (retailer not named), Alameda still OOS front & back 3:56 PM, A St. Target 4:11 PM, unnamed Target 'no Pokemon' 4:56 PM. No links.",
+   "link": "",
+   "createdAt": 1797119760000
+  },
+  {
+   "id": 1249,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (unspecified)",
+   "location": "Serramonte",
+   "status": "gone",
+   "notes": "Hard out-of-stock report. No link.",
+   "link": "",
+   "createdAt": 1797118980000
+  },
+  {
+   "id": 1241,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon Perfect Order ETB",
+   "location": "Emeryville",
+   "status": "confirmed",
+   "notes": "In stock. No link in Discord post.",
+   "link": "",
+   "createdAt": 1797118620000
+  },
+  {
+   "id": 1240,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Delta sleeves",
+   "location": "Emeryville",
+   "status": "confirmed",
+   "notes": "In stock. No link in Discord post.",
+   "link": "",
+   "createdAt": 1797118620000
+  },
+  {
+   "id": 1250,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (unspecified)",
+   "location": "Mountain View",
+   "status": "gone",
+   "notes": "Hard out-of-stock report. No link.",
+   "link": "",
+   "createdAt": 1797117600000
+  },
+  {
+   "id": 1247,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (unspecified)",
+   "location": "Walnut Creek",
+   "status": "gone",
+   "notes": "Hard out-of-stock report. No link.",
+   "link": "",
+   "createdAt": 1797114000000
+  },
+  {
+   "id": 1254,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (unspecified)",
+   "location": "Northgate",
+   "status": "gone",
+   "notes": "Hard out-of-stock report. No link.",
+   "link": "",
+   "createdAt": 1797113580000
+  },
+  {
+   "id": 1248,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (unspecified)",
+   "location": "Vallejo",
+   "status": "gone",
+   "notes": "Hard out-of-stock report. No link.",
+   "link": "",
+   "createdAt": 1797112500000
+  },
+  {
+   "id": 1245,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (unspecified)",
+   "location": "Westgate",
+   "status": "gone",
+   "notes": "Hard out-of-stock; reported again 'nothing' 2:45 PM. No link.",
+   "link": "",
+   "createdAt": 1797111960000
+  },
+  {
+   "id": 1246,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (unspecified)",
+   "location": "Serra",
+   "status": "gone",
+   "notes": "Hard out-of-stock report. No link.",
+   "link": "",
+   "createdAt": 1797111420000
+  },
+  {
+   "id": 1236,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon binders",
+   "location": "Metreon",
+   "status": "confirmed",
+   "notes": "In stock, photo post. No link in Discord post.",
+   "link": "",
+   "createdAt": 1797109680000
+  },
+  {
+   "id": 1244,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon Delta Reign sleeves",
+   "location": "Emeryville",
+   "status": "confirmed",
+   "notes": "In stock, confirmed sighting. No link in Discord post.",
+   "link": "",
+   "createdAt": 1797109020000
+  },
   {
    "id": 1234,
    "retailer": "Target",
@@ -12321,6 +12531,36 @@
  ],
  "southBay": [
   {
+   "id": 1253,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (unspecified)",
+   "location": "Sunnyvale",
+   "status": "gone",
+   "notes": "Hard out-of-stock report. No link.",
+   "link": "",
+   "createdAt": 1797124620000
+  },
+  {
+   "id": 1256,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (unspecified)",
+   "location": "Cupertino",
+   "status": "gone",
+   "notes": "Hard out-of-stock report. No link.",
+   "link": "",
+   "createdAt": 1797122400000
+  },
+  {
+   "id": 1250,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon (unspecified)",
+   "location": "Mountain View",
+   "status": "gone",
+   "notes": "Hard out-of-stock report. No link.",
+   "link": "",
+   "createdAt": 1797117600000
+  },
+  {
    "id": 1213,
    "retailer": "Best Buy",
    "product": "Pok\u00e9mon 30th battle decks",
@@ -12439,39 +12679,9 @@
    "notes": "Sleeves 4:03 PM; again 4:36 PM 'hella in this box'. No link in post.",
    "link": "",
    "createdAt": 1797035760000
-  },
-  {
-   "id": 1171,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon Delta Reign sleeved boosters",
-   "location": "Hillsdale, San Jose",
-   "status": "gone",
-   "notes": "Delta Reign sleeves OOS 4:23 PM. No link in post.",
-   "link": "",
-   "createdAt": 1797034980000
-  },
-  {
-   "id": 1169,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon Perfect Order bundles (as posted, from Costco)",
-   "location": "Holger, San Jose",
-   "status": "gone",
-   "notes": "On shelves 4:14 PM but would not ring up; manager took them all back to be returned. Exact product unclear as posted. No link in post.",
-   "link": "",
-   "createdAt": 1797034440000
-  },
-  {
-   "id": 1177,
-   "retailer": "Barnes & Noble",
-   "product": "Pok\u00e9mon Delta Reign sleeved boosters",
-   "location": "Cupertino",
-   "status": "confirmed",
-   "notes": "Still has delta sleeves 3:58 PM. No link in post.",
-   "link": "",
-   "createdAt": 1797033480000
   }
  ],
  "counts": {
-  "total": 1231
+  "total": 1252
  }
 }
