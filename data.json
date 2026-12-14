@@ -1,13 +1,143 @@
 {
- "generatedAt": 1797195343856,
- "lastSweepAt": 1797195328148,
+ "generatedAt": 1797217018243,
+ "lastSweepAt": 1797211560000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. This morning's Target UPC drop lines already happened and cleared: Story Road ~19 and Silver Creek ~8 at opening, Colma/Serramonte lines formed, but by mid-morning leftover UPCs were sitting with NO line at Sunnyvale (7:12 AM) and Santa Clara (7:39/8:02 AM), and leftovers were also confirmed at Hillsdale, Gilroy, Story Road, Alameda, San Ramon, Coddingtown, Marina, A Street and Oakridge (12:22 PM). No wristband or ticket intel anywhere. Fairfield, Vacaville, Vallejo, Landess and Silver Creek (Pokemon) were OOS. No new drop is announced to line up for; the only dated items are Target drawing purchase deadlines Dec 14 10 AM CT (already-selected winners) and Best Buy Prismatic ETB invites (82% of poll got none). Go-now leftovers, not a line-up.",
+  "text": "Nothing worth lining up for right now. Evening sweep 12:43-6:43 PM found no line counts, people waiting, wristbands or tickets in either server. Only fresh in-stock spots were Best Buy Mountain View PO ETBs (1:48 PM, no quantity/line follow-up) and Walmart Livermore Delta sleeves behind CS (4:50 PM) \u2014 not line-up worthy. Everything else was OOS updates (Hillsdale UPCs gone by 2:04 PM, Colma, Serramonte, Santa Clara, Silver Creek, Westlake, Fallon, Pleasant Hill, Pinole, Union City Walmart) plus a Target 30th drawing selection ($39.99, buy by Dec 14 10 AM CT).",
   "where": "",
-  "checkAt": 1797194580000
+  "checkAt": 1797216180000
  },
  "alerts": [
+  {
+   "id": 1311,
+   "retailer": "Online",
+   "product": "Pokemon TCG 30th Celebration drawing selection ($39.99)",
+   "location": "Target drawing (online)",
+   "status": "spotted",
+   "notes": "Target drawing selection reported 5:26 PM (Kow), $39.99, purchase by Dec 14 10 AM CT. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1797211560000
+  },
+  {
+   "id": 1310,
+   "retailer": "Target",
+   "product": "Pokemon TCG stock (product not named in post)",
+   "location": "Pleasant Hill",
+   "status": "gone",
+   "notes": "OOS report 5:21 PM (chaosz). No link in post.",
+   "link": "",
+   "createdAt": 1797211260000
+  },
+  {
+   "id": 1309,
+   "retailer": "Walmart",
+   "product": "Pokemon TCG Delta sleeves",
+   "location": "Livermore",
+   "status": "spotted",
+   "notes": "Delta sleeves spotted behind customer service 4:50 PM (Lendurzz). Quantity not stated. No link in post.",
+   "link": "",
+   "createdAt": 1797209400000
+  },
+  {
+   "id": 1306,
+   "retailer": "Target",
+   "product": "Pokemon TCG stock (product not named in post)",
+   "location": "Silver Creek, San Jose",
+   "status": "gone",
+   "notes": "OOS photo post 4:46 PM (DrummerTurtwig). No link in post.",
+   "link": "",
+   "createdAt": 1797209160000
+  },
+  {
+   "id": 1312,
+   "retailer": "Target",
+   "product": "Pokemon TCG stock (product not named in post)",
+   "location": "Westlake",
+   "status": "gone",
+   "notes": "OOS 4:14 PM (Ewick); corroborated 2:25 PM in Bay Area Pokemon Restocks. No link in post.",
+   "link": "",
+   "createdAt": 1797207240000
+  },
+  {
+   "id": 1308,
+   "retailer": "Target",
+   "product": "Pokemon TCG stock",
+   "location": "Fallon, Dublin",
+   "status": "gone",
+   "notes": "Target Fallon OOS pokemon 3:46 PM (Kale). No link in post.",
+   "link": "",
+   "createdAt": 1797205560000
+  },
+  {
+   "id": 1307,
+   "retailer": "Walmart",
+   "product": "Pokemon TCG stock (product not named in post)",
+   "location": "Union City",
+   "status": "gone",
+   "notes": "OOS report 3:39 PM (Voss). No link in post.",
+   "link": "",
+   "createdAt": 1797205140000
+  },
+  {
+   "id": 1302,
+   "retailer": "Target",
+   "product": "Pokemon TCG stock (product not named in post)",
+   "location": "Pinole",
+   "status": "gone",
+   "notes": "Potential restock photo 1:08 PM (tryhard), OOS update 3:20 PM in thread (tdawk). No link in post.",
+   "link": "",
+   "createdAt": 1797204000000
+  },
+  {
+   "id": 1300,
+   "retailer": "Target",
+   "product": "Pokemon TCG stock (product not named in post)",
+   "location": "Santa Clara",
+   "status": "gone",
+   "notes": "OOS report 2:28 PM (Qaz). No link in post.",
+   "link": "",
+   "createdAt": 1797200880000
+  },
+  {
+   "id": 1301,
+   "retailer": "Target",
+   "product": "Pokemon TCG stock (product not named in post)",
+   "location": "Colma",
+   "status": "gone",
+   "notes": "OOS 2:23 PM (have a bug); morning had stock/line at Colma. No link in post.",
+   "link": "",
+   "createdAt": 1797200580000
+  },
+  {
+   "id": 1303,
+   "retailer": "Target",
+   "product": "Pokemon TCG stock (product not named in post)",
+   "location": "Serramonte",
+   "status": "gone",
+   "notes": "OOS report 2:22 PM (BoloBao). No link in post.",
+   "link": "",
+   "createdAt": 1797200520000
+  },
+  {
+   "id": 1305,
+   "retailer": "Target",
+   "product": "Pokemon TCG UPCs",
+   "location": "Hillsdale",
+   "status": "gone",
+   "notes": "Morning leftover UPCs (~6 day collections at 9:02 AM) reported OOS 2:04 PM (jc01859). No link in post.",
+   "link": "",
+   "createdAt": 1797199440000
+  },
+  {
+   "id": 1304,
+   "retailer": "Best Buy",
+   "product": "Pokemon TCG Perfect Order ETBs (PO ETBs)",
+   "location": "Mountain View",
+   "status": "spotted",
+   "notes": "PO ETBs spotted in stock 1:48 PM (Pieces). No quantity given, no follow-up OOS in window. No link in post.",
+   "link": "",
+   "createdAt": 1797198480000
+  },
   {
    "id": 1299,
    "retailer": "Target",
@@ -12961,6 +13091,36 @@
  ],
  "southBay": [
   {
+   "id": 1306,
+   "retailer": "Target",
+   "product": "Pokemon TCG stock (product not named in post)",
+   "location": "Silver Creek, San Jose",
+   "status": "gone",
+   "notes": "OOS photo post 4:46 PM (DrummerTurtwig). No link in post.",
+   "link": "",
+   "createdAt": 1797209160000
+  },
+  {
+   "id": 1300,
+   "retailer": "Target",
+   "product": "Pokemon TCG stock (product not named in post)",
+   "location": "Santa Clara",
+   "status": "gone",
+   "notes": "OOS report 2:28 PM (Qaz). No link in post.",
+   "link": "",
+   "createdAt": 1797200880000
+  },
+  {
+   "id": 1304,
+   "retailer": "Best Buy",
+   "product": "Pokemon TCG Perfect Order ETBs (PO ETBs)",
+   "location": "Mountain View",
+   "status": "spotted",
+   "notes": "PO ETBs spotted in stock 1:48 PM (Pieces). No quantity given, no follow-up OOS in window. No link in post.",
+   "link": "",
+   "createdAt": 1797198480000
+  },
+  {
    "id": 1295,
    "retailer": "Target",
    "product": "NeeDoh",
@@ -13079,39 +13239,9 @@
    "notes": "Hard out-of-stock report. No link.",
    "link": "",
    "createdAt": 1797117600000
-  },
-  {
-   "id": 1213,
-   "retailer": "Best Buy",
-   "product": "Pok\u00e9mon 30th battle decks",
-   "location": "Milpitas",
-   "status": "confirmed",
-   "notes": "11:02 AM Dec 12 post/image: 30th battle decks in stock. No price.",
-   "link": "",
-   "createdAt": 1797102120000
-  },
-  {
-   "id": 1215,
-   "retailer": "Walmart",
-   "product": "Pok\u00e9mon Chaos Rising blister",
-   "location": "Milpitas",
-   "status": "confirmed",
-   "notes": "icema17 10:45 AM Dec 12: CRI blister(s) in stock, image. No price.",
-   "link": "",
-   "createdAt": 1797101100000
-  },
-  {
-   "id": 1227,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon TCG",
-   "location": "Bridgepointe / Colma / Redwood City / Metreon / Tanforan / Serra / Mountain View",
-   "status": "gone",
-   "notes": "OOS Dec 12: BP 7:01 AM (6 people), Colma 7:02 AM, RWC 7:17 AM, Metreon 7:22 AM, Tanforan 7:58 AM, Serra 5:18 PM prior context, MTV Target 10:33 AM. Best Buy MTV also OOS 10:07 AM.",
-   "link": "",
-   "createdAt": 1797100380000
   }
  ],
  "counts": {
-  "total": 1295
+  "total": 1308
  }
 }
