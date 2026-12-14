@@ -1,13 +1,53 @@
 {
- "generatedAt": 1797238296995,
- "lastSweepAt": 1797223560000,
+ "generatedAt": 1797259973414,
+ "lastSweepAt": 1797259380000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. Window 6:43 PM\u201312:43 AM Dec 13\u201314: no line counts, people waiting, chairs, wristband or ticket intel in either server. Only signals were 3 Target OOS reports (Serra 7:34 PM, MTV 8:21 PM, WC 8:46 PM). No confirmed in-stock, in-transit, drawing or online restock at counted stores.",
+  "text": "Nothing worth lining up for right now. Window 12:43-6:43 AM Dec 14: small early lines only \u2014 Target Colma 1 in line at 6:34 AM growing to 5 at 6:43 AM, Target Masonic 3 in line at 6:36 AM, 1 at BP at 6:37 AM \u2014 but no product named and no stock confirmed at any of them, no wristband/ticket intel. Signals are thin, so not worth the drive. Only other counted signal was Richmond Target UPC already gone.",
   "where": "",
-  "checkAt": 1797237780000
+  "checkAt": 1797259380000
  },
  "alerts": [
+  {
+   "id": 1319,
+   "retailer": "Target",
+   "product": "Pokemon (product not named) \u2014 line forming",
+   "location": "Colma",
+   "status": "spotted",
+   "notes": "DropCompass line updates: 1 in line 6:34 AM Dec 14 (report rpt_01M9SH1N3T3F8QJMBH9QJ7X0B3), grew to 5 in line 6:43 AM. 5001 Junipero Serra Blvd. No product or stock confirmed in posts.",
+   "link": "https://dropcompass.com/?report=rpt_01M9TG41V4H3J9W75F9671F09V",
+   "createdAt": 1797259380000
+  },
+  {
+   "id": 1317,
+   "retailer": "Target",
+   "product": "Pokemon (product not named) \u2014 line forming",
+   "location": "BP (as posted)",
+   "status": "spotted",
+   "notes": "houseoflearneddrs 6:37 AM Dec 14: '1 @ BP' \u2014 abbreviation as posted, store not spelled out in post. No product named, no stock confirmed. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1797259020000
+  },
+  {
+   "id": 1316,
+   "retailer": "Target",
+   "product": "Pokemon (product not named) \u2014 line forming",
+   "location": "Masonic, San Francisco",
+   "status": "spotted",
+   "notes": "PandaBlast 6:36 AM Dec 14 (edited 6:39 AM): 3 in line at Target Masonic. No product named, no stock confirmed. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1797258960000
+  },
+  {
+   "id": 1318,
+   "retailer": "Target",
+   "product": "Pokemon TCG UPC",
+   "location": "Richmond",
+   "status": "gone",
+   "notes": "12:52 AM Dec 14 (xWARRRMONGERx22, thread 'Richmond target oos'): told Richmond Target had a lot of UPC that morning, found out after it was all gone. Retrospective hard OOS. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1797238320000
+  },
   {
    "id": 1315,
    "retailer": "Target",
@@ -13272,6 +13312,6 @@
   }
  ],
  "counts": {
-  "total": 1311
+  "total": 1315
  }
 }
