@@ -1,13 +1,183 @@
 {
- "generatedAt": 1797259973414,
- "lastSweepAt": 1797259380000,
+ "generatedAt": 1797282038120,
+ "lastSweepAt": 1797280860000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. Window 12:43-6:43 AM Dec 14: small early lines only \u2014 Target Colma 1 in line at 6:34 AM growing to 5 at 6:43 AM, Target Masonic 3 in line at 6:36 AM, 1 at BP at 6:37 AM \u2014 but no product named and no stock confirmed at any of them, no wristband/ticket intel. Signals are thin, so not worth the drive. Only other counted signal was Richmond Target UPC already gone.",
+  "text": "Nothing worth lining up for right now. Only line intel in the window was Target Colma (DropCompass 8:44 AM, info timestamped 6:34 AM) with conflicting counts (1 vs 5 in line) for Pok\u00e9mon/One Piece and no wristband/ticket intel \u2014 too thin and already hours old. Pok\u00e9mon Center online drop ran 8:47 AM\u2013~12:42 PM with up to ~2.5h queue waits and its Flowing Fists ETB sold out by 12:42 PM; in-store stock was scattered leftovers (B&N Brentwood, Best Buy Emeryville battle decks, Target San Rafael Delta Reign) with no lines reported.",
   "where": "",
-  "checkAt": 1797259380000
+  "checkAt": 1797280980000
  },
  "alerts": [
+  {
+   "id": 1322,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon Center \u2014 Mega Evolution Flowing Fists Pok\u00e9mon Center Elite Trainer Box $59.99",
+   "location": "Pokemon Center online",
+   "status": "gone",
+   "notes": "ETB shown UNAVAILABLE in photo 12:41 PM PT, 'ETB OOS confirmed' 12:42 PM PT; other items still reported in stock at 12:28\u201312:31 PM. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1797280860000
+  },
+  {
+   "id": 1326,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon figure-collection-type boxes (photo)",
+   "location": "Vallejo",
+   "status": "gone",
+   "notes": "In stock photo 8:07 AM PT (kitcatbar707); thread update 12:17 PM PT sedwick: 'Oos'. No link.",
+   "link": "",
+   "createdAt": 1797279420000
+  },
+  {
+   "id": 1336,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 out of stock cluster (15 stores)",
+   "location": "Bay Area \u2014 multiple (see notes)",
+   "status": "gone",
+   "notes": "OOS 7:25 AM\u201311:43 AM PT Dec 14: Daly City, Albany, Fremont Hub, Fremont Automall, Stonestown, Holger, Whipple, Petaluma, Oakridge, Cupertino, Dublin Amador, Pinole, Pleasant Hill, Serramonte, Colma. Holger via DropCompass 8:02 AM with that embed link; others no link. Serramonte 'no pokemon' again 10:44 AM.",
+   "link": "https://dropcompass.com/DropCompass",
+   "createdAt": 1797277380000
+  },
+  {
+   "id": 1331,
+   "retailer": "Walmart",
+   "product": "NeeDoh (photo)",
+   "location": "Union City",
+   "status": "spotted",
+   "notes": "Blocka 11:42 AM PT: 'Needoh Union City Walmart' photo in stock. No link.",
+   "link": "",
+   "createdAt": 1797277320000
+  },
+  {
+   "id": 1328,
+   "retailer": "Barnes & Noble",
+   "product": "30th Booster, Delta Reign ETB, UPC, Checklane",
+   "location": "Brentwood",
+   "status": "confirmed",
+   "notes": "11:03 AM PT in stock, limited quantities noted as 2 UPC, 3 ETBs, 50 30th Booster. No link.",
+   "link": "",
+   "createdAt": 1797274980000
+  },
+  {
+   "id": 1334,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon TCG cards \u2014 out of stock cluster",
+   "location": "Los Gatos, Stevens Creek, Cupertino, Hillsdale, Dublin",
+   "status": "gone",
+   "notes": "OOS 10:37 AM PT (Los Gatos/Stevens Creek/Cupertino), Hillsdale 'no cards' 10:59 AM, Dublin main product OOS 11:08 AM (unnamed pink/candy packs still there). No links.",
+   "link": "",
+   "createdAt": 1797273420000
+  },
+  {
+   "id": 1321,
+   "retailer": "Online",
+   "product": "Target drawing \u2014 Perfect Order (selected)",
+   "location": "Target online",
+   "status": "confirmed",
+   "notes": "itsgood469 selected in drawing for Perfect Order 10:28 AM PT. No link in the Discord post, no store stated.",
+   "link": "",
+   "createdAt": 1797272880000
+  },
+  {
+   "id": 1320,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon Heavy Hitters \u2014 in transit",
+   "location": "",
+   "status": "spotted",
+   "notes": "peekajoo 9:31 AM PT: Walmart 'heavy hitters in transit' (Pok\u00e9mon counts in transit). No store or link in text read.",
+   "link": "",
+   "createdAt": 1797269460000
+  },
+  {
+   "id": 1323,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon battle decks",
+   "location": "Emeryville",
+   "status": "confirmed",
+   "notes": "E Hoffman 9:05 AM PT: Best Buy Emeryville 'has battle decks' in stock. No link.",
+   "link": "",
+   "createdAt": 1797267900000
+  },
+  {
+   "id": 1333,
+   "retailer": "Target",
+   "product": "NeeDoh + plushie",
+   "location": "Serramonte",
+   "status": "spotted",
+   "notes": "9:01 AM PT: Serramonte needoh + plushie photo in stock. No link.",
+   "link": "",
+   "createdAt": 1797267660000
+  },
+  {
+   "id": 1324,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon Center \u2014 Prismatic Evolutions bundle + Mega Evolution Flowing Fists items ($59.99 ETB limit 2, $161.64 limit 1, $26.94 limit 3)",
+   "location": "Pokemon Center online",
+   "status": "confirmed",
+   "notes": "Queue/drop from 8:47 AM PT; repeated 'everything still in stock' confirmations 9:45 AM\u201312:31 PM PT; queue wait up to ~2.5h. No link in the Discord post (Bay Area post had a misspelled pokemoncetner.com link, not used).",
+   "link": "",
+   "createdAt": 1797266820000
+  },
+  {
+   "id": 1335,
+   "retailer": "Target",
+   "product": "NeeDoh x3",
+   "location": "Colma",
+   "status": "spotted",
+   "notes": "DropCompass 8:44 AM PT: Colma \u2014 3 needoh reported, with line-forming intel for Pok\u00e9mon/One Piece (counts conflicting 1 vs 5, timestamped 6:34 AM). No link captured.",
+   "link": "",
+   "createdAt": 1797266640000
+  },
+  {
+   "id": 1327,
+   "retailer": "Target",
+   "product": "One Piece boxes (photo, set not named in text)",
+   "location": "Vallejo",
+   "status": "spotted",
+   "notes": "kitcatbar707 / Noir 8:01\u20138:02 AM PT: 'ONE PIECE Vallejo target' photo of One Piece boxes in stock. No price stated, so MSRP check not possible. No link.",
+   "link": "",
+   "createdAt": 1797264060000
+  },
+  {
+   "id": 1332,
+   "retailer": "Target",
+   "product": "NeeDoh squeeze / dumpling toys (photo)",
+   "location": "The Plant, San Jose",
+   "status": "spotted",
+   "notes": "pnayctwmn23 7:50 AM PT: Plant Target photos of squeeze/dumpling toys in stock; product not named in text. No link.",
+   "link": "",
+   "createdAt": 1797263400000
+  },
+  {
+   "id": 1329,
+   "retailer": "Target",
+   "product": "NeeDoh Mallo + NeeDoh Glow",
+   "location": "Fremont Hub",
+   "status": "confirmed",
+   "notes": "slifertheskydragon 7:34 AM PT: Target Fremont Hub Pok\u00e9mon OOS, 'only mallo and glow needoh' left. No link.",
+   "link": "",
+   "createdAt": 1797262440000
+  },
+  {
+   "id": 1325,
+   "retailer": "Target",
+   "product": "Delta Reign Booster Pack",
+   "location": "San Rafael",
+   "status": "confirmed",
+   "notes": "DropCompass 7:15 AM PT (edited 8:52 AM): in stock. DropCompass embed link present but exact href not captured.",
+   "link": "",
+   "createdAt": 1797261300000
+  },
+  {
+   "id": 1330,
+   "retailer": "Target",
+   "product": "NeeDoh (photo, present at open)",
+   "location": "Redwood City",
+   "status": "spotted",
+   "notes": "hbbkinko 7:05 AM PT: RWC Target Pok\u00e9mon OOS at open, photo shows needohs present. No link.",
+   "link": "",
+   "createdAt": 1797260700000
+  },
   {
    "id": 1319,
    "retailer": "Target",
@@ -13161,6 +13331,26 @@
  ],
  "southBay": [
   {
+   "id": 1334,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon TCG cards \u2014 out of stock cluster",
+   "location": "Los Gatos, Stevens Creek, Cupertino, Hillsdale, Dublin",
+   "status": "gone",
+   "notes": "OOS 10:37 AM PT (Los Gatos/Stevens Creek/Cupertino), Hillsdale 'no cards' 10:59 AM, Dublin main product OOS 11:08 AM (unnamed pink/candy packs still there). No links.",
+   "link": "",
+   "createdAt": 1797273420000
+  },
+  {
+   "id": 1332,
+   "retailer": "Target",
+   "product": "NeeDoh squeeze / dumpling toys (photo)",
+   "location": "The Plant, San Jose",
+   "status": "spotted",
+   "notes": "pnayctwmn23 7:50 AM PT: Plant Target photos of squeeze/dumpling toys in stock; product not named in text. No link.",
+   "link": "",
+   "createdAt": 1797263400000
+  },
+  {
    "id": 1306,
    "retailer": "Target",
    "product": "Pokemon TCG stock (product not named in post)",
@@ -13289,29 +13479,9 @@
    "notes": "Hard out-of-stock report. No link.",
    "link": "",
    "createdAt": 1797124620000
-  },
-  {
-   "id": 1256,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon (unspecified)",
-   "location": "Cupertino",
-   "status": "gone",
-   "notes": "Hard out-of-stock report. No link.",
-   "link": "",
-   "createdAt": 1797122400000
-  },
-  {
-   "id": 1250,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon (unspecified)",
-   "location": "Mountain View",
-   "status": "gone",
-   "notes": "Hard out-of-stock report. No link.",
-   "link": "",
-   "createdAt": 1797117600000
   }
  ],
  "counts": {
-  "total": 1315
+  "total": 1332
  }
 }
