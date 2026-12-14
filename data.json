@@ -1,13 +1,43 @@
 {
- "generatedAt": 1797217018243,
- "lastSweepAt": 1797211560000,
+ "generatedAt": 1797238296995,
+ "lastSweepAt": 1797223560000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. Evening sweep 12:43-6:43 PM found no line counts, people waiting, wristbands or tickets in either server. Only fresh in-stock spots were Best Buy Mountain View PO ETBs (1:48 PM, no quantity/line follow-up) and Walmart Livermore Delta sleeves behind CS (4:50 PM) \u2014 not line-up worthy. Everything else was OOS updates (Hillsdale UPCs gone by 2:04 PM, Colma, Serramonte, Santa Clara, Silver Creek, Westlake, Fallon, Pleasant Hill, Pinole, Union City Walmart) plus a Target 30th drawing selection ($39.99, buy by Dec 14 10 AM CT).",
+  "text": "Nothing worth lining up for right now. Window 6:43 PM\u201312:43 AM Dec 13\u201314: no line counts, people waiting, chairs, wristband or ticket intel in either server. Only signals were 3 Target OOS reports (Serra 7:34 PM, MTV 8:21 PM, WC 8:46 PM). No confirmed in-stock, in-transit, drawing or online restock at counted stores.",
   "where": "",
-  "checkAt": 1797216180000
+  "checkAt": 1797237780000
  },
  "alerts": [
+  {
+   "id": 1315,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon cards \u2014 none in stock",
+   "location": "WC Target",
+   "status": "gone",
+   "notes": "Reported 'WC Target no pokemon' 8:46 PM Dec 13. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1797223560000
+  },
+  {
+   "id": 1314,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon cards \u2014 OOS (product not named, photo post)",
+   "location": "MTV",
+   "status": "gone",
+   "notes": "Reported 'Oos' at MTV target 8:21 PM Dec 13, photo attached, no product named. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1797222060000
+  },
+  {
+   "id": 1313,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon cards \u2014 OOS (product not named, photo post)",
+   "location": "Serra",
+   "status": "gone",
+   "notes": "Reported 'Serra Target OOS' 7:34 PM Dec 13. No product named. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1797219240000
+  },
   {
    "id": 1311,
    "retailer": "Online",
@@ -13242,6 +13272,6 @@
   }
  ],
  "counts": {
-  "total": 1308
+  "total": 1311
  }
 }
