@@ -1,13 +1,43 @@
 {
- "generatedAt": 1797325219923,
- "lastSweepAt": 1797320760000,
+ "generatedAt": 1797346546999,
+ "lastSweepAt": 1797343800000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. No physical line, ticket, or wristband intel for any counted store in the 6:43 PM-12:43 AM window. Costco.com 30th bundle went gone for new buyers by 8:45 PM (online queue only, no line-up), Pokemon Center was going OOS at 8:11 PM, and Best Buy Milpitas/Union City PO ETB scans at 11:46 PM are in-store stock reports with no line intel or morning drop confirmed.",
+  "text": "Nothing worth lining up for right now. Only line intel in the 12:43-6:43 AM window was 5 people at Holger Target at 6:10 AM, and the thread itself said stock is unconfirmed ('hopium') \u2014 no confirmed drop, no wristband/ticket intel. No confirmed in-stock/restock, One Piece, NeeDoh, Costco, Best Buy, B&N, or online findings in either server; only OOS reports at Almaden Walmart and San Leandro Davis St Walmart.",
   "where": "",
-  "checkAt": 1797324180000
+  "checkAt": 1797345780000
  },
  "alerts": [
+  {
+   "id": 1356,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 line forming, stock unconfirmed",
+   "location": "Holger",
+   "status": "spotted",
+   "notes": "6:10 AM PT Dec 15: Tatsu \u2014 5 in line at Holger Target. Thread clarifies no confirmed stock \u2014 posters called it 'straight hopium,' people waiting in case product drops. No wristband/ticket intel. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1797343800000
+  },
+  {
+   "id": 1355,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon Delta Reign sleeves/blisters and 30th Knockout \u2014 out of stock",
+   "location": "San Leandro, Davis St",
+   "status": "gone",
+   "notes": "6:09 AM PT Dec 15: DropCompass bot \u2014 Walmart San Leandro Davis St out of stock, 0 items; thread says tags show empty slots for Delta Reign sleeves/blisters and 30th Knockout. No retailer link in the post (DropCompass embed only).",
+   "link": "",
+   "createdAt": 1797343740000
+  },
+  {
+   "id": 1354,
+   "retailer": "Walmart",
+   "product": "Pok\u00e9mon TCG \u2014 out of stock",
+   "location": "Almaden",
+   "status": "gone",
+   "notes": "6:04 AM PT Dec 15: AhoyBeaches posted 'Almaden Walmart OOS' \u2014 hard out-of-stock report, no product/quantity named. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1797343440000
+  },
   {
    "id": 1348,
    "retailer": "Best Buy",
@@ -13652,6 +13682,6 @@
   }
  ],
  "counts": {
-  "total": 1349
+  "total": 1352
  }
 }
