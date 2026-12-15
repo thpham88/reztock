@@ -1,13 +1,73 @@
 {
- "generatedAt": 1797303992443,
- "lastSweepAt": 1797300780000,
+ "generatedAt": 1797325219923,
+ "lastSweepAt": 1797320760000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. Only line intel in the window was Target Bayfair ~10 people at 4:05 PM for a restock that was down to battle decks only by 5:12 PM. Costco.com 30th ETB/bundle was still in stock online late in the window (queue, no line-up needed), and the Costco Mewtwo ex Box Bundle is only on order for the Bay Area (5k units, no date/store). No wristband/ticket intel, no confirmed morning drop.",
+  "text": "Nothing worth lining up for right now. No physical line, ticket, or wristband intel for any counted store in the 6:43 PM-12:43 AM window. Costco.com 30th bundle went gone for new buyers by 8:45 PM (online queue only, no line-up), Pokemon Center was going OOS at 8:11 PM, and Best Buy Milpitas/Union City PO ETB scans at 11:46 PM are in-store stock reports with no line intel or morning drop confirmed.",
   "where": "",
-  "checkAt": 1797302580000
+  "checkAt": 1797324180000
  },
  "alerts": [
+  {
+   "id": 1348,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon Perfect Order ETBs (PO ETBs) \u2014 stock scans",
+   "location": "Milpitas / Union City",
+   "status": "confirmed",
+   "notes": "11:46 PM PT Dec 14: 'Milpitas and UC drowning in PO ETBs'. Scans 11:40 PM: SKU 6665618 Union City 31, Milpitas 30, Soquel 9, San Rafael 7, Vallejo 4; other SKUs 6685573/6685570 also scanned. Price/limit not stated. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1797320760000
+  },
+  {
+   "id": 1353,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG stock (product not named, photo)",
+   "location": "Whipple",
+   "status": "spotted",
+   "notes": "Photo 9:39 PM PT Dec 14 showed sparse shelves with some remaining product; products not legible enough to name. No price/limit stated. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1797313140000
+  },
+  {
+   "id": 1350,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon TCG 30th ETB and Booster Bundle \u2014 Costco.com (gone for new buyers)",
+   "location": "Costco.com online",
+   "status": "gone",
+   "notes": "Still in stock 6:55-7:07 PM PT Dec 14, poll 7:55 PM; 'still in stock? No' 8:45 PM. Queued buyers scored through ~9:02 PM. Limit 2/membership per product image. Price not stated.",
+   "link": "https://www.costco.com/p/-/4201053980",
+   "createdAt": 1797309900000
+  },
+  {
+   "id": 1349,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon Center drop \u2014 product not named in post (going OOS)",
+   "location": "Pokemon Center online",
+   "status": "gone",
+   "notes": "'PKC going oos' 8:11 PM PT Dec 14; 'Today's PKC drop in 16 seconds' video 10:07 PM. No quantity/price/limit stated. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1797307860000
+  },
+  {
+   "id": 1351,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG stock \u2014 out of stock",
+   "location": "Serra",
+   "status": "gone",
+   "notes": "OOS photo post 8:09 PM PT Dec 14. Product not named. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1797307740000
+  },
+  {
+   "id": 1352,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG stock \u2014 out of stock",
+   "location": "Westlake",
+   "status": "gone",
+   "notes": "OOS 7:12 PM PT Dec 14; only NFL Topps Chrome noted. Product not named. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1797304320000
+  },
   {
    "id": 1340,
    "retailer": "Target",
@@ -13441,6 +13501,16 @@
  ],
  "southBay": [
   {
+   "id": 1348,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon Perfect Order ETBs (PO ETBs) \u2014 stock scans",
+   "location": "Milpitas / Union City",
+   "status": "confirmed",
+   "notes": "11:46 PM PT Dec 14: 'Milpitas and UC drowning in PO ETBs'. Scans 11:40 PM: SKU 6665618 Union City 31, Milpitas 30, Soquel 9, San Rafael 7, Vallejo 4; other SKUs 6685573/6685570 also scanned. Price/limit not stated. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1797320760000
+  },
+  {
    "id": 1340,
    "retailer": "Target",
    "product": "Pok\u00e9mon TCG \u2014 out of stock cluster",
@@ -13579,19 +13649,9 @@
    "notes": "LiquidSake 6:38-6:39 AM: usually separate lines at Story; possibly 1-2 in NeeDoh line. Main line ~19 at 6:32 AM. NeeDoh stock not confirmed. No link in Discord post.",
    "link": "",
    "createdAt": 1797172740000
-  },
-  {
-   "id": 1261,
-   "retailer": "Best Buy",
-   "product": "Pok\u00e9mon TCG 30th Celebration Booster Bundle",
-   "location": "San Francisco (13th & Harrison) / San Rafael / Milpitas / Pinole",
-   "status": "confirmed",
-   "notes": "Julia scan last scanned 11:07 PM Dec 12, posted 11:42 PM: SF 2, San Rafael 3, Milpitas 3, Pinole 3. Zero: San Carlos, Union City, Emeryville, Plant, Colma, El Camino, Dublin, Blossom Hill. SKU 6685573. No link in Discord post.",
-   "link": "",
-   "createdAt": 1797147720000
   }
  ],
  "counts": {
-  "total": 1343
+  "total": 1349
  }
 }
