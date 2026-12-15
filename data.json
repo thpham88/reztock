@@ -1,13 +1,123 @@
 {
- "generatedAt": 1797282038120,
- "lastSweepAt": 1797280860000,
+ "generatedAt": 1797303992443,
+ "lastSweepAt": 1797300780000,
  "verdict": {
   "lineUp": false,
-  "text": "Nothing worth lining up for right now. Only line intel in the window was Target Colma (DropCompass 8:44 AM, info timestamped 6:34 AM) with conflicting counts (1 vs 5 in line) for Pok\u00e9mon/One Piece and no wristband/ticket intel \u2014 too thin and already hours old. Pok\u00e9mon Center online drop ran 8:47 AM\u2013~12:42 PM with up to ~2.5h queue waits and its Flowing Fists ETB sold out by 12:42 PM; in-store stock was scattered leftovers (B&N Brentwood, Best Buy Emeryville battle decks, Target San Rafael Delta Reign) with no lines reported.",
+  "text": "Nothing worth lining up for right now. Only line intel in the window was Target Bayfair ~10 people at 4:05 PM for a restock that was down to battle decks only by 5:12 PM. Costco.com 30th ETB/bundle was still in stock online late in the window (queue, no line-up needed), and the Costco Mewtwo ex Box Bundle is only on order for the Bay Area (5k units, no date/store). No wristband/ticket intel, no confirmed morning drop.",
   "where": "",
-  "checkAt": 1797280980000
+  "checkAt": 1797302580000
  },
  "alerts": [
+  {
+   "id": 1340,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 out of stock cluster",
+   "location": "McKee / Santa Clara",
+   "status": "gone",
+   "notes": "OOS: McKee 1:42 PM, Santa Clara Town Center 6:07 PM, Santa Clara 6:13 PM PT. Product generally unstated. No link in the Discord posts.",
+   "link": "",
+   "createdAt": 1797300780000
+  },
+  {
+   "id": 1346,
+   "retailer": "Costco",
+   "product": "Mewtwo ex Box Bundle",
+   "location": "Bay Area",
+   "status": "upcoming",
+   "notes": "Pinned 5:41 PM PT by Hinks: on order for Bay Area, 5k units. No date, store, or price stated. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1797298860000
+  },
+  {
+   "id": 1337,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 out of stock cluster",
+   "location": "Bridgepointe / Westlake / Stonestown / Redwood City",
+   "status": "gone",
+   "notes": "OOS: BP 1:26 PM, Westlake 3:46 PM, Stonestown 3:59 PM, RWC 5:31 PM PT. Tanforan filed separately. Product generally unstated. No link in the Discord posts.",
+   "link": "",
+   "createdAt": 1797298260000
+  },
+  {
+   "id": 1338,
+   "retailer": "Best Buy",
+   "product": "League & Meowth decks",
+   "location": "San Carlos",
+   "status": "confirmed",
+   "notes": "In stock as posted 5:27 PM PT (event ~5:14 PM). Quantity, price, limit unstated. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1797298020000
+  },
+  {
+   "id": 1342,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 out of stock cluster",
+   "location": "A Street / Walnut Creek",
+   "status": "gone",
+   "notes": "OOS: A St 2:47 PM and 4:35 PM PT, Walnut Creek 4:16 PM PT (image). Product generally unstated. No link in the Discord posts.",
+   "link": "",
+   "createdAt": 1797294900000
+  },
+  {
+   "id": 1339,
+   "retailer": "Online",
+   "product": "Pok\u00e9mon TCG 30th ETB and Booster Bundle \u2014 Costco.com",
+   "location": "Costco.com online",
+   "status": "confirmed",
+   "notes": "Posted 4:18 PM PT by Julia; thread clarifies 30th ETB and bundle. Still in stock 6:36 PM PT, queue still moving at 6:43 PM. Over 46k ETB bundles on system for Tracy e-commerce depot per 5:29 PM post. Price/limit not stated. Queue share: https://passthequeue.org/share/pecan-pie+sloth31",
+   "link": "https://www.costco.com/p/-/4201053980",
+   "createdAt": 1797293880000
+  },
+  {
+   "id": 1347,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon Pok\u00e9balls and battle decks",
+   "location": "Bayfair",
+   "status": "spotted",
+   "notes": "Restocking 4:05 PM PT, line ~10. Only battle decks left 5:12 PM PT. Exact sets, price, limit unstated. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1797293100000
+  },
+  {
+   "id": 1343,
+   "retailer": "Barnes & Noble",
+   "product": "Pok\u00e9mon TCG Delta Reign ETBs",
+   "location": "Emeryville",
+   "status": "spotted",
+   "notes": "Posted 3:56 PM PT: Emeryville B&N has Delta Reign ETBs. Quantity, price, limit unstated. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1797292560000
+  },
+  {
+   "id": 1344,
+   "retailer": "Target",
+   "product": "One Piece illustration boxes",
+   "location": "Plant, San Jose",
+   "status": "gone",
+   "notes": "Restocking reported 2:24 PM PT, done restocking 2:32 PM, OOS 2:47 PM. Retailer assumed Target at the Plant per thread. Price and quantity unstated. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1797287040000
+  },
+  {
+   "id": 1341,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG \u2014 out of stock",
+   "location": "Mountain View",
+   "status": "gone",
+   "notes": "OOS reported 2:04 PM PT via DropCompass embed; exact URL not shown in post text, so no link captured. Product unstated.",
+   "link": "",
+   "createdAt": 1797285840000
+  },
+  {
+   "id": 1345,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon / One Piece \u2014 out of stock",
+   "location": "Tanforan",
+   "status": "gone",
+   "notes": "Post 1:48 PM PT: Tanforan Target OOS Poke/OP. Exact One Piece product and price unstated. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1797284880000
+  },
   {
    "id": 1322,
    "retailer": "Online",
@@ -13331,6 +13441,36 @@
  ],
  "southBay": [
   {
+   "id": 1340,
+   "retailer": "Target",
+   "product": "Pok\u00e9mon TCG \u2014 out of stock cluster",
+   "location": "McKee / Santa Clara",
+   "status": "gone",
+   "notes": "OOS: McKee 1:42 PM, Santa Clara Town Center 6:07 PM, Santa Clara 6:13 PM PT. Product generally unstated. No link in the Discord posts.",
+   "link": "",
+   "createdAt": 1797300780000
+  },
+  {
+   "id": 1344,
+   "retailer": "Target",
+   "product": "One Piece illustration boxes",
+   "location": "Plant, San Jose",
+   "status": "gone",
+   "notes": "Restocking reported 2:24 PM PT, done restocking 2:32 PM, OOS 2:47 PM. Retailer assumed Target at the Plant per thread. Price and quantity unstated. No link in the Discord post.",
+   "link": "",
+   "createdAt": 1797287040000
+  },
+  {
+   "id": 1341,
+   "retailer": "Best Buy",
+   "product": "Pok\u00e9mon TCG \u2014 out of stock",
+   "location": "Mountain View",
+   "status": "gone",
+   "notes": "OOS reported 2:04 PM PT via DropCompass embed; exact URL not shown in post text, so no link captured. Product unstated.",
+   "link": "",
+   "createdAt": 1797285840000
+  },
+  {
    "id": 1334,
    "retailer": "Barnes & Noble",
    "product": "Pok\u00e9mon TCG cards \u2014 out of stock cluster",
@@ -13449,39 +13589,9 @@
    "notes": "Julia scan last scanned 11:07 PM Dec 12, posted 11:42 PM: SF 2, San Rafael 3, Milpitas 3, Pinole 3. Zero: San Carlos, Union City, Emeryville, Plant, Colma, El Camino, Dublin, Blossom Hill. SKU 6685573. No link in Discord post.",
    "link": "",
    "createdAt": 1797147720000
-  },
-  {
-   "id": 1260,
-   "retailer": "Best Buy",
-   "product": "Pok\u00e9mon Battle Deck (Espeon/Umbreon)",
-   "location": "San Francisco / Emeryville / San Rafael / El Camino Real / Milpitas / Soquel",
-   "status": "confirmed",
-   "notes": "Julia scan 11:07 PM Dec 12: SF 1, Emeryville 1, San Rafael 8, El Camino Real 7, Milpitas 6, Soquel 3. Zero San Carlos/Union City/Colma/Dublin. SKU 6685570. No link in Discord post.",
-   "link": "",
-   "createdAt": 1797147720000
-  },
-  {
-   "id": 1259,
-   "retailer": "Best Buy",
-   "product": "Pok\u00e9mon Perfect Order ETB",
-   "location": "San Carlos / Emeryville / Dublin / San Rafael / Soquel / El Camino Real / Milpitas / The Plant / Vallejo",
-   "status": "confirmed",
-   "notes": "Julia scan 11:07 PM Dec 12: San Carlos 16, Emeryville 5, Dublin 11, San Rafael 12, Soquel 18, El Camino Real 30, Milpitas 30, Plant 11, Vallejo 9. Zero Union City/Colma. SKU 6668618. No link in Discord post.",
-   "link": "",
-   "createdAt": 1797147720000
-  },
-  {
-   "id": 1253,
-   "retailer": "Target",
-   "product": "Pok\u00e9mon (unspecified)",
-   "location": "Sunnyvale",
-   "status": "gone",
-   "notes": "Hard out-of-stock report. No link.",
-   "link": "",
-   "createdAt": 1797124620000
   }
  ],
  "counts": {
-  "total": 1332
+  "total": 1343
  }
 }
